@@ -1,22 +1,22 @@
 {
   "moduleVersion": 1,
   "module": "news",
-  "runId": "20261210T2105Z-global-main-news",
-  "generatedAt": "2026-12-11T05:09:31.165+08:00",
+  "runId": "20261210T2204Z-global-main-news",
+  "generatedAt": "2026-12-11T06:08:46.281+08:00",
   "dataAsOf": null,
   "status": "partial",
   "dataMode": "production",
   "validationOnly": false,
   "execution": {
-    "batchId": "20261210T2105Z-global-main",
+    "batchId": "20261210T2204Z-global-main",
     "mode": "scheduled-batch",
     "role": "news"
   },
   "payload": {
     "newsroom": {
       "scopeExclusions": [],
-      "windowStart": "2026-12-09T21:09:31.165Z",
-      "windowEnd": "2026-12-10T21:09:31.165Z",
+      "windowStart": "2026-12-09T22:08:46.281Z",
+      "windowEnd": "2026-12-10T22:08:46.281Z",
       "items": [
         {
           "eventId": "EVT-FOMC-HIKE-20261209",
@@ -335,9 +335,14 @@
           "plainImpact": "通胀没有给出“可以停止加息”的信号，房贷、车贷、信用卡利率短期难降；对持有黄金、白银相关产品的家庭，短线波动明显放大。",
           "assessment": "（推断）数据本身符合预期，真正压制风险资产的是前一日点阵图把2027年利率中值抬到4.6%。核心CPI连续回落到2%以下的路径仍未出现，本轮更像“降息交易被迫延后”，而不是“重新加息定价”。",
           "sourceIds": [
-            "src-c0914e7cd9e3fa50e33124de",
-            "src-e67b9f5269cab2dbd60a5266"
-          ]
+            "news-retained-94fad9accccd7a7a98749c0a",
+            "news-retained-d3c288f6b5037f2bb607e603"
+          ],
+          "retention": {
+            "runId": "20261210T2105Z-global-main-news",
+            "generatedAt": "2026-12-11T05:09:31.165+08:00",
+            "reason": "仍在24小时窗口内，沿用原文、分析及来源时点"
+          }
         },
         {
           "eventId": "US-EQUITY-CPI-DAY-2026-12-10",
@@ -717,8 +722,13 @@
           "plainImpact": "中东政策连续性存在变数，对能源与航运的风险溢价影响大于对单一资产的基本面影响。",
           "assessment": "（推断）政府更替若带来加沙与黎巴嫩方向的政策调整，原油的地缘溢价可能先降后升；本轮没有足够证据判断方向，只把它作为油价的尾部变量。",
           "sourceIds": [
-            "src-02106bf014ff0a8961ad73fe"
-          ]
+            "news-retained-e3b90a4ea5affa0b6d13e42d"
+          ],
+          "retention": {
+            "runId": "20261210T2105Z-global-main-news",
+            "generatedAt": "2026-12-11T05:09:31.165+08:00",
+            "reason": "仍在24小时窗口内，沿用原文、分析及来源时点"
+          }
         },
         {
           "eventId": "NEWS-US-CPI-NOV-2026-1210D",
@@ -1027,6 +1037,91 @@
             "generatedAt": "2026-12-11T04:09:32.398+08:00",
             "reason": "仍在24小时窗口内，沿用原文、分析及来源时点"
           }
+        },
+        {
+          "eventId": "US-USD-RALLY-2026-12-10",
+          "title": "美元单日大涨0.9%，创2025年5月以来最大单日涨幅",
+          "regions": [
+            "US"
+          ],
+          "kind": "market",
+          "publishedAt": "2026-12-10T21:43:45Z",
+          "eventAt": "2026-12-10T21:00:00Z",
+          "summary": "周四（12月10日）美元创下2025年5月以来最大单日涨幅，彭博美元指数上涨0.9%，收于去年4月以来最高水平；同期DXY报105.682、日内涨0.98%。",
+          "plainImpact": "美元走强会立刻抬高美元负债的折算成本，也让以美元计价的黄金、原油、铜等商品对非美买家更贵；对有海外消费、留学或海淘计划的家庭，换汇成本一天内明显抬升。",
+          "assessment": "（推断）这不是单纯的数据反应：11月CPI符合预期、12-09点阵图上移之后，资金把“更高更久”的利率路径一次性打进汇率，而非循序渐进。美元的涨幅大于美债收益率的变化（10年期当日反而回落0.16%至4.929%），说明主导因素是相对增长与资金回流，不是单一名义利率。",
+          "sourceIds": [
+            "src-bebadfe6564619f86d29f352",
+            "src-aaf0bf4872c3360bab9f60f4"
+          ]
+        },
+        {
+          "eventId": "US-PRECIOUS-SLUMP-2026-12-10",
+          "title": "现货白银跌超8%、黄金跌近4%，金银比走阔至85",
+          "regions": [
+            "US"
+          ],
+          "kind": "market",
+          "publishedAt": "2026-12-10T21:52:19Z",
+          "eventAt": "2026-12-10T21:52:19Z",
+          "summary": "截至北京时间12月11日05:52，现货黄金跌3.91%报3682.57美元/盎司，现货白银跌8.18%报43.13美元/盎司。本轮报价快照（22:04Z）为金3682.92、银43.197，金银比约85.3倍。",
+          "plainImpact": "持有纸黄金、白银T+D或相关基金的家庭，单日回撤已经接近一次季度级别调整；杠杆产品（期货、部分结构性产品）的追保压力远大于现货。",
+          "assessment": "（推断）白银跌幅是黄金的两倍以上，说明抛压来自“变现高波动资产”而非单纯的抗通胀逻辑失效；美元单日+0.9%是直接触发器。若后续美元不再加速，金银比继续走阔的空间有限；若美元冲向107，白银的下跌斜率会更陡。",
+          "sourceIds": [
+            "src-bb5b2ae93be6a4eb855fe14d",
+            "src-395e439b7112bf85673a6beb"
+          ]
+        },
+        {
+          "eventId": "US-COSTCO-FQ1-2027",
+          "title": "好市多第一财季营收757.7亿美元、EPS 5.66美元，双双超预期",
+          "regions": [
+            "US"
+          ],
+          "kind": "market",
+          "publishedAt": "2026-12-10T21:49:31Z",
+          "eventAt": "2026-12-10T21:05:00Z",
+          "summary": "好市多2027财年第一财季（截至11月22日的12周）总营收757.67亿美元，市场预估749.2亿美元；每股收益5.66美元，预估4.96美元；同店销售含油价汇率+11.0%、剔除后+7.7%，数字化渠道+19.6%，净销售743.55亿美元同比+12.7%。",
+          "plainImpact": "会员制零售的客流与复购没有塌，说明美国居民的日常消费仍在；这对判断“高利率是否已经压垮消费”是一个反向证据。",
+          "assessment": "（推断）在利率冲击日给出超预期业绩，等于告诉市场“分子端没坏、分母端在杀”，这与博通12-09的指引是同一条线索：盈利可验证的公司被留下来，靠估值支撑的被卖掉。需注意EPS里含0.13+0.34+0.26美元的税收与关税退款一次性因素，剔除后仍高于预期但差距收窄。",
+          "sourceIds": [
+            "src-43faa63de0f9842aa7c3278b",
+            "src-db674988d6f3569f2a91cf57",
+            "src-8643b00128d4e9e8714ecbb3"
+          ]
+        },
+        {
+          "eventId": "WORLD-HORMUZ-DRONE-2026-12-10",
+          "title": "伊朗称在霍尔木兹海峡击落一架美军无人机",
+          "regions": [
+            "WORLD"
+          ],
+          "kind": "general",
+          "publishedAt": "2026-12-10T21:47:20Z",
+          "eventAt": "2026-12-10T21:30:00Z",
+          "summary": "当地时间12月11日凌晨，伊朗防空部队称利用电子战系统拦截并击落一架美军MQM-170无人机，消息由央视新闻转述。事件发生在霍尔木兹海峡上空，美方尚未确认。",
+          "plainImpact": "霍尔木兹承载全球约五分之一的海运石油，任何军事摩擦都会先体现在油价与航运保险上；对国内车主，传导路径是原油→成品油调价，通常滞后一到两个调价窗口。",
+          "assessment": "（推断）本轮WTI报价（21:55Z，81.44美元、跌0.70%）尚未反映该事件，因为纽约原油已在19:30Z结算；若美方确认并出现报复性动作，下一交易日油价会出现跳空，而不是温和上行。单一来源、无美方确认，是本条最大的不确定性，不能据此直接给出方向。",
+          "sourceIds": [
+            "src-53b820fcb819eddffa7ffe8f",
+            "src-bacb6ee6753c52fd0ea79afe"
+          ]
+        },
+        {
+          "eventId": "CN-HK-NIGHT-FUTURES-2026-12-10",
+          "title": "恒指夜盘收跌1.21%、恒生科技夜盘跌1.04%，港股开盘承压",
+          "regions": [
+            "CN"
+          ],
+          "kind": "market",
+          "publishedAt": "2026-12-10T21:44:36Z",
+          "eventAt": "2026-12-10T21:30:00Z",
+          "summary": "12月11日凌晨，恒生指数主连夜盘收跌1.21%报22129点，恒生科技指数主连夜盘收跌1.04%报3504点，对应现货12-10收盘22424.43点与3549.10点。",
+          "plainImpact": "港股12-11大概率低开，持有港股通与恒生科技ETF的投资者会在开盘半小时内看到缺口；港股与美元利率高度绑定，美元走强的冲击比A股直接。",
+          "assessment": "（推断）夜盘跌幅（-1.21%）小于美股（-3.13%），说明港股已经把部分外部紧缩计入，且南向与内资定价权提供缓冲；但恒生科技夜盘跌幅小于恒指，结构上仍是“金融地产弱、科技相对抗跌”的延续。",
+          "sourceIds": [
+            "src-b42b552aba36647a31f78c50"
+          ]
         }
       ],
       "legacyItems": [
@@ -4462,16 +4557,17 @@
           "plainImpact": "对地方财政依赖度高的基建、公用事业类项目，资金到位节奏比总量更关键；对普通居民，转移支付和基层“三保”是更直接的相关项。",
           "assessment": "（推断）措辞从“必要/总量”改为“适当/强度”，意味着2027年赤字率大幅扩张的空间收窄，政策更依赖结构性工具与准财政工具；这对利率债偏友好，对强周期板块的估值弹性是约束。",
           "sourceIds": [
-            "src-d6e4839cc3baffe30480b0f7",
-            "src-70af4ac28d8d6ef5cfa64a82"
+            "news-retained-a189b0e777a619e945d35337",
+            "news-retained-e9dfdc89df09e274571828ee"
           ],
-          "legacyReason": "新提交材料缺有效来源时间或不在本轮24小时窗口；保留背景，不计入当前新闻覆盖",
+          "legacyReason": "不在本轮24小时窗口",
           "missingFields": [],
           "retention": {
             "runId": null,
             "generatedAt": null,
             "reason": "未重写来源时间，未作为本轮新鲜新闻"
-          }
+          },
+          "id": "CN-CEWC-FISCAL-2026-12-11"
         },
         {
           "eventId": "HK-ICAC-GTJ-2026-12-10",
@@ -4486,56 +4582,57 @@
           "plainImpact": "对持有港股券商股的投资者，短期是治理与合规折价的重估；对普通客户，托管与交易安排没有变化。",
           "assessment": "（推断）个案本身财务影响有限，但在港股成交低迷、中资券商估值偏低的环境下，合规事件容易被放大为板块折价；观察点是调查是否延伸至机构层面。",
           "sourceIds": [
-            "src-d20742bc0c087e1a9a5881c8"
+            "news-retained-3ebb04af2b1e919f8405039e"
           ],
-          "legacyReason": "新提交材料缺有效来源时间或不在本轮24小时窗口；保留背景，不计入当前新闻覆盖",
+          "legacyReason": "不在本轮24小时窗口",
           "missingFields": [],
           "retention": {
             "runId": null,
             "generatedAt": null,
             "reason": "未重写来源时间，未作为本轮新鲜新闻"
-          }
+          },
+          "id": "HK-ICAC-GTJ-2026-12-10"
         }
       ],
       "coverage": {
         "status": "partial",
-        "note": "本轮实际取得并阅读4条具体新闻（2条general、2条market），覆盖CN 2条、US 1条、WORLD 1条。US仅CPI一条，因白名单内美国综合新闻源有限，AP仅取得CPI前瞻稿未作为结果引用；不把行情快讯算作综合新闻。",
+        "note": "本轮实际取得并阅读5条具体快讯（US 3条、CN 1条、WORLD 1条）。CN项为港股夜盘期货，属市场数据；中国内地12-11尚无新增事件，中央经济工作会议解读已在上一轮覆盖，故不重复计入。",
         "regions": {
           "CN": {
-            "count": 2,
-            "note": "中央经济工作会议财政解读、香港廉署起诉个案"
+            "count": 1,
+            "note": "恒指与恒生科技主连夜盘报价"
           },
           "US": {
-            "count": 1,
-            "note": "11月CPI与贵金属反应"
+            "count": 3,
+            "note": "美元单日大涨、金银崩跌、好市多业绩"
           },
           "WORLD": {
             "count": 1,
-            "note": "以色列新政府信任投票"
+            "note": "霍尔木兹无人机事件"
           }
         },
-        "gaps": "缺少美国非金融综合新闻、欧洲与中东其他地区事件；未取得白名单内可抓取的英文通讯社成稿，不以首页或搜索摘要替代。",
-        "scope": "本轮实际取得并阅读4条具体新闻（2条general、2条market），覆盖CN 2条、US 1条、WORLD 1条。US仅CPI一条，因白名单内美国综合新闻源有限，AP仅取得CPI前瞻稿未作为结果引用；不把行情快讯算作综合新闻。",
+        "gaps": "缺少中国内地新增政策/公司事件、欧洲与中东其他地区的本地原文；未取得白名单内可抓取的英文通讯社成稿，不以首页或搜索摘要替代。",
+        "scope": "本轮实际取得并阅读5条具体快讯（US 3条、CN 1条、WORLD 1条）。CN项为港股夜盘期货，属市场数据；中国内地12-11尚无新增事件，中央经济工作会议解读已在上一轮覆盖，故不重复计入。",
         "targetMin": 18,
-        "verified": 2,
-        "retained": 40,
-        "active": 42,
-        "legacy": 125,
-        "general": 19,
-        "market": 23,
-        "externalVerified": 42,
+        "verified": 5,
+        "retained": 42,
+        "active": 47,
+        "legacy": 120,
+        "general": 20,
+        "market": 27,
+        "externalVerified": 47,
         "marketDataOnly": 0,
         "regionCounts": {
-          "CN": 12,
-          "US": 21,
-          "WORLD": 12
+          "CN": 13,
+          "US": 24,
+          "WORLD": 13
         },
         "externalRegionCounts": {
-          "CN": 12,
-          "US": 21,
-          "WORLD": 12
+          "CN": 13,
+          "US": 24,
+          "WORLD": 13
         },
-        "externalGeneral": 19,
+        "externalGeneral": 20,
         "claimedComplete": false,
         "complete": false,
         "claimIssue": null
@@ -4545,103 +4642,22 @@
   },
   "sources": [
     {
-      "id": "src-fe3255ea546db4b012c0272c",
-      "name": "FOMC Meeting Calendar and Materials",
-      "short": "FED-FOMC-CAL-20261210",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "sourceHash": "ffe327b7a948f0f540cd7204108ab212549736042deffec1711ae5d754fb32f5",
-      "retrievedAt": "2026-12-10T21:05:57.367Z",
-      "evidenceKind": "calendar"
-    },
-    {
-      "id": "src-8855bc9babf29b29ce20c7e5",
-      "name": "Federal Reserve issues FOMC statement, December 9 2026",
-      "short": "FED-STATEMENT-20261209",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "sourceHash": "8a6b8ed27dcfbadd9550fc314a60677bd383902ab7ef6317a81b2ac8f66804ad",
-      "retrievedAt": "2026-12-10T21:05:57.370Z",
-      "evidenceKind": "official"
-    },
-    {
       "id": "src-4f174cda8a9a92d7a9da2bdd",
       "name": "INDEX:CN:SSE",
       "short": "INDEX:CN:SSE",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:57.387Z",
-      "checkedAt": "2026-12-10T21:05:57.387Z",
-      "sourceHash": "b3b6285a4284792eed349e0973cb0716f05cf9962d0993c5c4003099f9b7b78d"
+      "retrievedAt": "2026-12-10T22:05:16.853Z",
+      "checkedAt": "2026-12-10T22:05:16.853Z",
+      "sourceHash": "cde9a46bc95b633336a6048e9c51d8f596781e3b48eb8a4d48ce5afb168870c3"
     },
     {
       "id": "src-43a3f5dcc80ebd4231e735b1",
       "name": "EQUITY:US:AAPL",
       "short": "EQUITY:US:AAPL",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:57.783Z",
-      "checkedAt": "2026-12-10T21:05:57.783Z",
-      "sourceHash": "2adaf76735d9aa7641aec52f8a843969c570ac2be670cad03268b8ec471d40ff"
-    },
-    {
-      "id": "src-a0bd7325c93f825da05d6d67",
-      "name": "Broadcom Inc. SEC submissions (CIK 0001730168)",
-      "short": "SEC-AVGO-SUB-20261210",
-      "url": "https://data.sec.gov/submissions/CIK0001730168.json",
-      "sourceHash": "d5524aea93d0cfb2691ee8453eabcfeaba8f72cee4f0ef9628a9822b69d93ef5",
-      "retrievedAt": "2026-12-10T21:05:57.786Z",
-      "evidenceKind": "research"
-    },
-    {
-      "id": "src-fd4e4b2ac67cbbe5507866a6",
-      "name": "BEA Release Schedule",
-      "short": "BEA-SCHED-20261210",
-      "url": "https://www.bea.gov/news/schedule",
-      "sourceHash": "d95bf61208c5c6c7925692f9a1dcb68141cfed6808f3c627de3d327ed28900c0",
-      "retrievedAt": "2026-12-10T21:05:57.843Z",
-      "evidenceKind": "calendar"
-    },
-    {
-      "id": "src-56f8b6cf9289eb812069329d",
-      "name": "INDEX:CN:SZSE",
-      "short": "INDEX:CN:SZSE",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/399001.SZ?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:57.845Z",
-      "checkedAt": "2026-12-10T21:05:57.845Z",
-      "sourceHash": "db9f26d94f588a5e8433bf4d29dd70b28d54cb60184e4782a19824aa53f31cf9"
-    },
-    {
-      "id": "src-3733485261271238648c9111",
-      "name": "H.4.1 Factors Affecting Reserve Balances",
-      "short": "FED-H41-20261210",
-      "url": "https://www.federalreserve.gov/releases/h41/current/",
-      "sourceHash": "229faebca7925676cf06d7f11a6607a65bea1dd67424d709cf6515a863c24b7b",
-      "retrievedAt": "2026-12-10T21:05:57.892Z",
-      "evidenceKind": "macro"
-    },
-    {
-      "id": "src-d842e972a4aec4350bb2cdef",
-      "name": "EQUITY:US:MSFT",
-      "short": "EQUITY:US:MSFT",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:57.933Z",
-      "checkedAt": "2026-12-10T21:05:57.933Z",
-      "sourceHash": "1dd1a72ba3e35508e615ae54f50f572fb38e6c45b46e82852affde0ad9d28803"
-    },
-    {
-      "id": "src-d710626606bba04bd08ad849",
-      "name": "INDEX:CN:CHINEXT",
-      "short": "INDEX:CN:CHINEXT",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/399006.SZ?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:58.015Z",
-      "checkedAt": "2026-12-10T21:05:58.015Z",
-      "sourceHash": "de69cd077d84d95f32bf082c20894ffb4c70e69018412a9176127ff88cbdb4f8"
-    },
-    {
-      "id": "src-e04e34ccc63921503087f617",
-      "name": "Broadcom Inc. Form 8-K filed 2026-12-09",
-      "short": "SEC-AVGO-8K-20261209",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
-      "sourceHash": "f8c3abef82ac2a683c04ee185140ff8c063cb80402e346acdf63004f1d25f975",
-      "retrievedAt": "2026-12-10T21:05:59.377Z",
-      "evidenceKind": "research"
+      "retrievedAt": "2026-12-10T22:05:16.966Z",
+      "checkedAt": "2026-12-10T22:05:16.966Z",
+      "sourceHash": "5df7ac160fd8ea25d5b9437d63fe5c1b17956a74660503147e790234b81a4b83"
     },
     {
       "id": "src-aaf0bf4872c3360bab9f60f4",
@@ -4649,25 +4665,106 @@
       "short": "TREAS-PAR-20261210",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "sourceHash": "e236671bb45657c093cdee143a87363c859915899203cc4251e94cdecf45eb2c",
-      "retrievedAt": "2026-12-10T21:05:59.426Z",
+      "retrievedAt": "2026-12-10T22:05:16.974Z",
       "evidenceKind": "macro"
+    },
+    {
+      "id": "src-fd4e4b2ac67cbbe5507866a6",
+      "name": "BEA Release Schedule",
+      "short": "BEA-SCHED-20261210",
+      "url": "https://www.bea.gov/news/schedule",
+      "sourceHash": "d95bf61208c5c6c7925692f9a1dcb68141cfed6808f3c627de3d327ed28900c0",
+      "retrievedAt": "2026-12-10T22:05:17.022Z",
+      "evidenceKind": "calendar"
+    },
+    {
+      "id": "src-cd73bb9c4183c7a4c440b03f",
+      "name": "Costco Wholesale Corp SEC submissions (CIK 0000909832)",
+      "short": "SEC-COST-SUB-20261210",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "sourceHash": "196fe54241badb6f65dc87847201df60e6c6b74cdfe79ce821c6ec6da1ab29ad",
+      "retrievedAt": "2026-12-10T22:05:17.070Z",
+      "evidenceKind": "research"
+    },
+    {
+      "id": "src-56f8b6cf9289eb812069329d",
+      "name": "INDEX:CN:SZSE",
+      "short": "INDEX:CN:SZSE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/399001.SZ?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:17.101Z",
+      "checkedAt": "2026-12-10T22:05:17.101Z",
+      "sourceHash": "8b305a98dd0f6eda7b3371665365019ff5047f77653c2a56ae1187a2c939e33f"
+    },
+    {
+      "id": "src-fe3255ea546db4b012c0272c",
+      "name": "FOMC Meeting Calendar and Materials",
+      "short": "FED-FOMC-CAL-20261210",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "sourceHash": "1c620737194614af410aaa1392b0a75570024ba85729712b2c0bb627552824e3",
+      "retrievedAt": "2026-12-10T22:05:17.165Z",
+      "evidenceKind": "calendar"
+    },
+    {
+      "id": "src-d842e972a4aec4350bb2cdef",
+      "name": "EQUITY:US:MSFT",
+      "short": "EQUITY:US:MSFT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:17.260Z",
+      "checkedAt": "2026-12-10T22:05:17.260Z",
+      "sourceHash": "13c3c9da4f793ed27c7eefc65c0e7a6a09509615f60c949267d5c57beba6329e"
+    },
+    {
+      "id": "src-8643b00128d4e9e8714ecbb3",
+      "name": "Costco Wholesale Corp Form 8-K filed 2026-12-10",
+      "short": "SEC-COST-8K-20261210",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm",
+      "sourceHash": "d0e7163444eef57accc320ffb612100ed6c4fb0bd0d3c3dca8067b268f9edffc",
+      "retrievedAt": "2026-12-10T22:05:20.314Z",
+      "evidenceKind": "research"
+    },
+    {
+      "id": "src-d710626606bba04bd08ad849",
+      "name": "INDEX:CN:CHINEXT",
+      "short": "INDEX:CN:CHINEXT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/399006.SZ?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:20.390Z",
+      "checkedAt": "2026-12-10T22:05:20.390Z",
+      "sourceHash": "22276a46fe28850a2cca76eac17698cf5b6b521c0e78130e3377c0510569e399"
+    },
+    {
+      "id": "src-53b820fcb819eddffa7ffe8f",
+      "name": "伊朗称在霍尔木兹海峡击落美军无人机",
+      "short": "NBD-IRAN-DRONE-4675337",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675337.html",
+      "sourceHash": "49a91aaace733f726eb3f3d00dfd168c8b999754ad22b0ef8dd762b4343307c0",
+      "retrievedAt": "2026-12-10T22:05:21.062Z",
+      "evidenceKind": "news"
+    },
+    {
+      "id": "src-bb5b2ae93be6a4eb855fe14d",
+      "name": "现货白银价格跌超8%",
+      "short": "NBD-SILVER-SLUMP-4675342",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675342.html",
+      "sourceHash": "c4da320b8af07b7758c9d4dff4258a1726e7a366d8eb0a7e618852c51322a064",
+      "retrievedAt": "2026-12-10T22:05:21.098Z",
+      "evidenceKind": "market"
     },
     {
       "id": "src-34668c6d731a57ed1c1023dc",
       "name": "EQUITY:US:NVDA",
       "short": "EQUITY:US:NVDA",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:59.513Z",
-      "checkedAt": "2026-12-10T21:05:59.513Z",
-      "sourceHash": "a4da66ffe0e8d3f2316f648789a976cfb525690bc56168568b5cb2babea7f116"
+      "retrievedAt": "2026-12-10T22:05:21.273Z",
+      "checkedAt": "2026-12-10T22:05:21.273Z",
+      "sourceHash": "8aa4ccd964595e8098817ef44ad892493aaf1b8c23c777a7b4b1c1273a3004ba"
     },
     {
-      "id": "src-bd4891c6dd06ab3866656691",
-      "name": "Broadcom Inc. Q4 and FY2026 results press release (Exhibit 99.1)",
-      "short": "SEC-AVGO-EX991-20261209",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-      "sourceHash": "6964feec6a1938801c728a0289723bc95898029cbd36665b9126ff37deaab53a",
-      "retrievedAt": "2026-12-10T21:05:59.582Z",
+      "id": "src-db674988d6f3569f2a91cf57",
+      "name": "Costco fiscal 2027 first quarter results press release (Exhibit 99.1)",
+      "short": "SEC-COST-EX991-20261210",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "sourceHash": "5963ccae1f9e57cb16c1693f961198644a0e615aea83a68fccc44c570ababbc3",
+      "retrievedAt": "2026-12-10T22:05:21.306Z",
       "evidenceKind": "research"
     },
     {
@@ -4675,54 +4772,9 @@
       "name": "INDEX:CN:STAR50",
       "short": "INDEX:CN:STAR50",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/000688.SS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:05:59.689Z",
-      "checkedAt": "2026-12-10T21:05:59.689Z",
-      "sourceHash": "b9baf23efadbab823b2344ce66bde1bac0ad64eb6f6c3b46fa98b684977433f4"
-    },
-    {
-      "id": "src-c0914e7cd9e3fa50e33124de",
-      "name": "美国关键数据公布，黄金白银价格直线跳水",
-      "short": "NBD-CPI-GOLD-4675172",
-      "url": "https://www.nbd.com.cn/articles/2026-12-10/4675172.html",
-      "sourceHash": "2edb871b5a459b0ddb1c2426fb4174d4619f6c1e71e3f42262c474ac7c8422b0",
-      "retrievedAt": "2026-12-10T21:06:00.443Z",
-      "evidenceKind": "market"
-    },
-    {
-      "id": "src-d6e4839cc3baffe30480b0f7",
-      "name": "解读中央经济工作会议：财政政策新增有效二字，首提健全增收节支机制",
-      "short": "NBD-CEWC-FISCAL-4675286",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675286.html",
-      "sourceHash": "63551421dcb3aba340bddf3b78052ed933f870019cf32e372e585f22a4e86da3",
-      "retrievedAt": "2026-12-10T21:06:00.495Z",
-      "evidenceKind": "news"
-    },
-    {
-      "id": "src-e67b9f5269cab2dbd60a5266",
-      "name": "美股集体低开；中央经济工作会议重磅定调丨每经晚参",
-      "short": "NBD-LATECAN-4675178",
-      "url": "https://www.nbd.com.cn/articles/2026-12-10/4675178.html",
-      "sourceHash": "17b6224e743b7fca8fce074212865a3cf06211acb8c1796c1eaa3325005fbffc",
-      "retrievedAt": "2026-12-10T21:06:00.550Z",
-      "evidenceKind": "news"
-    },
-    {
-      "id": "src-184a3aed61d874af1cc937af",
-      "name": "EQUITY:US:GOOGL",
-      "short": "EQUITY:US:GOOGL",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:00.598Z",
-      "checkedAt": "2026-12-10T21:06:00.598Z",
-      "sourceHash": "4068cf37db1ca240e2cd270b70cc5c906fc8b56f98ec8769353b6f24f66847a1"
-    },
-    {
-      "id": "src-c7ebed6429fdab05af3d4e37",
-      "name": "INDEX:CN:CSI300",
-      "short": "INDEX:CN:CSI300",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/000300.SS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:00.600Z",
-      "checkedAt": "2026-12-10T21:06:00.600Z",
-      "sourceHash": "efdc9a2e52edb52dbf6a569efd82384f5e6d4da1bd132c29199fb2e81ee1c22f"
+      "retrievedAt": "2026-12-10T22:05:21.386Z",
+      "checkedAt": "2026-12-10T22:05:21.386Z",
+      "sourceHash": "fe1faae90c81ca9c2ec54090292030f08900b5bb760e8e8b68ecd69041144534"
     },
     {
       "id": "src-4b917282a1356cc82407a7e5",
@@ -4730,16 +4782,43 @@
       "short": "EIA-STEO-20261210",
       "url": "https://www.eia.gov/outlooks/steo/",
       "sourceHash": "4bc7c7d4df1eb2a6aee9f9f15ef26c3125cd5b11bf7b6890c796ccc0889594b3",
-      "retrievedAt": "2026-12-10T21:06:00.843Z",
+      "retrievedAt": "2026-12-10T22:05:21.400Z",
       "evidenceKind": "macro"
     },
     {
-      "id": "src-d20742bc0c087e1a9a5881c8",
-      "name": "前高层及其妻子等人涉洗黑钱2100万港元被廉政公署起诉，国泰君安国际回应",
-      "short": "NBD-ICAC-4675287",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675287.html",
-      "sourceHash": "b33f7c58d63e8e3d74ecad889e7e9b908cb35abc837eb7e14fe9f50b8d69f55d",
-      "retrievedAt": "2026-12-10T21:06:00.894Z",
+      "id": "src-bebadfe6564619f86d29f352",
+      "name": "美元录得年内最大单日涨幅",
+      "short": "NBD-USD-RALLY-4675334",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675334.html",
+      "sourceHash": "c99e2014c9fd21498964b9f9c004290e7199670b7bdf25b277e23102e37d08d8",
+      "retrievedAt": "2026-12-10T22:05:21.468Z",
+      "evidenceKind": "market"
+    },
+    {
+      "id": "src-184a3aed61d874af1cc937af",
+      "name": "EQUITY:US:GOOGL",
+      "short": "EQUITY:US:GOOGL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:21.550Z",
+      "checkedAt": "2026-12-10T22:05:21.550Z",
+      "sourceHash": "af0450f0c98496f449397e209234c66ec2afce9a0cdf8805379f0e0010faa6e0"
+    },
+    {
+      "id": "src-c7ebed6429fdab05af3d4e37",
+      "name": "INDEX:CN:CSI300",
+      "short": "INDEX:CN:CSI300",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/000300.SS?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:21.635Z",
+      "checkedAt": "2026-12-10T22:05:21.635Z",
+      "sourceHash": "7a473bef5ea07761a14d915fa43e262103deec2871cc6d523bb40b290d02bf23"
+    },
+    {
+      "id": "src-43faa63de0f9842aa7c3278b",
+      "name": "开市客公司第一财季总营收757.7亿美元",
+      "short": "NBD-COSTCO-Q1-4675341",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675341.html",
+      "sourceHash": "61f778ec0e960cbf64a461c89f2918a304bec4fa8b46193dd90dd12bdaf29f61",
+      "retrievedAt": "2026-12-10T22:05:21.790Z",
       "evidenceKind": "market"
     },
     {
@@ -4747,603 +4826,585 @@
       "name": "EQUITY:US:AMZN",
       "short": "EQUITY:US:AMZN",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:00.897Z",
-      "checkedAt": "2026-12-10T21:06:00.897Z",
-      "sourceHash": "8e2b5eb8b8d9df476bb7b41b9081980a3755b07459bce3f7f9e560ce71798b99"
+      "retrievedAt": "2026-12-10T22:05:21.872Z",
+      "checkedAt": "2026-12-10T22:05:21.872Z",
+      "sourceHash": "a77462cc19569670359439f9962d9b0623c428ac9246ae59026214263a5dab8e"
     },
     {
       "id": "src-eaadd6d97d93eb6207a16fc2",
       "name": "INDEX:CN:CSI500",
       "short": "INDEX:CN:CSI500",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/000905.SS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:00.962Z",
-      "checkedAt": "2026-12-10T21:06:00.962Z",
-      "sourceHash": "48f14880c5772a924676f6435f10e82e366883677ecb89007d2844907bfeba49"
-    },
-    {
-      "id": "src-78e6f09e34616fdc208b1d39",
-      "name": "EQUITY:US:META",
-      "short": "EQUITY:US:META",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:01.078Z",
-      "checkedAt": "2026-12-10T21:06:01.078Z",
-      "sourceHash": "f4543d0f1f475513514bb8289148b71b0767cd65df4cf073bcc151515bdcd582"
-    },
-    {
-      "id": "src-02106bf014ff0a8961ad73fe",
-      "name": "以色列议会召开特别全体会议 对新政府举行信任投票",
-      "short": "NBD-ISRAEL-4675264",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675264.html",
-      "sourceHash": "72918d160950da89be73dda542fb2af98056c29d36bdaf711bd714c8e79f692f",
-      "retrievedAt": "2026-12-10T21:06:01.099Z",
-      "evidenceKind": "news"
-    },
-    {
-      "id": "src-34bca50b53334f82f208d557",
-      "name": "INDEX:HK:HSI",
-      "short": "INDEX:HK:HSI",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:01.147Z",
-      "checkedAt": "2026-12-10T21:06:01.147Z",
-      "sourceHash": "d507f3fdb4f4bb52eba952c320926c73600db9221d52156bce2c7f1b2b09ba63"
-    },
-    {
-      "id": "src-6296613e58b80d5a2541b2bc",
-      "name": "EQUITY:US:TSLA",
-      "short": "EQUITY:US:TSLA",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:01.213Z",
-      "checkedAt": "2026-12-10T21:06:01.213Z",
-      "sourceHash": "2b619a85abb7c9128c3f0979e5508228aa711f45e7e6014a38138e1031f54336"
-    },
-    {
-      "id": "src-977e21a36fbe85aa82e451f4",
-      "name": "INDEX:HK:HSTECH",
-      "short": "INDEX:HK:HSTECH",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/HSTECH.HK?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:01.273Z",
-      "checkedAt": "2026-12-10T21:06:01.273Z",
-      "sourceHash": "afd7dca45450ff814e427770c9937a9125b291831667369269bf85091798f9cd"
-    },
-    {
-      "id": "src-b895a40e03eede5d72a7886e",
-      "name": "中国人民银行公开市场业务交易公告",
-      "short": "PBC-OMO-20261210",
-      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html",
-      "sourceHash": "9dd41b3469020f8b87641fcd79219e045253e24605b5e9b80e1a693dbebfc89f",
-      "retrievedAt": "2026-12-10T21:06:02.072Z",
-      "evidenceKind": "official"
-    },
-    {
-      "id": "src-2330b34d03dae5a96933f1cd",
-      "name": "EQUITY:US:AVGO",
-      "short": "EQUITY:US:AVGO",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.154Z",
-      "checkedAt": "2026-12-10T21:06:02.154Z",
-      "sourceHash": "9d7e79edcd329a5118e7555168fea9865aa4141bc222705e77a21b0edbe24c94"
-    },
-    {
-      "id": "src-c0124b191492ac42ab36d935",
-      "name": "INDEX:HK:HSCEI",
-      "short": "INDEX:HK:HSCEI",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSCE?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.222Z",
-      "checkedAt": "2026-12-10T21:06:02.222Z",
-      "sourceHash": "9759cc37595156aa47b9063f4d8b2b404236bc72ed8fa20c48e288b7b3735eea"
-    },
-    {
-      "id": "src-6c0e86c9d9d00b20a083c934",
-      "name": "EQUITY:US:AMD",
-      "short": "EQUITY:US:AMD",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.281Z",
-      "checkedAt": "2026-12-10T21:06:02.281Z",
-      "sourceHash": "3959c265e5a6d0275f351c95dfc955dbc5f6573c6061ecff8330c4e4b4726062"
-    },
-    {
-      "id": "src-d72e220f5f535c1245072385",
-      "name": "INDEX:US:SP500",
-      "short": "INDEX:US:SP500",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.332Z",
-      "checkedAt": "2026-12-10T21:06:02.332Z",
-      "sourceHash": "934f07cc20513fbe501e034b8952b635a44b71c6e82e98b06302f5b24a560b99"
-    },
-    {
-      "id": "src-a5c669eb8928b350011058da",
-      "name": "EQUITY:US:INTC",
-      "short": "EQUITY:US:INTC",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.426Z",
-      "checkedAt": "2026-12-10T21:06:02.426Z",
-      "sourceHash": "1a922a61d65a85628040cb43e279f82a5799f0280c4ce0eb6b02c68c55d143cd"
-    },
-    {
-      "id": "src-4a57b5e12b1c7830f0336dc8",
-      "name": "INDEX:US:NASDAQ",
-      "short": "INDEX:US:NASDAQ",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.479Z",
-      "checkedAt": "2026-12-10T21:06:02.479Z",
-      "sourceHash": "5ed5acf81325ba864dea3751d3b7820be9028828c2007fedf3fc1b9ea14d6332"
-    },
-    {
-      "id": "src-70af4ac28d8d6ef5cfa64a82",
-      "name": "中央经济工作会议在北京举行",
-      "short": "GOV-CN-CEWC-20261210",
-      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
-      "sourceHash": "0d0183fc03719c2f52c94542fb2fb341de5ec6a9e9e2168ac6b8bdbff1e74be3",
-      "retrievedAt": "2026-12-10T21:06:02.482Z",
-      "evidenceKind": "official"
-    },
-    {
-      "id": "src-772408f27845565f1128d60a",
-      "name": "EQUITY:US:MU",
-      "short": "EQUITY:US:MU",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.536Z",
-      "checkedAt": "2026-12-10T21:06:02.536Z",
-      "sourceHash": "8b97c6d750bb4bb7acb7b2a2820f0ad69a7674e12a39a58e89c0e19f36557344"
-    },
-    {
-      "id": "src-e0bb5fd1bca46282849a8b5f",
-      "name": "INDEX:US:NDX",
-      "short": "INDEX:US:NDX",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.543Z",
-      "checkedAt": "2026-12-10T21:06:02.543Z",
-      "sourceHash": "24ad2565771b64303903d73e1aca996bf2d196f0ef177adba82d40b8aae6df9b"
-    },
-    {
-      "id": "src-2c82f404902c9e27e70a5709",
-      "name": "EQUITY:US:ARM",
-      "short": "EQUITY:US:ARM",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ARM?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.588Z",
-      "checkedAt": "2026-12-10T21:06:02.588Z",
-      "sourceHash": "0a5e3133b88215ffe92f87ba7e6c108150430d65a271801215507ee98d1f909f"
-    },
-    {
-      "id": "src-4c2724acd20f3bf712e1b9a9",
-      "name": "INDEX:US:DOW",
-      "short": "INDEX:US:DOW",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.595Z",
-      "checkedAt": "2026-12-10T21:06:02.595Z",
-      "sourceHash": "a170c6bcccac59bc7a4e067b5e308e5f99faa17298e9c1e9de82507f344c4b5e"
-    },
-    {
-      "id": "src-3f3171fa7d078be4fc2861fa",
-      "name": "INDEX:US:RUSSELL2000",
-      "short": "INDEX:US:RUSSELL2000",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.651Z",
-      "checkedAt": "2026-12-10T21:06:02.651Z",
-      "sourceHash": "62c690fd35401e7c935abe8b3f3441d4f33a991d183f6d8bedd32846757a139a"
-    },
-    {
-      "id": "src-a1855a700abc50828e0dbe10",
-      "name": "EQUITY:US:TSM",
-      "short": "EQUITY:US:TSM",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.656Z",
-      "checkedAt": "2026-12-10T21:06:02.656Z",
-      "sourceHash": "4660ba76223da0e0c544a773c0f56302804531a7fad91be44f2858f738bac798"
-    },
-    {
-      "id": "src-8793bfe1c682ddb7a690b48f",
-      "name": "EQUITY:US:ASML",
-      "short": "EQUITY:US:ASML",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.705Z",
-      "checkedAt": "2026-12-10T21:06:02.705Z",
-      "sourceHash": "d78e6f89c870190c2124477fcef8075c108ed64557b84995a6a6e49ce4afbc89"
-    },
-    {
-      "id": "src-db321b256a90919f12e35781",
-      "name": "INDEX:JP:NIKKEI225",
-      "short": "INDEX:JP:NIKKEI225",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.738Z",
-      "checkedAt": "2026-12-10T21:06:02.738Z",
-      "sourceHash": "ff16d64fed23fafd49b2f0ad5ae9a5f83208abe0382eed2eb91da4c08d12016d"
-    },
-    {
-      "id": "src-38299ba2f9df25e3bf2df111",
-      "name": "EQUITY:US:ORCL",
-      "short": "EQUITY:US:ORCL",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.763Z",
-      "checkedAt": "2026-12-10T21:06:02.763Z",
-      "sourceHash": "057f0d321dcc795ba5cc5bdf6eed14298097637caedc55667c661a92ad1d5b73"
-    },
-    {
-      "id": "src-440d8c358ccf2eb5de026ded",
-      "name": "INDEX:EU:STOXX50",
-      "short": "INDEX:EU:STOXX50",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.808Z",
-      "checkedAt": "2026-12-10T21:06:02.808Z",
-      "sourceHash": "ef16d8ab3b59df12ad27879a9f157f4a4f9e52f8e4c6db43d131a962ab8fbeee"
-    },
-    {
-      "id": "src-a9fc80df8ffb235e6cd0d757",
-      "name": "EQUITY:US:CRM",
-      "short": "EQUITY:US:CRM",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.823Z",
-      "checkedAt": "2026-12-10T21:06:02.823Z",
-      "sourceHash": "2723613e78f0a8c82a2769f1282f35c8441952aadbb907f0c833ae919c18eca8"
-    },
-    {
-      "id": "src-d0f06544a61c10ea97899aa0",
-      "name": "CRYPTO:BTC:USD",
-      "short": "CRYPTO:BTC:USD",
-      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
-      "retrievedAt": "2026-12-10T21:06:02.837Z",
-      "checkedAt": "2026-12-10T21:06:02.837Z",
-      "sourceHash": "c7f935d0a710e8a8f12776b45315b1d29ae559ffe4c53148b9d98559ca12485a"
-    },
-    {
-      "id": "src-61b7dcccf93560ea56eb3187",
-      "name": "CRYPTO:ETH:USD",
-      "short": "CRYPTO:ETH:USD",
-      "url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker",
-      "retrievedAt": "2026-12-10T21:06:02.870Z",
-      "checkedAt": "2026-12-10T21:06:02.870Z",
-      "sourceHash": "60f7a5332d13ea36c8cd9171d0468118a828f2cf2977b9fbeacb2d66ca1223b2"
-    },
-    {
-      "id": "src-5022e6cea2b9157cf6b11a77",
-      "name": "EQUITY:US:ADBE",
-      "short": "EQUITY:US:ADBE",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.880Z",
-      "checkedAt": "2026-12-10T21:06:02.880Z",
-      "sourceHash": "7cb780009f90ca7e23648f36383c545f7784294e41f492456d0ecf205711ab4a"
-    },
-    {
-      "id": "src-ff3513c8c5dcb5dca0085f61",
-      "name": "CRYPTO:SOL:USD",
-      "short": "CRYPTO:SOL:USD",
-      "url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
-      "retrievedAt": "2026-12-10T21:06:02.895Z",
-      "checkedAt": "2026-12-10T21:06:02.895Z",
-      "sourceHash": "442a00dcc39ca309855490ffdc9fcd88c5bbfebd4eb8a196477efc925c3aa87a"
-    },
-    {
-      "id": "src-620ca0f9ff9da68ab66b8b1c",
-      "name": "EQUITY:US:NOW",
-      "short": "EQUITY:US:NOW",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.932Z",
-      "checkedAt": "2026-12-10T21:06:02.932Z",
-      "sourceHash": "eb292297c4418b8676713bd16d1834ce804f8c9573426abb514e31b8f8cc10fd"
-    },
-    {
-      "id": "src-a9cf54901e28ec9b25fe355d",
-      "name": "EQUITY:US:PLTR",
-      "short": "EQUITY:US:PLTR",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:02.941Z",
-      "checkedAt": "2026-12-10T21:06:02.941Z",
-      "sourceHash": "188d69f581b06ced376b2ec7e5d791736a79cdba0468b079a8cdc8a2dba4e72f"
-    },
-    {
-      "id": "src-e73683bca4f7778e43d2f1e8",
-      "name": "CRYPTO:PEPE:USD",
-      "short": "CRYPTO:PEPE:USD",
-      "url": "https://api.exchange.coinbase.com/products/PEPE-USD/ticker",
-      "retrievedAt": "2026-12-10T21:06:02.948Z",
-      "checkedAt": "2026-12-10T21:06:02.948Z",
-      "sourceHash": "1d67756d6ae59bfdab998a1cb4afd1aae31751b49706d335e5a40e2a741c4e89"
-    },
-    {
-      "id": "src-219ba892243f0871c11511b2",
-      "name": "CRYPTO:HYPE:USD",
-      "short": "CRYPTO:HYPE:USD",
-      "url": "https://api.exchange.coinbase.com/products/HYPE-USD/ticker",
-      "retrievedAt": "2026-12-10T21:06:02.959Z",
-      "checkedAt": "2026-12-10T21:06:02.959Z",
-      "sourceHash": "34840edb155ae645ef49ba8cc4895ecf4e83b74365ba3b6f2c36facdb179c90d"
-    },
-    {
-      "id": "src-15f5b79b32cba97e05e23d60",
-      "name": "EQUITY:US:SNOW",
-      "short": "EQUITY:US:SNOW",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SNOW?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.038Z",
-      "checkedAt": "2026-12-10T21:06:03.038Z",
-      "sourceHash": "e8de27560b215d139d108749f237e95d43ef1cd78c97e44a3ea7938a4d443feb"
-    },
-    {
-      "id": "src-c3ce3ea19c5e3ff913bc8e44",
-      "name": "EQUITY:US:NET",
-      "short": "EQUITY:US:NET",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NET?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.083Z",
-      "checkedAt": "2026-12-10T21:06:03.083Z",
-      "sourceHash": "19c2697ebc2fe3c54aa70dfda439f375681b25e0a882eee879630229c504561d"
-    },
-    {
-      "id": "src-dee9c47e788eb3b5e9957de0",
-      "name": "FX:DXY",
-      "short": "FX:DXY",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.098Z",
-      "checkedAt": "2026-12-10T21:06:03.098Z",
-      "sourceHash": "d346463bf4d91098a3c9e1f59b56cd0daf738c1de87f2582a389ba5798908edb"
-    },
-    {
-      "id": "src-ff2cf19ea64f05b5a5a53285",
-      "name": "EQUITY:US:CRWD",
-      "short": "EQUITY:US:CRWD",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRWD?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.151Z",
-      "checkedAt": "2026-12-10T21:06:03.151Z",
-      "sourceHash": "647ef114714c370fe58d2443b3654ea0fbb135f337235aba40a9764bcd6bdc8f"
-    },
-    {
-      "id": "src-8d5d7352d4aa06cef2c4c9c8",
-      "name": "FX:USDCNY",
-      "short": "FX:USDCNY",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNY%3DX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.169Z",
-      "checkedAt": "2026-12-10T21:06:03.169Z",
-      "sourceHash": "3504398df1a3c8957a31134c494ca4f2f5f7550ebb42e1008afa635becb5b0ed"
-    },
-    {
-      "id": "src-b9c9b43f7a4ebde198fdf0e4",
-      "name": "EQUITY:US:DDOG",
-      "short": "EQUITY:US:DDOG",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DDOG?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.208Z",
-      "checkedAt": "2026-12-10T21:06:03.208Z",
-      "sourceHash": "548380493224e1baff5bbfa0d139f6a8be7204d654596b011af551fda1790804"
-    },
-    {
-      "id": "src-3d44a550fc9b64a2d1f171c2",
-      "name": "FX:USDCNH",
-      "short": "FX:USDCNH",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNH%3DX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.227Z",
-      "checkedAt": "2026-12-10T21:06:03.227Z",
-      "sourceHash": "7c3d7b90516e967bbb211f666ae4aae8d0d27ba4c7dc6be8927d0a4abe263c49"
-    },
-    {
-      "id": "src-326f0b6e68e52c485af15110",
-      "name": "EQUITY:US:COIN",
-      "short": "EQUITY:US:COIN",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.264Z",
-      "checkedAt": "2026-12-10T21:06:03.264Z",
-      "sourceHash": "dd6d9bba6c6b10ee74e08abf5f9f47d38cd1707cf37435e02a5d7a01ee31b1dc"
-    },
-    {
-      "id": "src-65479f4ce02fa594db0ce3a7",
-      "name": "EQUITY:US:MSTR",
-      "short": "EQUITY:US:MSTR",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.318Z",
-      "checkedAt": "2026-12-10T21:06:03.318Z",
-      "sourceHash": "7d58cc9227d1865ceebd054f82a005ecec42fc0959f2d640d19484b0bcb252f9"
-    },
-    {
-      "id": "src-8ada3bfad620c0aaad97dfef",
-      "name": "METAL:XAGUSD",
-      "short": "METAL:XAGUSD",
-      "url": "https://api.gold-api.com/price/XAG",
-      "retrievedAt": "2026-12-10T21:06:03.569Z",
-      "checkedAt": "2026-12-10T21:06:03.569Z",
-      "sourceHash": "14652b905f697565fc6c96fd7b1b85cc463349258316125863c40f94057a58d3"
-    },
-    {
-      "id": "src-395e439b7112bf85673a6beb",
-      "name": "METAL:XAUUSD",
-      "short": "METAL:XAUUSD",
-      "url": "https://api.gold-api.com/price/XAU",
-      "retrievedAt": "2026-12-10T21:06:03.588Z",
-      "checkedAt": "2026-12-10T21:06:03.588Z",
-      "sourceHash": "271e9ec1a36fc8a92513489e32be7e32cfdd33b56605be847b100109909b5115"
-    },
-    {
-      "id": "src-f870632d144ef25b5d81e0d5",
-      "name": "EQUITY:US:BRK.B",
-      "short": "EQUITY:US:BRK.B",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.663Z",
-      "checkedAt": "2026-12-10T21:06:03.663Z",
-      "sourceHash": "409b04d6d17b3cb4f09b099c7af43816f72a7c6c2eebca8a7f207fa1a6d880f9"
-    },
-    {
-      "id": "src-d9a47ba66192b3c04bc8f3f6",
-      "name": "ENERGY:WTI",
-      "short": "ENERGY:WTI",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.714Z",
-      "checkedAt": "2026-12-10T21:06:03.714Z",
-      "sourceHash": "5ecd18ec7578b1fe54a187afb0ae30e2e09dbfaf24f580e9478554e7e5cf872e"
-    },
-    {
-      "id": "src-b4c33f217cb4617da7b6dc01",
-      "name": "EQUITY:US:BLK",
-      "short": "EQUITY:US:BLK",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BLK?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.717Z",
-      "checkedAt": "2026-12-10T21:06:03.717Z",
-      "sourceHash": "5dd014c5bed1361adafda21a595af6404b3fe9de6bc9d9ca5782906f1f68fbab"
-    },
-    {
-      "id": "src-9df907448534d3354922f821",
-      "name": "EQUITY:US:BX",
-      "short": "EQUITY:US:BX",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.775Z",
-      "checkedAt": "2026-12-10T21:06:03.775Z",
-      "sourceHash": "2a7f9f8b51c91f126b00369b02c32b37570c2431b3405421e5b96bf176e6874d"
-    },
-    {
-      "id": "src-26ff2eb73a677d2c0cb8a3e4",
-      "name": "RATE:US2Y",
-      "short": "RATE:US2Y",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "retrievedAt": "2026-12-10T21:06:03.803Z",
-      "checkedAt": "2026-12-10T21:06:03.803Z",
-      "sourceHash": "1e143f7de471a7f190a6ce08916daef9903a45348faafb7155922136f6c4a232"
-    },
-    {
-      "id": "src-7169e336e7f73bbd1e2d1f54",
-      "name": "EQUITY:US:KKR",
-      "short": "EQUITY:US:KKR",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KKR?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:03.956Z",
-      "checkedAt": "2026-12-10T21:06:03.956Z",
-      "sourceHash": "b37d60964a93264da11a504241ce3bb1e633cb70f5d87b4a6cf74d5e6c9979a2"
-    },
-    {
-      "id": "src-483e50fe4cc003e84c411bec",
-      "name": "RATE:US10Y",
-      "short": "RATE:US10Y",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.002Z",
-      "checkedAt": "2026-12-10T21:06:04.002Z",
-      "sourceHash": "2f333d1f6ae6cba7b508a857f3273287db57d2b79174946fc3c9155aeafc2045"
-    },
-    {
-      "id": "src-9641ed6e3e9256c44410b13f",
-      "name": "EQUITY:US:APO",
-      "short": "EQUITY:US:APO",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/APO?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.061Z",
-      "checkedAt": "2026-12-10T21:06:04.061Z",
-      "sourceHash": "b08db52b78a21bc7df81c86279eb93930d82b1f1ea6c3c8c407c691b238d926b"
-    },
-    {
-      "id": "src-a7554f3c5fd773eea8743645",
-      "name": "VOL:VIX",
-      "short": "VOL:VIX",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.068Z",
-      "checkedAt": "2026-12-10T21:06:04.068Z",
-      "sourceHash": "9c26042335ceacaf4edec1b8b5725c969d066ba3964622ff6ce4e521d848b9e7"
-    },
-    {
-      "id": "src-177a579934a7c61da3eda551",
-      "name": "EQUITY:US:ARES",
-      "short": "EQUITY:US:ARES",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ARES?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.125Z",
-      "checkedAt": "2026-12-10T21:06:04.125Z",
-      "sourceHash": "37211e519742ab0d95a0a34bbc5a2bc03d1e961ea6b6453715f319cfc0fe3611"
-    },
-    {
-      "id": "src-3f9155e9bb026d51e16a0b29",
-      "name": "EQUITY:US:OWL",
-      "short": "EQUITY:US:OWL",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/OWL?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.127Z",
-      "checkedAt": "2026-12-10T21:06:04.127Z",
-      "sourceHash": "dfd1cb1c5432d5e7960292463570ee1984941357cd98378a67bff0de056acfd8"
-    },
-    {
-      "id": "src-cea9af858dc05581bdc0e5e5",
-      "name": "EQUITY:US:BN",
-      "short": "EQUITY:US:BN",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BN?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.176Z",
-      "checkedAt": "2026-12-10T21:06:04.176Z",
-      "sourceHash": "9008188b662bca322822829ad7ce847bdc0204a0d06fa118cbfe0110d52d27b6"
-    },
-    {
-      "id": "src-eb442cf33996fa78a3fa09c9",
-      "name": "EQUITY:US:BAM",
-      "short": "EQUITY:US:BAM",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BAM?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.190Z",
-      "checkedAt": "2026-12-10T21:06:04.190Z",
-      "sourceHash": "8e2409c3b426fc9fd0228b753486f90938c85ea9313cf72dcdf80fffedec2ab9"
-    },
-    {
-      "id": "src-921d9df8692f2f48f9e01166",
-      "name": "EQUITY:US:CG",
-      "short": "EQUITY:US:CG",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CG?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.227Z",
-      "checkedAt": "2026-12-10T21:06:04.227Z",
-      "sourceHash": "eda0d991ebc984903b81a86f9b7067c9b59aa018fc73d857469b8119424f6d05"
-    },
-    {
-      "id": "src-6facdc12d1f68f042abf8250",
-      "name": "EQUITY:US:TROW",
-      "short": "EQUITY:US:TROW",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TROW?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.253Z",
-      "checkedAt": "2026-12-10T21:06:04.253Z",
-      "sourceHash": "f5e7ba5e6930c04dcfb90e0382f0b19825bb2925df61358f33b1e91d8d2e8d00"
-    },
-    {
-      "id": "src-237d29e211c4e002af0208a6",
-      "name": "EQUITY:US:BEN",
-      "short": "EQUITY:US:BEN",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BEN?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.277Z",
-      "checkedAt": "2026-12-10T21:06:04.277Z",
-      "sourceHash": "a65ab8e02d0c7f7ba16b3a75f1f27e43829159fbfcb260d9e541350cbd33004e"
-    },
-    {
-      "id": "src-b9801499a70677bb015b218e",
-      "name": "EQUITY:US:SCHW",
-      "short": "EQUITY:US:SCHW",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHW?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.312Z",
-      "checkedAt": "2026-12-10T21:06:04.312Z",
-      "sourceHash": "a43ac9a933dff67cfdb4a1cca0313fc91b36006a243735044d41d6d4bb1640ac"
-    },
-    {
-      "id": "src-65538695782361cfffb29020",
-      "name": "EQUITY:US:IBKR",
-      "short": "EQUITY:US:IBKR",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBKR?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.363Z",
-      "checkedAt": "2026-12-10T21:06:04.363Z",
-      "sourceHash": "4930749033ef21929cebbbfb508ca48bd0fce5008329132ad730a6241badc523"
-    },
-    {
-      "id": "src-563aa0dacd1aa03dcee1ad85",
-      "name": "EQUITY:US:GS",
-      "short": "EQUITY:US:GS",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.366Z",
-      "checkedAt": "2026-12-10T21:06:04.366Z",
-      "sourceHash": "a5dc5459cf9436a73f86dbe6b0f18457d749099da743bd12804828a2d098ff4f"
-    },
-    {
-      "id": "src-81b168263e538041e104ad36",
-      "name": "EQUITY:US:MS",
-      "short": "EQUITY:US:MS",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MS?range=1d&interval=1m",
-      "retrievedAt": "2026-12-10T21:06:04.424Z",
-      "checkedAt": "2026-12-10T21:06:04.424Z",
-      "sourceHash": "8db9fe26e46fc0e61d01669da592f840f2b14f020af54465fcf9f19442885af0"
-    },
-    {
-      "id": "src-489b6a1eb29f95e426a52a11",
-      "name": "2026年11月份居民消费价格同比上涨0.6%",
-      "short": "STATS-CN-CPI-20261209",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
-      "sourceHash": "4e7e09b3a19f44806d019af72bb90b1360cc59df8a5aaff1a6887405e6d8fad8",
-      "retrievedAt": "2026-12-10T21:06:04.914Z",
-      "evidenceKind": "macro"
+      "retrievedAt": "2026-12-10T22:05:21.946Z",
+      "checkedAt": "2026-12-10T22:05:21.946Z",
+      "sourceHash": "1dff48619b71f1a7c016c0844ada7b02abe6d48ce216c40a0376241b0e861b07"
     },
     {
       "id": "src-bacb6ee6753c52fd0ea79afe",
       "name": "Weekly U.S. Ending Stocks of Crude Oil (WCESTUS1)",
       "short": "EIA-WCESTUS1-20261210",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
-      "sourceHash": "c9c821f66bfa7614a247f1665ed0e111a1e1a397158f1b8aa5218c00d7b7c641",
-      "retrievedAt": "2026-12-10T21:06:08.081Z",
+      "sourceHash": "9977e0d825a10eca217d543766a70655604f204c04d8bda69d5aa8ca85886586",
+      "retrievedAt": "2026-12-10T22:05:21.974Z",
       "evidenceKind": "macro"
+    },
+    {
+      "id": "src-78e6f09e34616fdc208b1d39",
+      "name": "EQUITY:US:META",
+      "short": "EQUITY:US:META",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.024Z",
+      "checkedAt": "2026-12-10T22:05:22.024Z",
+      "sourceHash": "5408aea332055c7366ea0a0a59d836f9efc1b840a606b6193802de9cc1f3b7f7"
+    },
+    {
+      "id": "src-b42b552aba36647a31f78c50",
+      "name": "恒生指数主连夜盘收跌1.21%，恒生科技指数主连夜盘收跌1.04%",
+      "short": "NBD-HSI-NIGHT-4675336",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675336.html",
+      "sourceHash": "0c8e8c473732baf2e23382dff295fec5efb294c9a541e9da5e90c137b25d04ec",
+      "retrievedAt": "2026-12-10T22:05:22.041Z",
+      "evidenceKind": "market"
+    },
+    {
+      "id": "src-6296613e58b80d5a2541b2bc",
+      "name": "EQUITY:US:TSLA",
+      "short": "EQUITY:US:TSLA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.101Z",
+      "checkedAt": "2026-12-10T22:05:22.101Z",
+      "sourceHash": "9916597fff1f1b67427b99bb856b87b1a4fc20f927f797b0229be24adf5689f4"
+    },
+    {
+      "id": "src-977e21a36fbe85aa82e451f4",
+      "name": "INDEX:HK:HSTECH",
+      "short": "INDEX:HK:HSTECH",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/HSTECH.HK?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.159Z",
+      "checkedAt": "2026-12-10T22:05:22.159Z",
+      "sourceHash": "538051c4db94fc9122769fdb1634f4cc0d7c5b9de3d7e732797aa737935af10f"
+    },
+    {
+      "id": "src-34bca50b53334f82f208d557",
+      "name": "INDEX:HK:HSI",
+      "short": "INDEX:HK:HSI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.161Z",
+      "checkedAt": "2026-12-10T22:05:22.161Z",
+      "sourceHash": "87d1114bbbf0f427351a85f963ec48c60daf4982a3cbed707b4547f959a99dc5"
+    },
+    {
+      "id": "src-2330b34d03dae5a96933f1cd",
+      "name": "EQUITY:US:AVGO",
+      "short": "EQUITY:US:AVGO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.186Z",
+      "checkedAt": "2026-12-10T22:05:22.186Z",
+      "sourceHash": "38b561216d88bde62b5cae29fc615d2e5fcdf3d394ec4004d2f3c7b7681df0c0"
+    },
+    {
+      "id": "src-6c0e86c9d9d00b20a083c934",
+      "name": "EQUITY:US:AMD",
+      "short": "EQUITY:US:AMD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.243Z",
+      "checkedAt": "2026-12-10T22:05:22.243Z",
+      "sourceHash": "f2b6146f8175f4e6f5cbeb59b37968f261d853caa1461ce710fc3764dfef6eef"
+    },
+    {
+      "id": "src-c0124b191492ac42ab36d935",
+      "name": "INDEX:HK:HSCEI",
+      "short": "INDEX:HK:HSCEI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSCE?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.245Z",
+      "checkedAt": "2026-12-10T22:05:22.245Z",
+      "sourceHash": "931285061326eea3f790d94f12058d46542e7b81710ad602c6f29f997fb24c82"
+    },
+    {
+      "id": "src-d72e220f5f535c1245072385",
+      "name": "INDEX:US:SP500",
+      "short": "INDEX:US:SP500",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.263Z",
+      "checkedAt": "2026-12-10T22:05:22.263Z",
+      "sourceHash": "6df603a0b4c4d1feedb719bfe55f317298c37b74e37f74c8a18d06b3eab14424"
+    },
+    {
+      "id": "src-4a57b5e12b1c7830f0336dc8",
+      "name": "INDEX:US:NASDAQ",
+      "short": "INDEX:US:NASDAQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.320Z",
+      "checkedAt": "2026-12-10T22:05:22.320Z",
+      "sourceHash": "02b84301d8519148e9e14147220756d217e2c054650cf33cc9a7cfd449958e5c"
+    },
+    {
+      "id": "src-a5c669eb8928b350011058da",
+      "name": "EQUITY:US:INTC",
+      "short": "EQUITY:US:INTC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.321Z",
+      "checkedAt": "2026-12-10T22:05:22.321Z",
+      "sourceHash": "5855c105a896366730a163c7ab8fe64690ec4b3cc3d943fa145409f591a5ef41"
+    },
+    {
+      "id": "src-772408f27845565f1128d60a",
+      "name": "EQUITY:US:MU",
+      "short": "EQUITY:US:MU",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.338Z",
+      "checkedAt": "2026-12-10T22:05:22.338Z",
+      "sourceHash": "b0d88c1ebbf2aeb013f908c17063c16088139f58a51784de5c7c31fa2fed3731"
+    },
+    {
+      "id": "src-2c82f404902c9e27e70a5709",
+      "name": "EQUITY:US:ARM",
+      "short": "EQUITY:US:ARM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ARM?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.397Z",
+      "checkedAt": "2026-12-10T22:05:22.397Z",
+      "sourceHash": "222cd379b9f3047a44ba2e1e6b5d698fb9d1141642d8644d35a8b31fd56efd99"
+    },
+    {
+      "id": "src-e0bb5fd1bca46282849a8b5f",
+      "name": "INDEX:US:NDX",
+      "short": "INDEX:US:NDX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.408Z",
+      "checkedAt": "2026-12-10T22:05:22.408Z",
+      "sourceHash": "fee82f3760c0646f99e0d704df61b6b47c02ec2ccabba947d93dfb2b69ec710e"
+    },
+    {
+      "id": "src-a1855a700abc50828e0dbe10",
+      "name": "EQUITY:US:TSM",
+      "short": "EQUITY:US:TSM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.418Z",
+      "checkedAt": "2026-12-10T22:05:22.418Z",
+      "sourceHash": "4529f50672d1e3ebcf541718398cec78c509210ff075c4753285a7904cc10c54"
+    },
+    {
+      "id": "src-4c2724acd20f3bf712e1b9a9",
+      "name": "INDEX:US:DOW",
+      "short": "INDEX:US:DOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.421Z",
+      "checkedAt": "2026-12-10T22:05:22.421Z",
+      "sourceHash": "25e07e3368c1ef769c333a46c4ae4924e0fed7d2fcd8b9450808671f1229389a"
+    },
+    {
+      "id": "src-8793bfe1c682ddb7a690b48f",
+      "name": "EQUITY:US:ASML",
+      "short": "EQUITY:US:ASML",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.438Z",
+      "checkedAt": "2026-12-10T22:05:22.438Z",
+      "sourceHash": "d765f9219ffdd74af0441f5615d6e1cad70dd2447e81919b4dc1e554154a2506"
+    },
+    {
+      "id": "src-38299ba2f9df25e3bf2df111",
+      "name": "EQUITY:US:ORCL",
+      "short": "EQUITY:US:ORCL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.457Z",
+      "checkedAt": "2026-12-10T22:05:22.457Z",
+      "sourceHash": "bba5f430c9bc81f5608b27f36624bd766d5546eb5ea6df74f7655524e077ea0a"
+    },
+    {
+      "id": "src-3f3171fa7d078be4fc2861fa",
+      "name": "INDEX:US:RUSSELL2000",
+      "short": "INDEX:US:RUSSELL2000",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.497Z",
+      "checkedAt": "2026-12-10T22:05:22.497Z",
+      "sourceHash": "ff3b55c377f5eee46d9f25e762edb7e574b3705305885b8daa6cbc026304d121"
+    },
+    {
+      "id": "src-db321b256a90919f12e35781",
+      "name": "INDEX:JP:NIKKEI225",
+      "short": "INDEX:JP:NIKKEI225",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.528Z",
+      "checkedAt": "2026-12-10T22:05:22.528Z",
+      "sourceHash": "b13f0b9eac753e49f0eabaa7a5857d74e77089afc8411093bdaa352771154e16"
+    },
+    {
+      "id": "src-440d8c358ccf2eb5de026ded",
+      "name": "INDEX:EU:STOXX50",
+      "short": "INDEX:EU:STOXX50",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.535Z",
+      "checkedAt": "2026-12-10T22:05:22.535Z",
+      "sourceHash": "7b254e67e6abdfca5349984177c385e67a1458b29f587e3a6b02aab5a57ef938"
+    },
+    {
+      "id": "src-a9fc80df8ffb235e6cd0d757",
+      "name": "EQUITY:US:CRM",
+      "short": "EQUITY:US:CRM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.590Z",
+      "checkedAt": "2026-12-10T22:05:22.590Z",
+      "sourceHash": "fdc77ff7fe0686f84fab9f666f9aa3d6807b582ee512ef6202be19f6b8481a96"
+    },
+    {
+      "id": "src-d0f06544a61c10ea97899aa0",
+      "name": "CRYPTO:BTC:USD",
+      "short": "CRYPTO:BTC:USD",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "retrievedAt": "2026-12-10T22:05:22.603Z",
+      "checkedAt": "2026-12-10T22:05:22.603Z",
+      "sourceHash": "7b6f8b401739bfcadbfbd48c7698c2dd2d4c23c898dc6ee332e696e1c3f886f6"
+    },
+    {
+      "id": "src-5022e6cea2b9157cf6b11a77",
+      "name": "EQUITY:US:ADBE",
+      "short": "EQUITY:US:ADBE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.611Z",
+      "checkedAt": "2026-12-10T22:05:22.611Z",
+      "sourceHash": "fe96ea6499444b3b08c6c3b647ad5e2194e637a9bf8d866fc4cc8e02bd2e3542"
+    },
+    {
+      "id": "src-61b7dcccf93560ea56eb3187",
+      "name": "CRYPTO:ETH:USD",
+      "short": "CRYPTO:ETH:USD",
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker",
+      "retrievedAt": "2026-12-10T22:05:22.648Z",
+      "checkedAt": "2026-12-10T22:05:22.648Z",
+      "sourceHash": "c30c746021307d62063d6c7b8eb27f9bcfe83747942f7cbe99ea585c63aa07a4"
+    },
+    {
+      "id": "src-620ca0f9ff9da68ab66b8b1c",
+      "name": "EQUITY:US:NOW",
+      "short": "EQUITY:US:NOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.678Z",
+      "checkedAt": "2026-12-10T22:05:22.678Z",
+      "sourceHash": "7da843369f5ff99d56c8e41110fe522d0162c246af94536b8a69cb5506bee981"
+    },
+    {
+      "id": "src-e73683bca4f7778e43d2f1e8",
+      "name": "CRYPTO:PEPE:USD",
+      "short": "CRYPTO:PEPE:USD",
+      "url": "https://api.exchange.coinbase.com/products/PEPE-USD/ticker",
+      "retrievedAt": "2026-12-10T22:05:22.713Z",
+      "checkedAt": "2026-12-10T22:05:22.713Z",
+      "sourceHash": "69116ec6c8514200a81aa6b9cdb69bbe33d35074d3d87ddec207195bae8340fd"
+    },
+    {
+      "id": "src-a9cf54901e28ec9b25fe355d",
+      "name": "EQUITY:US:PLTR",
+      "short": "EQUITY:US:PLTR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.730Z",
+      "checkedAt": "2026-12-10T22:05:22.730Z",
+      "sourceHash": "86baacd94d94b57aab662d0c0dd0c09aa66ea3a1a53464026002a114954f7b80"
+    },
+    {
+      "id": "src-ff3513c8c5dcb5dca0085f61",
+      "name": "CRYPTO:SOL:USD",
+      "short": "CRYPTO:SOL:USD",
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
+      "retrievedAt": "2026-12-10T22:05:22.755Z",
+      "checkedAt": "2026-12-10T22:05:22.755Z",
+      "sourceHash": "b6aedbd79a36fcf8610eda062d4c363983ed716e378d17936580ac53e8ea5978"
+    },
+    {
+      "id": "src-219ba892243f0871c11511b2",
+      "name": "CRYPTO:HYPE:USD",
+      "short": "CRYPTO:HYPE:USD",
+      "url": "https://api.exchange.coinbase.com/products/HYPE-USD/ticker",
+      "retrievedAt": "2026-12-10T22:05:22.763Z",
+      "checkedAt": "2026-12-10T22:05:22.763Z",
+      "sourceHash": "855bd96415b784542170bd9fbf6fec517572cc6f6fcb80edaace41d0b7753117"
+    },
+    {
+      "id": "src-15f5b79b32cba97e05e23d60",
+      "name": "EQUITY:US:SNOW",
+      "short": "EQUITY:US:SNOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SNOW?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.794Z",
+      "checkedAt": "2026-12-10T22:05:22.794Z",
+      "sourceHash": "a7976f7c60feefc3770fa8c3140654f5690780a25f3db9b5fe95527f6dcd2919"
+    },
+    {
+      "id": "src-c3ce3ea19c5e3ff913bc8e44",
+      "name": "EQUITY:US:NET",
+      "short": "EQUITY:US:NET",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NET?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.832Z",
+      "checkedAt": "2026-12-10T22:05:22.832Z",
+      "sourceHash": "6087bb8d90c13b2fadafba861fce1fc7b0e469f0220a70b6051a94c6b24e6731"
+    },
+    {
+      "id": "src-b895a40e03eede5d72a7886e",
+      "name": "中国人民银行公开市场业务交易公告",
+      "short": "PBC-OMO-20261211",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html",
+      "sourceHash": "9dd41b3469020f8b87641fcd79219e045253e24605b5e9b80e1a693dbebfc89f",
+      "retrievedAt": "2026-12-10T22:05:22.863Z",
+      "evidenceKind": "official"
+    },
+    {
+      "id": "src-ff2cf19ea64f05b5a5a53285",
+      "name": "EQUITY:US:CRWD",
+      "short": "EQUITY:US:CRWD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRWD?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.870Z",
+      "checkedAt": "2026-12-10T22:05:22.870Z",
+      "sourceHash": "1a2b92e40f18eb59d1e789074671594952ff4be167840612f06333782189514a"
+    },
+    {
+      "id": "src-8d5d7352d4aa06cef2c4c9c8",
+      "name": "FX:USDCNY",
+      "short": "FX:USDCNY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNY%3DX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.907Z",
+      "checkedAt": "2026-12-10T22:05:22.907Z",
+      "sourceHash": "ca4187db497b0f0719f501851ff43378759a332ce6c814063be64ce2fd9835d9"
+    },
+    {
+      "id": "src-dee9c47e788eb3b5e9957de0",
+      "name": "FX:DXY",
+      "short": "FX:DXY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.922Z",
+      "checkedAt": "2026-12-10T22:05:22.922Z",
+      "sourceHash": "2a8c8964a705c007b76339e2f5d0009ec4e6ec1b7e0f4658d6512f8c449382b0"
+    },
+    {
+      "id": "src-3d44a550fc9b64a2d1f171c2",
+      "name": "FX:USDCNH",
+      "short": "FX:USDCNH",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNH%3DX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.950Z",
+      "checkedAt": "2026-12-10T22:05:22.950Z",
+      "sourceHash": "01efe1f0a637a9870cdec7dc7f5cbfabcc3b681821ed5a74b1574a68d3d60c11"
+    },
+    {
+      "id": "src-b9c9b43f7a4ebde198fdf0e4",
+      "name": "EQUITY:US:DDOG",
+      "short": "EQUITY:US:DDOG",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DDOG?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:22.977Z",
+      "checkedAt": "2026-12-10T22:05:22.977Z",
+      "sourceHash": "af0c0e7b8f817d195d00c3809688f6e7e3785b2d9a6b95db561d0e7881c72bc6"
+    },
+    {
+      "id": "src-65479f4ce02fa594db0ce3a7",
+      "name": "EQUITY:US:MSTR",
+      "short": "EQUITY:US:MSTR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.031Z",
+      "checkedAt": "2026-12-10T22:05:23.031Z",
+      "sourceHash": "ed11925391e591d29130b0747c81827a8cb23ec8dffde3c4253a338e642c2e2e"
+    },
+    {
+      "id": "src-326f0b6e68e52c485af15110",
+      "name": "EQUITY:US:COIN",
+      "short": "EQUITY:US:COIN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.049Z",
+      "checkedAt": "2026-12-10T22:05:23.049Z",
+      "sourceHash": "7f4d595efe169eee7a0cb62ac77a15782deb92aa5c8ad71ce556075a360c3f13"
+    },
+    {
+      "id": "src-395e439b7112bf85673a6beb",
+      "name": "METAL:XAUUSD",
+      "short": "METAL:XAUUSD",
+      "url": "https://api.gold-api.com/price/XAU",
+      "retrievedAt": "2026-12-10T22:05:23.081Z",
+      "checkedAt": "2026-12-10T22:05:23.081Z",
+      "sourceHash": "ca7de8ab303a13dd2f54c71a7c61c8eeba0af37b7d5367026a0d41952bcc55e6"
+    },
+    {
+      "id": "src-8ada3bfad620c0aaad97dfef",
+      "name": "METAL:XAGUSD",
+      "short": "METAL:XAGUSD",
+      "url": "https://api.gold-api.com/price/XAG",
+      "retrievedAt": "2026-12-10T22:05:23.086Z",
+      "checkedAt": "2026-12-10T22:05:23.086Z",
+      "sourceHash": "3a7516284ba5242bc61b37e394de877dde4223ee7d8ad6f1cc41d23a0f1e84e2"
+    },
+    {
+      "id": "src-f870632d144ef25b5d81e0d5",
+      "name": "EQUITY:US:BRK.B",
+      "short": "EQUITY:US:BRK.B",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BRK-B?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.105Z",
+      "checkedAt": "2026-12-10T22:05:23.105Z",
+      "sourceHash": "e219dbc07f9e0531ab06aeca4f41e2d2683b5212e01eb87c88f6a225208d0902"
+    },
+    {
+      "id": "src-d9a47ba66192b3c04bc8f3f6",
+      "name": "ENERGY:WTI",
+      "short": "ENERGY:WTI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.125Z",
+      "checkedAt": "2026-12-10T22:05:23.125Z",
+      "sourceHash": "d36d5157864cf123655ade61ca345b9bc1bd46990ad9d3bb6d99f9e26fd13828"
+    },
+    {
+      "id": "src-b4c33f217cb4617da7b6dc01",
+      "name": "EQUITY:US:BLK",
+      "short": "EQUITY:US:BLK",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BLK?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.156Z",
+      "checkedAt": "2026-12-10T22:05:23.156Z",
+      "sourceHash": "2f59b55228d5a0ffe55da1314ea001ffc9b0dc6bf5b6378f1db82f54426d9081"
+    },
+    {
+      "id": "src-9df907448534d3354922f821",
+      "name": "EQUITY:US:BX",
+      "short": "EQUITY:US:BX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.190Z",
+      "checkedAt": "2026-12-10T22:05:23.190Z",
+      "sourceHash": "9c5950dac93a968ce7c5a5f3894fc46bfc5689628fbeb14b3940efd9a2533b87"
+    },
+    {
+      "id": "src-483e50fe4cc003e84c411bec",
+      "name": "RATE:US10Y",
+      "short": "RATE:US10Y",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.271Z",
+      "checkedAt": "2026-12-10T22:05:23.271Z",
+      "sourceHash": "c198003929ba97a40f6de0512778313edb043471f9e343011f74d3348c82baeb"
+    },
+    {
+      "id": "src-9641ed6e3e9256c44410b13f",
+      "name": "EQUITY:US:APO",
+      "short": "EQUITY:US:APO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/APO?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.296Z",
+      "checkedAt": "2026-12-10T22:05:23.296Z",
+      "sourceHash": "5c6f13f172f159079378a674903c9c767d082023482fd03458f0561d12459c72"
+    },
+    {
+      "id": "src-7169e336e7f73bbd1e2d1f54",
+      "name": "EQUITY:US:KKR",
+      "short": "EQUITY:US:KKR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KKR?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.303Z",
+      "checkedAt": "2026-12-10T22:05:23.303Z",
+      "sourceHash": "dc7cd070252f2aeca1c690adf31b71e6f087c1c8204c5e10c7ee1ff08cf3eb2b"
+    },
+    {
+      "id": "src-26ff2eb73a677d2c0cb8a3e4",
+      "name": "RATE:US2Y",
+      "short": "RATE:US2Y",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "retrievedAt": "2026-12-10T22:05:23.348Z",
+      "checkedAt": "2026-12-10T22:05:23.348Z",
+      "sourceHash": "1e143f7de471a7f190a6ce08916daef9903a45348faafb7155922136f6c4a232"
+    },
+    {
+      "id": "src-a7554f3c5fd773eea8743645",
+      "name": "VOL:VIX",
+      "short": "VOL:VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.356Z",
+      "checkedAt": "2026-12-10T22:05:23.356Z",
+      "sourceHash": "77bb0b8471fe96bd321aa517e7edc91f53c3c0f6905fdf2e2f85cda8d26b242f"
+    },
+    {
+      "id": "src-177a579934a7c61da3eda551",
+      "name": "EQUITY:US:ARES",
+      "short": "EQUITY:US:ARES",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ARES?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.371Z",
+      "checkedAt": "2026-12-10T22:05:23.371Z",
+      "sourceHash": "9c20ddd10e2a4511a942a19cf5e4b2ee5b46810754ddff31c634f0d879cfb4c8"
+    },
+    {
+      "id": "src-3f9155e9bb026d51e16a0b29",
+      "name": "EQUITY:US:OWL",
+      "short": "EQUITY:US:OWL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/OWL?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.380Z",
+      "checkedAt": "2026-12-10T22:05:23.380Z",
+      "sourceHash": "c4fdb048a57007e48b69bd33bcbca40471d19484f7ea8c2001e6330aecb72a57"
+    },
+    {
+      "id": "src-cea9af858dc05581bdc0e5e5",
+      "name": "EQUITY:US:BN",
+      "short": "EQUITY:US:BN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BN?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.430Z",
+      "checkedAt": "2026-12-10T22:05:23.430Z",
+      "sourceHash": "c575335a79309c863aff8f4f7b5756a49092340c79a299bdb38359175a1357e6"
+    },
+    {
+      "id": "src-eb442cf33996fa78a3fa09c9",
+      "name": "EQUITY:US:BAM",
+      "short": "EQUITY:US:BAM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BAM?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.432Z",
+      "checkedAt": "2026-12-10T22:05:23.432Z",
+      "sourceHash": "d7aec6fc39ec26cc8a8816b22415a524659150a963588e61a3868561b16410e7"
+    },
+    {
+      "id": "src-921d9df8692f2f48f9e01166",
+      "name": "EQUITY:US:CG",
+      "short": "EQUITY:US:CG",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CG?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.455Z",
+      "checkedAt": "2026-12-10T22:05:23.455Z",
+      "sourceHash": "78465a3a01b20a5cf3e09210d05e2a85df40b0e7f28b18f1e8bb5513e97d9ccc"
+    },
+    {
+      "id": "src-6facdc12d1f68f042abf8250",
+      "name": "EQUITY:US:TROW",
+      "short": "EQUITY:US:TROW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TROW?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.489Z",
+      "checkedAt": "2026-12-10T22:05:23.489Z",
+      "sourceHash": "c0b61288d0c7382706c4102bff3023472e4cdb8dd87f2f31e1b07355392d92df"
+    },
+    {
+      "id": "src-237d29e211c4e002af0208a6",
+      "name": "EQUITY:US:BEN",
+      "short": "EQUITY:US:BEN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BEN?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.507Z",
+      "checkedAt": "2026-12-10T22:05:23.507Z",
+      "sourceHash": "135434b786562b94bacd96a5aacbf4e82bfc7439e81984b3e609c9b5fc05b055"
+    },
+    {
+      "id": "src-b9801499a70677bb015b218e",
+      "name": "EQUITY:US:SCHW",
+      "short": "EQUITY:US:SCHW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SCHW?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.508Z",
+      "checkedAt": "2026-12-10T22:05:23.508Z",
+      "sourceHash": "9104d4d4f2953ee552367af6a29c7f0252c7c55689d946abcf3f2bc77ce51448"
+    },
+    {
+      "id": "src-65538695782361cfffb29020",
+      "name": "EQUITY:US:IBKR",
+      "short": "EQUITY:US:IBKR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBKR?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.537Z",
+      "checkedAt": "2026-12-10T22:05:23.537Z",
+      "sourceHash": "b2507b676ddf7aa63fb5586b7712e1e8878a7efccdb6828959e6879463bd3ba5"
+    },
+    {
+      "id": "src-563aa0dacd1aa03dcee1ad85",
+      "name": "EQUITY:US:GS",
+      "short": "EQUITY:US:GS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GS?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.568Z",
+      "checkedAt": "2026-12-10T22:05:23.568Z",
+      "sourceHash": "890d5d6dd3fb39a90183230a75ae9d8707b4cf9844bd15b34227b0c093593113"
+    },
+    {
+      "id": "src-81b168263e538041e104ad36",
+      "name": "EQUITY:US:MS",
+      "short": "EQUITY:US:MS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MS?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T22:05:23.588Z",
+      "checkedAt": "2026-12-10T22:05:23.588Z",
+      "sourceHash": "e7bac028650d3d99fe1654f5baa7622cba9e2463214e491ccc8598ce11bd6706"
     },
     {
       "name": "INDEX:CN:SSE",
@@ -5445,6 +5506,15 @@
       "id": "retained-3f402529c88fbfd61bc97643"
     },
     {
+      "name": "FX:USDCNY",
+      "short": "FX:USDCNY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNY%3DX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T21:06:03.169Z",
+      "checkedAt": "2026-12-10T21:06:03.169Z",
+      "sourceHash": "3504398df1a3c8957a31134c494ca4f2f5f7550ebb42e1008afa635becb5b0ed",
+      "id": "retained-e1911e240201a04b32b26c4f"
+    },
+    {
       "name": "ENERGY:BRENT",
       "short": "ENERGY:BRENT",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZX26.NYM?range=1d&interval=1m",
@@ -5452,6 +5522,15 @@
       "checkedAt": "2026-10-01T13:10:27.524Z",
       "sourceHash": "5b1234998e8baeec2861299206321fb9c369ca19786679d19fc32e616f34785e",
       "id": "retained-0155859ba9a9a6df7072db5f"
+    },
+    {
+      "name": "RATE:US10Y",
+      "short": "RATE:US10Y",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=1m",
+      "retrievedAt": "2026-12-10T21:06:04.002Z",
+      "checkedAt": "2026-12-10T21:06:04.002Z",
+      "sourceHash": "2f333d1f6ae6cba7b508a857f3273287db57d2b79174946fc3c9155aeafc2045",
+      "id": "retained-042252334a19f7fc799ad3fe"
     },
     {
       "name": "新浪转载/每日经济新闻 · A股午间个股样本",
@@ -5578,6 +5657,24 @@
       "id": "news-retained-b079a4afb8dd53034c9c5b6d"
     },
     {
+      "name": "美国关键数据公布，黄金白银价格直线跳水",
+      "short": "NBD-CPI-GOLD-4675172",
+      "url": "https://www.nbd.com.cn/articles/2026-12-10/4675172.html",
+      "sourceHash": "2edb871b5a459b0ddb1c2426fb4174d4619f6c1e71e3f42262c474ac7c8422b0",
+      "retrievedAt": "2026-12-10T21:06:00.443Z",
+      "evidenceKind": "market",
+      "id": "news-retained-94fad9accccd7a7a98749c0a"
+    },
+    {
+      "name": "美股集体低开；中央经济工作会议重磅定调丨每经晚参",
+      "short": "NBD-LATECAN-4675178",
+      "url": "https://www.nbd.com.cn/articles/2026-12-10/4675178.html",
+      "sourceHash": "17b6224e743b7fca8fce074212865a3cf06211acb8c1796c1eaa3325005fbffc",
+      "retrievedAt": "2026-12-10T21:06:00.550Z",
+      "evidenceKind": "news",
+      "id": "news-retained-d3c288f6b5037f2bb607e603"
+    },
+    {
       "name": "美股三大指数集体低开 道指跌超1%",
       "short": "STCN-OPEN-1210B",
       "url": "https://www.stcn.com/article/detail/4376141.html",
@@ -5686,24 +5783,6 @@
       "id": "news-retained-ca0cff54e0e68fc5de0c6f9a"
     },
     {
-      "name": "Broadcom Inc. Form 8-K (December 9, 2026)",
-      "short": "SEC-AVGO-8K-20261209",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
-      "sourceHash": "2814de5a581a283028446dd611c8f7c4e4ef96fc35a55074f2f5f412215670e4",
-      "retrievedAt": "2026-12-10T17:36:26.126Z",
-      "evidenceKind": "research",
-      "id": "news-retained-64e587991537153006430579"
-    },
-    {
-      "name": "Adobe Inc. Form 8-K (December 9, 2026)",
-      "short": "SEC-ADBE-8K-20261209",
-      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
-      "sourceHash": "f5f484b2f39ca8a885cf01bd8161a03842a9481ccdcf57c5b7f915537b6b2540",
-      "retrievedAt": "2026-12-10T17:36:26.358Z",
-      "evidenceKind": "research",
-      "id": "news-retained-8639533f38724d44c7d6930f"
-    },
-    {
       "name": "国泰君安国际前高层涉洗钱被廉政公署起诉，公司回应",
       "short": "NBD-GTJ-20261211",
       "url": "https://www.nbd.com.cn/articles/2026-12-11/4675287.html",
@@ -5732,12 +5811,12 @@
     },
     {
       "name": "以色列议会召开特别全体会议 对新政府举行信任投票",
-      "short": "NBD-ISRAEL-GOV-20261210",
-      "url": "https://www.nbd.com.cn/articles/2026-12-10/4675264.html",
-      "sourceHash": "b504e251dafea10dd2139ad46df6e862c827e97efe075b8e51016c95365e11a1",
-      "retrievedAt": "2026-12-10T17:36:27.426Z",
+      "short": "NBD-ISRAEL-4675264",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675264.html",
+      "sourceHash": "72918d160950da89be73dda542fb2af98056c29d36bdaf711bd714c8e79f692f",
+      "retrievedAt": "2026-12-10T21:06:01.099Z",
       "evidenceKind": "news",
-      "id": "news-retained-29caecf7053606fb7e392ee1"
+      "id": "news-retained-e3b90a4ea5affa0b6d13e42d"
     },
     {
       "name": "Consumer Price Index Summary",
@@ -5794,24 +5873,6 @@
       "id": "news-retained-c839f469b4156e1b2448b638"
     },
     {
-      "name": "解读中央经济工作会议 财政政策新增有效二字 首提健全增收节支机制",
-      "short": "NBD-FISCAL-CEWC-20261211",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675286.html",
-      "sourceHash": "a8e4cdb36dcefd8e003ee07246ce601d9be88e29d6d313d54f3dddebd36404b5",
-      "retrievedAt": "2026-12-10T18:27:59.824Z",
-      "evidenceKind": "news",
-      "id": "news-retained-7b7b04f637fc505e95e9c268"
-    },
-    {
-      "name": "李强出席中央经济工作会议并讲话",
-      "short": "GOV-CN-CEWC-QIANG-20261210",
-      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
-      "sourceHash": "0d0183fc03719c2f52c94542fb2fb341de5ec6a9e9e2168ac6b8bdbff1e74be3",
-      "retrievedAt": "2026-12-10T18:27:56.569Z",
-      "evidenceKind": "official",
-      "id": "news-retained-b2991999c015ca34fad00e1c"
-    },
-    {
       "name": "解读中央经济工作会议 居民增收不再单纯依靠财政分配",
       "short": "NBD-INCOME-CEWC-20261211",
       "url": "https://www.nbd.com.cn/articles/2026-12-11/4675291.html",
@@ -5819,15 +5880,6 @@
       "retrievedAt": "2026-12-10T18:28:01.223Z",
       "evidenceKind": "news",
       "id": "news-retained-df09f842d8e6ec4f9dbdb3b3"
-    },
-    {
-      "name": "前高层及其妻子等人涉洗黑钱2100万港元被廉政公署起诉 国泰君安国际回应",
-      "short": "NBD-GTJ-ICAC-20261211",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675287.html",
-      "sourceHash": "61f0654ac2c8ef5c61cdac430909b60029bb93d0d8fbc4e5f2714ef036463986",
-      "retrievedAt": "2026-12-10T18:28:00.544Z",
-      "evidenceKind": "news",
-      "id": "news-retained-0b58b2b062c1d54c8c7d0be7"
     },
     {
       "name": "Establishing the National Compact to Defeat Violent Crime",
@@ -5864,15 +5916,6 @@
       "retrievedAt": "2026-12-10T19:06:21.869Z",
       "evidenceKind": "news",
       "id": "news-retained-c70263200b3460e5e13de784"
-    },
-    {
-      "name": "NVIDIA Corp Form 10-Q for quarter ended 2026-10-25",
-      "short": "SEC-NVDA-10Q-2026Q3",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "sourceHash": "10289d28cae274bfa9936dd2cfc10409a353a66b74bb6a80f1585a55d3dab3a6",
-      "retrievedAt": "2026-12-10T19:06:09.589Z",
-      "evidenceKind": "research",
-      "id": "news-retained-83d47523872cc2e12177e657"
     },
     {
       "name": "现货白银日内跌幅扩大至6%，报44.14美元/盎司",
@@ -5927,42 +5970,6 @@
       "retrievedAt": "2026-11-11T00:53:21.717Z",
       "evidenceKind": "news",
       "id": "news-retained-be4ada3b717c80e55c2cadec"
-    },
-    {
-      "name": "Daily Treasury Par Yield Curve Rates 2026 (CSV)",
-      "short": "TRSY-PAR-2026",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&_format=csv",
-      "sourceHash": "782e0953ac34dd4c9751bc061feae3b1a2e18f0be8c7c181a3d2a472d1bdcbe5",
-      "retrievedAt": "2026-11-11T10:52:54.658Z",
-      "evidenceKind": "macro",
-      "id": "news-retained-34bae497aa10afdc2b9c20b0"
-    },
-    {
-      "name": "Weekly Petroleum Status Report",
-      "short": "EIA-WPSR",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/",
-      "sourceHash": "b2823288c8e5e2a40697dd329552c0c57bde0b1700ea433ac68f3ec658da3a08",
-      "retrievedAt": "2026-11-11T10:52:55.186Z",
-      "evidenceKind": "official",
-      "id": "news-retained-077287ccd1238b025c191d86"
-    },
-    {
-      "name": "Consumer Price Index - October 2026",
-      "short": "BLS-CPI-OCT-2026",
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "sourceHash": "fc859c530169bef2423a227cb2791420bbc84b892960ad12ba298866acb93f90",
-      "retrievedAt": "2026-11-11T04:23:07.344Z",
-      "evidenceKind": "official",
-      "id": "news-retained-1e98b7869e69201f9c7ec843"
-    },
-    {
-      "name": "Daily Treasury Par Yield Curve Rates 2026 (CSV)",
-      "short": "TREAS-PAR-CSV-2026",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&_format=csv",
-      "sourceHash": "782e0953ac34dd4c9751bc061feae3b1a2e18f0be8c7c181a3d2a472d1bdcbe5",
-      "retrievedAt": "2026-11-11T04:23:07.166Z",
-      "evidenceKind": "market",
-      "id": "news-retained-3e67eb2c6c7c09a7e358b117"
     },
     {
       "name": "EIA Short-Term Energy Outlook",
@@ -6926,7 +6933,61 @@
       "retrievedAt": "2026-12-10T15:31:40.076Z",
       "evidenceKind": "official",
       "id": "news-retained-06c9fb34a08d3dcf25da067f"
+    },
+    {
+      "name": "Broadcom Inc. Form 8-K (December 9, 2026)",
+      "short": "SEC-AVGO-8K-20261209",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+      "sourceHash": "2814de5a581a283028446dd611c8f7c4e4ef96fc35a55074f2f5f412215670e4",
+      "retrievedAt": "2026-12-10T17:36:26.126Z",
+      "evidenceKind": "research",
+      "id": "news-retained-64e587991537153006430579"
+    },
+    {
+      "name": "Adobe Inc. Form 8-K (December 9, 2026)",
+      "short": "SEC-ADBE-8K-20261209",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
+      "sourceHash": "f5f484b2f39ca8a885cf01bd8161a03842a9481ccdcf57c5b7f915537b6b2540",
+      "retrievedAt": "2026-12-10T17:36:26.358Z",
+      "evidenceKind": "research",
+      "id": "news-retained-8639533f38724d44c7d6930f"
+    },
+    {
+      "name": "NVIDIA Corp Form 10-Q for quarter ended 2026-10-25",
+      "short": "SEC-NVDA-10Q-2026Q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "sourceHash": "10289d28cae274bfa9936dd2cfc10409a353a66b74bb6a80f1585a55d3dab3a6",
+      "retrievedAt": "2026-12-10T19:06:09.589Z",
+      "evidenceKind": "research",
+      "id": "news-retained-83d47523872cc2e12177e657"
+    },
+    {
+      "name": "解读中央经济工作会议：财政政策新增有效二字，首提健全增收节支机制",
+      "short": "NBD-CEWC-FISCAL-4675286",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675286.html",
+      "sourceHash": "63551421dcb3aba340bddf3b78052ed933f870019cf32e372e585f22a4e86da3",
+      "retrievedAt": "2026-12-10T21:06:00.495Z",
+      "evidenceKind": "news",
+      "id": "news-retained-a189b0e777a619e945d35337"
+    },
+    {
+      "name": "中央经济工作会议在北京举行",
+      "short": "GOV-CN-CEWC-20261210",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm",
+      "sourceHash": "0d0183fc03719c2f52c94542fb2fb341de5ec6a9e9e2168ac6b8bdbff1e74be3",
+      "retrievedAt": "2026-12-10T21:06:02.482Z",
+      "evidenceKind": "official",
+      "id": "news-retained-e9dfdc89df09e274571828ee"
+    },
+    {
+      "name": "前高层及其妻子等人涉洗黑钱2100万港元被廉政公署起诉，国泰君安国际回应",
+      "short": "NBD-ICAC-4675287",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4675287.html",
+      "sourceHash": "b33f7c58d63e8e3d74ecad889e7e9b908cb35abc837eb7e14fe9f50b8d69f55d",
+      "retrievedAt": "2026-12-10T21:06:00.894Z",
+      "evidenceKind": "market",
+      "id": "news-retained-3ebb04af2b1e919f8405039e"
     }
   ],
-  "_inputHash": "aa5b2317697881d2b69efeb238cbf805306ed9d22d6847ba1a55595d36fc0b7b"
+  "_inputHash": "414a1d2924b842c5b28ab3f940128794e458e873111e96e1629fabf94731e6cb"
 }
