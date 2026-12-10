@@ -1,14 +1,16 @@
 {
-  "status": "ready-for-analysis",
-  "error": null,
-  "issues": [],
+  "status": "needs-revision",
+  "error": "editorial.report.deepDive[3].sourceUrls[0]: Editorial references a document not retrieved in this execution（未找到成功解析且回执匹配的证据）: https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=1m [source-not-retrieved]",
+  "issues": [
+    "editorial.report.deepDive[3].sourceUrls[0]: Editorial references a document not retrieved in this execution（未找到成功解析且回执匹配的证据）: https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=1m [source-not-retrieved]"
+  ],
   "execution": {
     "executionId": "20261210T1905Z-global-main",
     "generation": 546
   },
   "deadlineAt": "2026-12-10T19:26:03.418Z",
   "requestId": "20261210T1905Z-global-main",
-  "at": "2026-12-10T19:06:28.679Z",
+  "at": "2026-12-10T19:10:18.210Z",
   "history": [
     {
       "status": "collecting",
@@ -19,8 +21,29 @@
       "status": "ready-for-analysis",
       "at": "2026-12-10T19:06:28.679Z",
       "revision": null
+    },
+    {
+      "status": "needs-revision",
+      "at": "2026-12-10T19:10:18.210Z",
+      "revision": 0
     }
   ],
   "packetHash": "1087c4a366ef23609016ee847e0061dd3a7edb19bde905848e0acf2cd0673266",
-  "collectionDurationMs": 13912
+  "collectionDurationMs": 13912,
+  "reasonCode": "EDITORIAL_VALIDATION_FAILED",
+  "revision": 0,
+  "submissionHash": "500af7595c36cac43696717ffb05ed1cfd903bd78f8e86440f3bdc7bd2e42ce3",
+  "validationIssues": [
+    {
+      "path": "editorial.report.deepDive[3].sourceUrls[0]",
+      "code": "source-not-retrieved",
+      "message": "Editorial references a document not retrieved in this execution（未找到成功解析且回执匹配的证据）: https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=1m"
+    }
+  ],
+  "validationStage": "editorial-input",
+  "terminal": false,
+  "revisionPath": "runtime/submissions/20261210T1905Z-global-main--r1.json",
+  "published": false,
+  "repositoryPublished": false,
+  "deployed": false
 }
