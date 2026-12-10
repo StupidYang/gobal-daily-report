@@ -1,6 +1,6 @@
 {
-  "status": "submitted-not-published",
-  "error": null,
+  "status": "deployment-failed",
+  "error": "仓库报告已提交，但本次公网部署或页面验收失败",
   "issues": [],
   "execution": {
     "executionId": "20261210T1504Z-us-session",
@@ -8,7 +8,7 @@
   },
   "deadlineAt": "2026-12-10T15:25:07.491Z",
   "requestId": "20261210T1504Z-us-session",
-  "at": "2026-12-10T15:11:22.032Z",
+  "at": "2026-12-10T15:20:28.558Z",
   "history": [
     {
       "status": "collecting",
@@ -29,6 +29,11 @@
       "status": "submitted-not-published",
       "at": "2026-12-10T15:11:22.032Z",
       "revision": 1
+    },
+    {
+      "status": "deployment-failed",
+      "at": "2026-12-10T15:20:28.558Z",
+      "workflowRunId": 48577103615
     }
   ],
   "packetHash": "f0ab252612bb28d0331389983ebf586afe5d5833a15ec1ccbe2af7abd8e130d1",
@@ -40,10 +45,21 @@
   "validationStage": null,
   "terminal": false,
   "revisionPath": "runtime/submissions/20261210T1504Z-us-session--r1.json",
-  "published": false,
-  "repositoryPublished": false,
+  "published": true,
+  "repositoryPublished": true,
   "deployed": false,
   "batchId": "20261210T1504Z-us-session",
   "reportId": "2026-12-10-2311",
-  "preparedModules": 4
+  "preparedModules": 4,
+  "workflowRunId": 48577103615,
+  "deploymentWorkflowRunId": 48577103615,
+  "deployment": {
+    "status": "failed",
+    "workflowRunId": 48577103615,
+    "buildId": null,
+    "checkedAt": null,
+    "jobStatus": "failure"
+  },
+  "executionStartedAt": "2026-12-10T15:05:07.491Z",
+  "executionFinishedAt": "2026-12-10T15:20:28.558Z"
 }
