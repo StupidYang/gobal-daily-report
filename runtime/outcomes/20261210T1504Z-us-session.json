@@ -1,14 +1,21 @@
 {
-  "status": "ready-for-analysis",
-  "error": null,
-  "issues": [],
+  "status": "needs-revision",
+  "error": "editorial.report: 未知事实 FLOW:US:RATE-HIKE-ODDS-JAN-2027 [report-contract]\neditorial.report: 未知事实 MACRO:US:FED-2027-HIKES-MIN [report-contract]\neditorial.report: 未知事实 MACRO:US:MS-2027-HIKES-FORECAST [report-contract]\neditorial.report: 未解析事实: FLOW:US:RATE-HIKE-ODDS-JAN-2027 [report-contract]\neditorial.report: 未解析事实: MACRO:US:FED-2027-HIKES-MIN [report-contract]\neditorial.report: 未解析事实: MACRO:US:MS-2027-HIKES-FORECAST [report-contract]",
+  "issues": [
+    "editorial.report: 未知事实 FLOW:US:RATE-HIKE-ODDS-JAN-2027 [report-contract]",
+    "editorial.report: 未知事实 MACRO:US:FED-2027-HIKES-MIN [report-contract]",
+    "editorial.report: 未知事实 MACRO:US:MS-2027-HIKES-FORECAST [report-contract]",
+    "editorial.report: 未解析事实: FLOW:US:RATE-HIKE-ODDS-JAN-2027 [report-contract]",
+    "editorial.report: 未解析事实: MACRO:US:FED-2027-HIKES-MIN [report-contract]",
+    "editorial.report: 未解析事实: MACRO:US:MS-2027-HIKES-FORECAST [report-contract]"
+  ],
   "execution": {
     "executionId": "20261210T1504Z-us-session",
     "generation": 538
   },
   "deadlineAt": "2026-12-10T15:25:07.491Z",
   "requestId": "20261210T1504Z-us-session",
-  "at": "2026-12-10T15:05:30.729Z",
+  "at": "2026-12-10T15:09:21.545Z",
   "history": [
     {
       "status": "collecting",
@@ -19,8 +26,54 @@
       "status": "ready-for-analysis",
       "at": "2026-12-10T15:05:30.729Z",
       "revision": null
+    },
+    {
+      "status": "needs-revision",
+      "at": "2026-12-10T15:09:21.545Z",
+      "revision": 0
     }
   ],
   "packetHash": "f0ab252612bb28d0331389983ebf586afe5d5833a15ec1ccbe2af7abd8e130d1",
-  "collectionDurationMs": 12598
+  "collectionDurationMs": 12598,
+  "reasonCode": "EDITORIAL_VALIDATION_FAILED",
+  "revision": 0,
+  "submissionHash": "44b79599f630bc99b28017175e1eb295c61dfe1c5d75eba21b5cacb627dd94f5",
+  "validationIssues": [
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未知事实 FLOW:US:RATE-HIKE-ODDS-JAN-2027"
+    },
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未知事实 MACRO:US:FED-2027-HIKES-MIN"
+    },
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未知事实 MACRO:US:MS-2027-HIKES-FORECAST"
+    },
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未解析事实: FLOW:US:RATE-HIKE-ODDS-JAN-2027"
+    },
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未解析事实: MACRO:US:FED-2027-HIKES-MIN"
+    },
+    {
+      "path": "editorial.report",
+      "code": "report-contract",
+      "message": "未解析事实: MACRO:US:MS-2027-HIKES-FORECAST"
+    }
+  ],
+  "validationStage": "compiled-report",
+  "terminal": false,
+  "revisionPath": "runtime/submissions/20261210T1504Z-us-session--r1.json",
+  "published": false,
+  "repositoryPublished": false,
+  "deployed": false
 }
