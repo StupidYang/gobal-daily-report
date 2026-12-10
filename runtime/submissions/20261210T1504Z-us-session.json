@@ -1,0 +1,2632 @@
+{
+ "execution": {
+  "executionId": "20261210T1504Z-us-session",
+  "generation": 538
+ },
+ "editorial": {
+  "packetHash": "f0ab252612bb28d0331389983ebf586afe5d5833a15ec1ccbe2af7abd8e130d1",
+  "analyzedAt": "2026-12-10T15:08:27Z",
+  "report": {
+   "overview": "美股盘中早段的变化是「道指与价值/小盘领跌、AI 供应链个股内部剧烈分化」：本轮 2026-12-10 15:08 UTC（2026-12-10 10:05:22 EST）标普500 7194.35（-0.88%）、纳斯达克综合 23967.27（-0.40%）、纳斯达克100 26726.16（-0.47%）、道指 49885.61（-1.67%）、罗素2000 2703.55（-1.14%，时点 2026-12-10T14:50:20.000Z）。相比上一版 2026-12-10-2214（美股为 12-09 收盘 previous 口径）标普变动 -63.72 点、纳指 -96.11 点、道指 -849.56 点。VIX 20.63（-0.48%）较上一版 21.91 回落，10年期美债收益率 4.979% 上行、美元指数 105.34（0.66%）走强，WTI 82.96（1.16%）。个股样本领跌 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%；相对抗跌 AVGO 6.61%、SNOW 4.40%、MU 2.90%、TSLA 2.44%、ORCL 2.26%、META 2.02%。这些是 packet 内个股样本，不等于全市场板块排名；本轮没有成交量、涨跌家数与官方板块指数，成交与波动含义只做定性说明，标 partial。",
+   "rolling24hSummary": "美国劳工统计局 12-10 08:30 ET 发布 11 月 CPI：整体环比 -0.1%、同比 +3.7%，核心环比 +0.2%、同比 +2.9%；能源环比 -4.6%、汽油 -8.6%，食品 +0.5%、住房 +0.4%。证券时报 22:37（北京时间）原文记录：数据符合预期后美股期指短线回落、美元指数走高、现货黄金短线走低约 30 美元、10年期美债收益率一度报 4.962%；利率互换定价 1 月加息 25bp 概率约 80%，摩根士丹利预计 2027 年 1/3/4 月各加息一次。本轮 2026-12-10 15:08 UTC 常规盘中早段快照为标普 -0.88%、纳指 -0.40%、道指 -1.67%、VIX 20.63、10Y 4.979%。媒体收益率 4.962% 与本轮 packet 的 10Y 4.979% 时点和口径不同，不拼成同一曲线；指数水平只取本轮 packet。A股、港股、BTC、黄金、原油五个模块沿用上一版 2026-12-10-2214，保留原 asOf/analyzedAt，未在本轮重新核验。",
+   "methodology": "本轮为 us-session 区域交易节点。2026-12-10 10:01:13 EST 实际时钟通过第 0 步闸门：NYSE 官方 2026 日历显示 12-10 为全日常规交易日（12-24 才有 13:00 ET 半日市，12-25 圣诞休市），未见临时休市，落在 09:30–16:00 ET 的盘中早段。美股指数、个股与 VIX/利率/美元/原油均为供应商延时报价，原始时点见各行 asOf（标普 2026-12-10T15:05:22.000Z）；上一版美股为 12-09 previous 收盘，不把 previous 当盘中价。本轮采集包 71 行报价、请求 7 份文档、成功取得并逐篇阅读 3 份（BLS 两份官方原文与证券时报原文）；缺口如实标注：ENERGY:BRENT、FED-FOMC-1209、NBD-OPEN-1210、NBD-PREMKT-1210、STCN-CPI-1210；缺失报价 ENERGY:BRENT/RATE:US2Y。正文数字全部取自本轮 packet 的 instrumentId 或本轮 macroFacts；沿用模块保留原 asOf 与 2026-12-10-2214 的 analyzedAt 2026-12-10T14:13:38Z。本轮 execution generation=538、packetHash=f0ab252612bb28d0331389983ebf586afe5d5833a15ec1ccbe2af7abd8e130d1（methodology 与 editorial 绑定同一真实值）。抓取成功不等于读完全文；缺口标 partial，不补 0、不把旧值换时间。",
+   "coreAnalysis": {
+    "mainTheme": "盘中早段是政策路径重估下的定向分化：标普 7194.35（-0.88%）、纳指 23967.27（-0.40%）、道指 49885.61（-1.67%），VIX 20.63 较上一版 21.91 回落，但 10Y 4.979% 与 DXY 105.34 走高。",
+    "expectationGap": "CPI 整体与核心均符合预期，汽油通缩拉低整体读数，但核心同比 2.9% 仍高；证券时报原文显示数据后加息定价反而上升到约 80%，市场把「通胀不 worse」读成「政策不会更快转向」。",
+    "divergence": "AVGO 6.61%、MU 2.90% 与 INTC -3.43%、NVDA -2.02% 方向相反，样本领跌 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%；道指 -1.67% 弱于纳指 -0.40%，小罗素2000 -1.14%。",
+    "regime": "不是全面避险：VIX 20.63（-0.48%）低于上一版 21.91，但利率与美元同时上行，属于贴现率驱动的板块轮动与仓位再平衡。",
+    "priceIn": "价格已计入 12-09 加息 25bp 与点阵图至少两次的鹰派路径；1 月加息概率约 80% 属于互换定价，不是已发生政策。",
+    "bullCase": "若核心 CPI 后续分项继续降温、10Y 从 4.979% 回落且 AVGO 的强势扩散到更广半导体样本，当前抛压可定性为一次性重定价。",
+    "bullInvalidation": "若 10Y 继续上行同时标普跌破 7194.35 且 VIX 上破 25，「定向轮动」判断失效，改判为无风险利率主导的系统性重定价。",
+    "bearCase": "点阵图 8 名官员预计三次加息、互换 1 月约 80% 概率，叠加 DXY 105.34 走强，高估值成长与高杠杆样本（MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%）仍面临折价压力。",
+    "bearInvalidation": "若 VIX 跌破 20.63、10Y 回落且纳指站稳 23967.27 上方，空方情景被证伪。"
+   },
+   "plainLanguage": {
+    "verdict": "CPI符合预期但核心仍粘，利率与美元上行压住估值，盘中是定向轮动不是全面避险。",
+    "bottomLine": "所以别把纳指跌幅小当成风险解除：道指、小盘和高杠杆样本在跌，VIX 回落只说明没有恐慌。",
+    "whyNow": "本轮三条新证据：一是 BLS 官方 CPI 原文（整体 -0.1% 环比、核心 +2.9% 同比）；二是证券时报原文记录的加息概率约 80% 与机构三次加息预测；三是本轮 2026-12-10 15:08 UTC 盘中快照标普 7194.35、道指 49885.61、VIX 20.63、10Y 4.979%。",
+    "horizon": "未来 12–24 小时；政策路径重定价延续至 2027 年 1 月 FOMC（机构预测，本轮无官方日历原文）。",
+    "confidence": "medium",
+    "invalidation": "若 10Y 明显回落且纳指站稳 23967.27 上方，或 VIX 上破 25 且标普跌破 7194.35，本判断需整体改判。",
+    "impacts": [
+     {
+      "asset": "A股",
+      "effect": "短线偏空（尚未定价）",
+      "reason": "A股在CPI公布前已收盘，沪指+0.36%的温和收涨未包含美元走强与美债收益率上行的冲击；外部贴现率抬升压制外资偏好的高估值成长，但国内低利率与稳市政策提供对冲。",
+      "takeaway": "我的判断：12-11开盘更可能出现的是低开后的分化，而非单边下杀，创业板与科创50的补跌压力大于沪深300。",
+      "horizon": "未来1—3个交易日",
+      "counterRisk": "若隔夜美股收复跌幅、美元回落，A股可能直接高开，补跌逻辑不成立。",
+      "invalidation": "12-11沪指跌幅小于0.5%且两市成交放大，则外部冲击被内资吸收。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "INDEX:CN:SSE",
+       "INDEX:CN:CHINEXT",
+       "INDEX:CN:CSI300",
+       "MACRO:CN:MARGIN-BALANCE-2026-12-10",
+       "FX:DXY"
+      ],
+      "retention": {
+       "reportId": "2026-12-10-2214",
+       "analyzedAt": "2026-12-10T14:13:38Z",
+       "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+      },
+      "note": "沿用上一版 2026-12-10-2214（analyzedAt 2026-12-10T14:13:38Z）的白话影响，本轮未重新核验"
+     },
+     {
+      "asset": "港股",
+      "effect": "偏空",
+      "reason": "恒指本轮已跌0.57%、恒生科技反涨0.74%，说明南向与科技权重支撑了指数结构；但港元联系汇率下HIBOR随美息上行，外资对港股的风险预算直接受美元指数105影响。",
+      "takeaway": "我的判断：港股对美债利率的敏感度高于A股，若10年期站稳4.95%上方，恒指22500一线的反弹难以延续。",
+      "horizon": "未来1—3个交易日",
+      "counterRisk": "恒生科技若守住3500，指数层面可由科技权重对冲金融与地产的拖累。",
+      "invalidation": "恒指跌破22000且恒生科技跌破3450，则分化转为同步下行。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "INDEX:HK:HSI",
+       "INDEX:HK:HSTECH",
+       "INDEX:HK:HSCEI",
+       "RATE:US10Y"
+      ],
+      "retention": {
+       "reportId": "2026-12-10-2214",
+       "analyzedAt": "2026-12-10T14:13:38Z",
+       "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+      },
+      "note": "沿用上一版 2026-12-10-2214（analyzedAt 2026-12-10T14:13:38Z）的白话影响，本轮未重新核验"
+     },
+     {
+      "asset": "美股",
+      "effect": "短线偏利空且内部明显分化",
+      "reason": "标普 7194.35（-0.88%）、纳指 23967.27（-0.40%）、道指 49885.61（-1.67%）；VIX 20.63、10Y 4.979%、DXY 105.34，样本领跌 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%。",
+      "takeaway": "我的判断：CPI没有更坏，但利率与美元同时上行，估值折价集中在高杠杆与高久期样本，不宜按普跌处理。",
+      "horizon": "未来 12–24 小时",
+      "counterRisk": "若 AVGO 的强势扩散且核心通胀分项继续降温，定向折价可能快速收窄。",
+      "invalidation": "VIX 跌破 20.63 且 10Y 回落、纳指站稳 23967.27 上方，则改判为一次性重定价。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "INDEX:US:SP500",
+       "INDEX:US:NASDAQ",
+       "INDEX:US:DOW",
+       "VOL:VIX",
+       "RATE:US10Y",
+       "FX:DXY"
+      ],
+      "sourceUrls": [
+       "https://www.bls.gov/news.release/cpi.nr0.htm",
+       "https://www.bls.gov/news.release/cpi.t01.htm",
+       "https://www.stcn.com/article/detail/4376135.html"
+      ]
+     },
+     {
+      "asset": "BTC",
+      "effect": "偏空",
+      "reason": "BTC从盘中5万上方回落至48278.66美元，跌幅超3%，杠杆多头集中清算放大跌幅；比特币无现金流，对实际利率与美元流动性的敏感度在紧缩后段被放大。",
+      "takeaway": "我的判断：这是流动性收缩下的高beta资产回撤，不是加密自身基本面事件，因此修复节奏跟随纳指而非独立行情。",
+      "horizon": "未来1—3个交易日",
+      "counterRisk": "若美元指数回落至104.5下方，加密可能率先反弹，因其对流动性边际变化最敏感。",
+      "invalidation": "BTC重回50000并站稳24小时，则回撤定性为技术性调整。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "CRYPTO:BTC:USD",
+       "CRYPTO:ETH:USD",
+       "FX:DXY",
+       "RATE:US10Y"
+      ],
+      "retention": {
+       "reportId": "2026-12-10-2214",
+       "analyzedAt": "2026-12-10T14:13:38Z",
+       "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+      },
+      "note": "沿用上一版 2026-12-10-2214（analyzedAt 2026-12-10T14:13:38Z）的白话影响，本轮未重新核验"
+     },
+     {
+      "asset": "黄金",
+      "effect": "偏空",
+      "reason": "现货黄金在CPI后由上一版13:00Z的3835.4美元一线跳水至3770.8美元、白银跌至45.447美元；美元105.003与实际利率上行同时压制无息资产，地缘避险需求未能抵消利率冲击。",
+      "takeaway": "我的判断：黄金当前的定价权在利率端而非避险端，只有美元转弱才会重新激活避险买盘。",
+      "horizon": "未来1—3个交易日",
+      "counterRisk": "霍尔木兹通行风险若升级为实际供应中断，避险需求可短暂压过实际利率。",
+      "invalidation": "金价守住3700且美元指数回落至104.5下方，则偏空判断需下调。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "MACRO:GOLD:SPOT-2026-12-10",
+       "MACRO:US:GOLD-AFTER-CPI-2026-12-10",
+       "MACRO:US:SILVER-AFTER-CPI-2026-12-10",
+       "FX:DXY",
+       "RATE:US10Y"
+      ],
+      "retention": {
+       "reportId": "2026-12-10-2214",
+       "analyzedAt": "2026-12-10T14:13:38Z",
+       "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+      },
+      "note": "沿用上一版 2026-12-10-2214（analyzedAt 2026-12-10T14:13:38Z）的白话影响，本轮未重新核验"
+     },
+     {
+      "asset": "原油",
+      "effect": "短线偏多",
+      "reason": "WTI升至82.73美元（+0.88%），在风险资产普跌中逆势上行；伊朗革命卫队称两艘油轮在霍尔木兹东部爆炸起火，通行风险溢价重新计入，但EIA显示12月4日当周商业原油库存增至424,555千桶、累库2,361千桶，形成对冲。",
+      "takeaway": "我的判断：油价处于“地缘托底、累库压顶”的区间震荡，方向取决于霍尔木兹是否出现实际装运中断，而不是库存数字。",
+      "horizon": "未来1—3个交易日",
+      "counterRisk": "若海峡通行未受实质影响，累库与需求淡季将重新主导，油价回落至81美元下方。",
+      "invalidation": "WTI跌破81美元且EIA继续累库，则地缘溢价消退、偏多判断失效。",
+      "confidence": "medium",
+      "evidenceFactIds": [
+       "ENERGY:WTI",
+       "MACRO:US:EIA-CRUDE-STOCK-2026-12-04",
+       "MACRO:WORLD:HORMUZ-TANKER-EXPLOSION-2026-12-09",
+       "MACRO:ENERGY:BRENT-CLOSE-2026-12-09"
+      ],
+      "retention": {
+       "reportId": "2026-12-10-2214",
+       "analyzedAt": "2026-12-10T14:13:38Z",
+       "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+      },
+      "note": "沿用上一版 2026-12-10-2214（analyzedAt 2026-12-10T14:13:38Z）的白话影响，本轮未重新核验"
+     }
+    ]
+   },
+   "marketCoverage": [
+    {
+     "market": "A股",
+     "status": "covered",
+     "asOf": "2026-12-10T08:29:46Z",
+     "covered": [
+      "沪指、深成指、创业板指、科创50、沪深300、中证500收盘点位与涨跌幅"
+     ],
+     "gaps": [
+      "两市成交额、涨跌家数、北向与两融当日数值未取得本轮官方统计；两融2.1万亿元为评论稿件口径"
+     ],
+     "note": "行情源与媒体对深成指涨跌幅口径不一致（行情源+0.25%、媒体+1.20%），本文以点位与行情源为准并标注待核。｜沿用上一版 2026-12-10-2214，本轮未重新核验",
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     }
+    },
+    {
+     "market": "港股",
+     "status": "partial",
+     "asOf": "2026-12-10T08:08:58Z",
+     "covered": [
+      "恒指、恒生科技、国企指数收盘"
+     ],
+     "gaps": [
+      "港交所域名按用途条款不接受自动化抓取，成交额、南向资金、沽空比例缺失"
+     ],
+     "note": "指数层面完整，资金面缺口明确。｜沿用上一版 2026-12-10-2214，本轮未重新核验",
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     }
+    },
+    {
+     "market": "美股",
+     "status": "partial",
+     "asOf": "2026-12-10T15:05:22.000Z",
+     "note": "本轮 71 行报价中美股指数与个股为 2026-11-25 17:51 UTC 延时盘中快照；无官方板块指数、成交量、涨跌家数与资金流。",
+     "gaps": "缺口：无成交量、涨跌家数、资金流、官方板块指数与期权链；缺失报价 ENERGY:BRENT/RATE:US2Y；文档缺口 ENERGY:BRENT、FED-FOMC-1209、NBD-OPEN-1210、NBD-PREMKT-1210、STCN-CPI-1210；RATE:US2Y 无有效值，媒体收益率口径不与 packet 报价拼曲线。",
+     "coverage": "本轮 71 行报价中的美股指数、41 只个股样本，以及 VIX/10Y/DXY/WTI 延时或前值报价；BLS 官方 CPI 两份原文与证券时报原文已逐篇阅读。",
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "market": "BTC",
+     "status": "covered",
+     "asOf": "2026-12-10T14:08:23Z",
+     "covered": [
+      "BTC、ETH、SOL、HYPE、PEPE即时快照"
+     ],
+     "gaps": [
+      "资金费率、ETF净流入、链上清算数据未取得"
+     ],
+     "note": "价格为实时快照，情绪与杠杆指标缺失。｜沿用上一版 2026-12-10-2214，本轮未重新核验",
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     }
+    },
+    {
+     "market": "黄金",
+     "status": "partial",
+     "asOf": "2026-12-10T13:50:00Z",
+     "covered": [
+      "CPI后现货金银媒体快讯点位",
+      "上一版13:00Z冻结观测3835.4美元"
+     ],
+     "gaps": [
+      "贵金属报价供应商本轮HTTP 404，无本轮交易所级快照；白银工业需求与ETF持仓缺失"
+     ],
+     "note": "价格仅媒体口径，故该资产标 partial。｜沿用上一版 2026-12-10-2214，本轮未重新核验",
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     }
+    },
+    {
+     "market": "原油",
+     "status": "partial",
+     "asOf": "2026-12-10T13:58:23Z",
+     "covered": [
+      "WTI延迟快照82.73美元",
+      "EIA周度库存与下次发布日",
+      "霍尔木兹事件"
+     ],
+     "gaps": [
+      "布伦特报价HTTP 404，Brent-WTI价差无法用本轮数据计算；裂解价差、月差、CFTC持仓缺失"
+     ],
+     "note": "WTI与库存可用，布伦特缺口导致跨区价差沿用上一版。｜沿用上一版 2026-12-10-2214，本轮未重新核验",
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     }
+    }
+   ],
+   "assets": [
+    {
+     "asset": "A股",
+     "name": "A股",
+     "asOf": "2026-12-10T08:29:46Z",
+     "status": "previous",
+     "view": "温和收涨但结构分化：创业板+1.52%、中证500+1.04%强于沪深300+0.53%，小盘与成长领先；该收盘未包含CPI冲击。",
+     "evidenceFactIds": [
+      "INDEX:CN:SSE",
+      "INDEX:CN:SZSE",
+      "INDEX:CN:CHINEXT",
+      "INDEX:CN:STAR50",
+      "INDEX:CN:CSI300",
+      "INDEX:CN:CSI500"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214，原 asOf 未改写，本轮未重新核验"
+    },
+    {
+     "asset": "港股",
+     "name": "港股",
+     "asOf": "2026-12-10T08:08:58Z",
+     "status": "previous",
+     "view": "指数分化：恒指-0.57%、国企指数-0.14%，恒生科技+0.74%，科技权重支撑结构。",
+     "evidenceFactIds": [
+      "INDEX:HK:HSI",
+      "INDEX:HK:HSTECH",
+      "INDEX:HK:HSCEI"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214，原 asOf 未改写，本轮未重新核验"
+    },
+    {
+     "asset": "美股",
+     "asOf": "2026-12-10T15:05:22.000Z",
+     "status": "partial（常规盘中早段延时快照）",
+     "judgement": "维持定向重定价判断，未确认系统性避险",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:NDX",
+      "INDEX:US:DOW",
+      "INDEX:US:RUSSELL2000",
+      "VOL:VIX",
+      "RATE:US10Y",
+      "FX:DXY"
+     ],
+     "view": "道指与高杠杆样本领跌，AI供应链内部分化，VIX 回落但利率与美元上行",
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "asset": "BTC",
+     "name": "BTC",
+     "asOf": "2026-12-10T14:08:23Z",
+     "status": "snapshot",
+     "view": "48278.66美元，较盘中5万上方回落，跌幅超3%，杠杆清算放大波动。",
+     "evidenceFactIds": [
+      "CRYPTO:BTC:USD",
+      "CRYPTO:ETH:USD",
+      "CRYPTO:SOL:USD"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214，原 asOf 未改写，本轮未重新核验"
+    },
+    {
+     "asset": "黄金",
+     "name": "黄金",
+     "asOf": "2026-12-10T13:50:00Z",
+     "status": "partial",
+     "view": "CPI后由上一版13:00Z的3835.4美元跳水至3770.8美元，白银跌至45.447美元，美元与实际利率双压。",
+     "evidenceFactIds": [
+      "MACRO:GOLD:SPOT-2026-12-10",
+      "MACRO:US:GOLD-AFTER-CPI-2026-12-10",
+      "MACRO:US:SILVER-AFTER-CPI-2026-12-10"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214，原 asOf 未改写，本轮未重新核验"
+    },
+    {
+     "asset": "原油",
+     "name": "原油",
+     "asOf": "2026-12-10T13:58:23Z",
+     "status": "delayed",
+     "view": "WTI 82.73美元(+0.88%)逆势上行，霍尔木兹通行风险与EIA累库相互对冲。",
+     "evidenceFactIds": [
+      "ENERGY:WTI",
+      "MACRO:US:EIA-CRUDE-STOCK-2026-12-04",
+      "MACRO:ENERGY:BRENT-CLOSE-2026-12-09"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214，原 asOf 未改写，本轮未重新核验"
+    }
+   ],
+   "deepDive": [
+    {
+     "asset": "A股",
+     "name": "A股",
+     "title": "A股：收盘时点的“未定价”，比当日涨跌更重要",
+     "analysis": "12-10 A股在CPI公布前收盘：沪指3652.708（+0.36%）、深成10795.1、创业板2339.309（+1.52%）、科创50 1387.1364（+0.44%）、沪深300 4016.948（+0.53%）、中证500 6561.4517（+1.04%）。结构上小盘与成长明显强于大盘蓝筹，说明当日主导资金是内资与主题交易，而非外资定价的权重股。这份收盘没有包含13:30Z之后的美元走强与美债收益率上行，因此对12-11而言，它是“待修正的基准”而不是“已确认的趋势”。每经热评提出的三点支撑值得记录：A股处于低利率与适度宽松环境、稳市机制已被写入政策部署、两融余额已从约3万亿元降至2.1万亿元，压力释放较充分。这三点不改变外部贴现率上行的方向，但改变了冲击的传导系数。",
+     "mechanism": "传导链条是美元指数→离岸人民币→外资风险预算→高估值成长股贴现率。DXY 105.003、USDCNH 6.6791说明外部金融条件收紧已经发生，但A股的边际定价者是内资：两融余额下降意味着杠杆盘已出清一部分，同样的外部冲击对应的被动卖出会更少。政策端“稳市机制”的作用是把指数下沿抬高，而不是改变斜率。",
+     "risk": "一是补跌风险：若12-11低开幅度超过1%，融资盘会被动减仓，形成二次压力；二是结构风险：创业板与科创50本轮涨幅最大，回撤弹性也最大；三是口径风险：深成指涨跌幅在行情源（+0.25%）与媒体（+1.20%）之间存在冲突，若按媒体口径解读会高估当日强度。",
+     "invalidation": "若12-11沪指跌幅小于0.5%且两市成交额较前一日放大，说明内资吸收外部冲击，偏空判断失效；若沪指跌破3600且创业板跌破2300，则补跌确认。",
+     "horizon": "未来1—3个交易日，政策与流动性框架适用数周。",
+     "evidenceFactIds": [
+      "INDEX:CN:SSE",
+      "INDEX:CN:SZSE",
+      "INDEX:CN:CHINEXT",
+      "INDEX:CN:STAR50",
+      "INDEX:CN:CSI300",
+      "INDEX:CN:CSI500",
+      "MACRO:CN:MARGIN-BALANCE-2026-12-10",
+      "FX:USDCNH",
+      "FX:DXY"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214 的独立资产详报（analyzedAt 2026-12-10T14:13:38Z），本轮未重新核验；数字保留原 asOf"
+    },
+    {
+     "asset": "港股",
+     "name": "港股",
+     "title": "港股：指数分化背后的利率敏感度",
+     "analysis": "恒指22424.43（-0.57%）、恒生科技3549.1（+0.74%）、国企指数7541.41（-0.14%）。恒指下跌而恒生科技上涨的组合，说明当日拖累来自金融、地产与高股息权重，支撑来自科技权重。港股的资金结构决定了它对美元与HIBOR的敏感度高于A股：在联系汇率制度下，美息上行会直接抬升港元融资成本，压缩杠杆资金的持仓意愿。本轮无法取得南向资金与沽空比例（港交所域名按用途条款不接受自动化抓取），因此“谁在买、谁在卖”只能从指数结构反推，这属于推断而非事实。",
+     "mechanism": "美元指数105.003意味着港元端的流动性被动收紧；港股估值以美元折现，10年期美债4.943%直接抬高分母。恒生科技的相对强势反映的是产业叙事（AI与半导体）对利率的免疫力，而非资金面宽松。",
+     "risk": "恒生科技权重集中，若隔夜纳指期货-1.29%的跌幅兑现为科技股回调，恒科的单极支撑会迅速瓦解；同时港股对地缘事件（霍尔木兹、欧盟防务）的定价通常快于A股。",
+     "invalidation": "恒指跌破22000且恒生科技跌破3450，分化转为同步下行；若恒指守住22500且恒科站稳3550，则利率冲击被结构性资金吸收。",
+     "horizon": "未来1—3个交易日。",
+     "evidenceFactIds": [
+      "INDEX:HK:HSI",
+      "INDEX:HK:HSTECH",
+      "INDEX:HK:HSCEI",
+      "RATE:US10Y",
+      "FX:DXY"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214 的独立资产详报（analyzedAt 2026-12-10T14:13:38Z），本轮未重新核验；数字保留原 asOf"
+    },
+    {
+     "asset": "美股",
+     "title": "美股：CPI符合预期后的定向重定价与AI供应链分化",
+     "analysis": "2026-12-10 15:08 UTC（2026-12-10 10:05:22 EST）常规盘中早段延时快照：标普500 7194.35（-0.88%）、纳斯达克综合 23967.27（-0.40%）、纳斯达克100 26726.16（-0.47%）、道指 49885.61（-1.67%）、罗素2000 2703.55（-1.14%，时点 2026-12-10T14:50:20.000Z）。相比上一版 2026-12-10-2214（美股为 12-09 previous 收盘）标普 -63.72 点、纳指 -96.11 点、道指 -849.56 点。领跌样本 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%；相对抗跌 AVGO 6.61%、SNOW 4.40%、MU 2.90%、TSLA 2.44%、ORCL 2.26%、META 2.02%。AVGO 6.61%、MU 2.90% 与 INTC -3.43%、NVDA -2.02% 反向，说明不是单一 AI 叙事，而是供应链与杠杆位置的重新定价。本轮没有成交量、涨跌家数与官方板块指数，个股样本不等于全行业排名；4 份文档因采集时限失败，不引用其内容。",
+     "mechanism": "BLS 11月 CPI 整体环比 -0.1%、同比 3.7%，核心环比 0.2%、同比 2.9%；能源 -4.6%、汽油 -8.6% 拉动整体读数，但住房 +0.4%、机动车保险 +0.8% 说明服务通胀仍粘。证券时报原文记录 12-09 加息 25bp 至 4.00%—4.25%、点阵图至少两次加息、1 月加息概率约 80%。贴现率与美元同时上行压制高久期与高杠杆标的，而 VIX 20.63（-0.48%）低于上一版 21.91，不支持「恐慌性去杠杆」叙事。",
+     "risk": "若 10Y 从 4.979% 继续上行、DXY 105.34 走强并带动标普跌破 7194.35，定向轮动可能扩散为全市场折价；本轮无 2Y 有效值，无法拆分短端政策预期。",
+     "invalidation": "VIX 跌破 20.63、10Y 明显回落且纳指站稳 23967.27 上方 → 改判为一次性重定价；VIX 上破 25 且标普跌破 7194.35 → 改判为系统性重定价。",
+     "horizon": "未来 12–24 小时，延伸至 2027 年 1 月 FOMC（机构预测）",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:NDX",
+      "INDEX:US:DOW",
+      "INDEX:US:RUSSELL2000",
+      "VOL:VIX",
+      "RATE:US10Y",
+      "FX:DXY"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "asset": "BTC",
+     "name": "BTC",
+     "title": "BTC：实际利率上行时，加密没有独立行情",
+     "analysis": "BTC 48278.66美元（14:08Z快照），ETH 1471.68、SOL 60.4、HYPE 63.64。本轮BTC从盘中5万上方回落，跌幅超3%，加密市场爆仓人数超过10万（媒体口径）。值得注意的是12-09 BTC还曾大涨近8%重新升破5万美元，一天之内完成“加息后反弹→CPI后再定价”的完整往返，说明其定价锚不是加密自身叙事，而是流动性预期的边际变化。以太坊与SOL同步回落，跌幅结构接近，未见板块内独立分化。",
+     "mechanism": "BTC无现金流，理论上不受贴现率直接影响，但实践中它是美元流动性的高beta代理：美元指数105.003与10年期4.943%同时上行时，杠杆资金的融资成本抬升，永续合约的资金费率与保证金要求被动收紧，触发清算。这一机制解释了为何跌幅（超3%）显著大于纳指期货（-1.29%）——杠杆放大了同一个冲击。",
+     "risk": "一是清算级联风险，若48,000一线失守，下一个流动性空档在46,000附近；二是监管与ETF资金流缺口，本轮未取得ETF净流入与资金费率数据，无法判断是现货抛售还是衍生品去杠杆；三是与美股科技股的相关性在紧缩后段升高，分散效果下降。",
+     "invalidation": "BTC重回50000并站稳24小时，则本轮回撤定性为技术性调整；若跌破46,000且美元指数继续上行，则确认流动性收缩主导。",
+     "horizon": "未来1—3个交易日。",
+     "evidenceFactIds": [
+      "CRYPTO:BTC:USD",
+      "CRYPTO:ETH:USD",
+      "CRYPTO:SOL:USD",
+      "CRYPTO:HYPE:USD",
+      "FX:DXY",
+      "RATE:US10Y",
+      "VOL:VIX"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214 的独立资产详报（analyzedAt 2026-12-10T14:13:38Z），本轮未重新核验；数字保留原 asOf"
+    },
+    {
+     "asset": "黄金",
+     "name": "黄金",
+     "title": "黄金：避险输给了实际利率",
+     "analysis": "本轮贵金属报价供应商（XAU/XAG）返回HTTP 404，无交易所级快照，因此只能以两条可核验信息表达：一是上一版13:00Z冻结观测现货金3835.4美元、白银47.063美元（含金银比81.5）；二是本轮CPI公布后21:50北京的媒体快讯点位，现货金3770.8美元、白银45.447美元。据此计算，金价在约50分钟内回吐约64.6美元（约-1.7%），白银跌幅约3.4%，白银跌幅大于黄金，符合“工业属性+实际利率”双杀的特征。同期美元指数105.003（+0.33%）、10年期4.943%，实际利率上行的方向与金银下跌一致。",
+     "mechanism": "黄金的定价分母是实际利率，而实际利率=名义利率-通胀预期。本轮名义利率上行、通胀预期因能源回落而下降，两者同向推高实际利率，这是金价跳水最直接的机制。地缘避险（霍尔木兹油轮爆炸）确实存在，但它推动的是油价而非金价——市场把这次供给扰动定价为“通胀→更多加息”，反而对黄金不利。",
+     "risk": "一是数据缺口风险：本轮无交易所级金银快照，媒体点位可能存在时点与品种差异（现货 vs 期货，COMEX期金曾报3809美元）；二是若霍尔木兹升级为实际供应中断，避险需求可能瞬间压过实际利率；三是各国央行购金与中国实物需求的支撑作用在短期数据中不可见。",
+     "invalidation": "若金价守住3700美元且美元指数回落至104.5下方，则偏空判断下调；若金价跌破3650且美元站稳105上方，则确认实际利率主导。",
+     "horizon": "未来1—3个交易日；数周看1月议息与实际利率路径。",
+     "evidenceFactIds": [
+      "MACRO:GOLD:SPOT-2026-12-10",
+      "MACRO:US:GOLD-AFTER-CPI-2026-12-10",
+      "MACRO:US:SILVER-AFTER-CPI-2026-12-10",
+      "FX:DXY",
+      "RATE:US10Y",
+      "MACRO:US:CPI-ENERGY-YOY-2026-11"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214 的独立资产详报（analyzedAt 2026-12-10T14:13:38Z），本轮未重新核验；数字保留原 asOf"
+    },
+    {
+     "asset": "原油",
+     "name": "原油",
+     "title": "原油：地缘托底与累库压顶的对冲",
+     "analysis": "WTI 82.73美元（+0.88%，13:58Z延迟快照），在股票、黄金、比特币同步下跌的背景下逆势上行，是本轮唯一走强的风险资产。供给端：伊朗革命卫队12-09声明两艘“违规”油轮在霍尔木兹海峡东部船对船原油转运时爆炸起火（新华社通稿经每经转述，伊方单方声明，无第三方海事核验）。库存端：EIA 12月4日当周商业原油库存424,555千桶，较11月27日的422,194千桶增加2,361千桶，累库延续；EIA页脚标注发布日期12/9、下一期12/16。价格端：12-09结算WTI 82.01（-0.34%）、布伦特89.70（-1.16%），本轮布伦特报价HTTP 404，价差无法用本轮数据更新。",
+     "mechanism": "油价当前由两个方向相反的力决定：通行风险溢价（霍尔木兹）抬升上限，累库与需求淡季压低中枢。CPI数据中能源同比从20.4%降至13.9%正是前期油价回落的滞后体现，说明油价对通胀的推力在衰减；反过来，若海峡风险升级，油价会成为下一轮通胀的源头，这也是市场对供给扰动敏感的原因。",
+     "risk": "一是霍尔木兹事件为单方声明，若后续证实为误传或未影响装运，溢价会快速回吐；二是累库趋势若延续至12-16的EIA数据，基本面将进一步偏空；三是布伦特数据缺失使跨区价差与套利窗口无法判断，亚洲炼厂买兴只能用间接证据推断。",
+     "invalidation": "WTI跌破81美元且EIA继续累库，则地缘溢价消退、偏多判断失效；若WTI站上85且霍尔木兹出现实际装运中断，则上调至趋势性偏多。",
+     "horizon": "未来1—3个交易日；供给中断情景适用数周。",
+     "evidenceFactIds": [
+      "ENERGY:WTI",
+      "MACRO:US:EIA-CRUDE-STOCK-2026-12-04",
+      "MACRO:WORLD:HORMUZ-TANKER-EXPLOSION-2026-12-09",
+      "MACRO:ENERGY:WTI-CLOSE-2026-12-09",
+      "MACRO:ENERGY:BRENT-CLOSE-2026-12-09",
+      "MACRO:US:CPI-ENERGY-YOY-2026-11"
+     ],
+     "retention": {
+      "reportId": "2026-12-10-2214",
+      "analyzedAt": "2026-12-10T14:13:38Z",
+      "reason": "沿用已发布模块，保留原 asOf/analyzedAt；本轮为 us-session 盘中节点，未在本轮重新核验"
+     },
+     "note": "沿用上一版 2026-12-10-2214 的独立资产详报（analyzedAt 2026-12-10T14:13:38Z），本轮未重新核验；数字保留原 asOf"
+    }
+   ],
+   "frameworkAnalysis": [
+    {
+     "id": "FW-DCF-RATE",
+     "framework": "现金流折现与利率传导",
+     "concept": "越远期的现金流对贴现率与风险溢价越敏感。",
+     "applicability": "适用于解释 10Y 4.979%、DXY 105.34 与纳指100 -0.47%、道指 -1.67% 的方向差。",
+     "observed": "10Y 4.979%（0.85%）、DXY 105.34（0.66%），VIX 20.63（-0.48%），纳指 -0.40%、道指 -1.67%。",
+     "mechanism": "12-09 加息与点阵图至少两次推高政策路径，叠加核心 CPI 同比 2.9%，抬升贴现率与风险溢价；高久期成长与高杠杆样本更敏感。",
+     "conclusion": "本轮折价由贴现率与杠杆位置主导，VIX 回落说明不是无差别恐慌；不能用「利率下行利多成长股」反向抄底。",
+     "assumptions": "远期盈利预期未同步上修；延时报价时点不完全对齐。",
+     "counterEvidence": "若 10Y 回落而纳指继续下跌，需改判为盈利或信用因素主导。",
+     "horizon": "1–4 周",
+     "invalidation": "10Y 明显上行且股指继续下跌，转为无风险利率主导。",
+     "confidence": "medium",
+     "missingData": "RATE:US2Y 无有效值；无官方板块指数、成交量与资金流。",
+     "evidenceFactIds": [
+      "RATE:US10Y",
+      "FX:DXY",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:DOW"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "id": "FW-EVENT-GAP",
+     "framework": "预期差／事件研究",
+     "concept": "价格反应的是相对预期的新信息，不是数据本身的好坏。",
+     "applicability": "适用于解读 08:30 ET CPI 公布后「数据符合预期但期指回落」的二次定价。",
+     "observed": "CPI 环比 -0.1%、同比 3.7%，核心环比 0.2%、同比 2.9%，均符合预期；证券时报原文显示数据后期指回落、1 月加息概率约 80%。",
+     "mechanism": "整体通缩来自汽油，核心同比仍高于目标；市场把边际缓和不足翻译成政策路径更久更高，触发估值端抛压。",
+     "conclusion": "这是政策反应函数重估，不是盈利基本面重估；AVGO 的个股强势属于公司层面的独立信息。",
+     "assumptions": "官方 BLS 原文为本轮实际取得；证券时报为媒体转述，不冒充官方声明。",
+     "counterEvidence": "若后续官方口径明确暂停加息且核心分项继续降温，需改判。",
+     "horizon": "至 2027 年 1 月 FOMC",
+     "invalidation": "官方政策路径转鸽且核心 CPI 同比回落至 2.5% 以下。",
+     "confidence": "medium",
+     "missingData": "官方 FOMC 页面本轮采集超时；无盘中成交量与资金流。",
+     "evidenceFactIds": [
+      "MACRO:US:CPI-YOY-2026-11",
+      "MACRO:US:CORE-CPI-YOY-2026-11",
+      "FLOW:US:RATE-HIKE-ODDS-JAN-2027"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "id": "FW-MICRO",
+     "framework": "市场微观结构／波动率确认",
+     "concept": "价格下跌若没有波动率上升配合，通常不是恐慌性抛售。",
+     "applicability": "适用于区分本轮定向轮动与全面避险。",
+     "observed": "VIX 20.63（-0.48%）低于上一版 21.91，而道指 -1.67%、罗素2000 -1.14%、MSTR -5.09%。",
+     "mechanism": "隐含波动率下行说明对冲需求未明显升温；跌幅集中在特定杠杆与估值位置，更像仓位再平衡。",
+     "conclusion": "本轮不属于恐慌抛售，不能按 V 型反转或系统性崩盘两种极端处理。",
+     "assumptions": "VIX 为延时报价，时点 2026-12-10T14:50:16.000Z，与个股时点不完全一致。",
+     "counterEvidence": "若 VIX 快速上破 25 且跌幅扩散到低波动价值股，本结论需修正。",
+     "horizon": "未来 12–24 小时",
+     "invalidation": "VIX 上破 25 且标普跌破 7194.35。",
+     "confidence": "medium",
+     "missingData": "无期权链、成交量、涨跌家数与资金流，无法区分对冲盘与方向性卖压。",
+     "evidenceFactIds": [
+      "VOL:VIX",
+      "INDEX:US:DOW",
+      "INDEX:US:RUSSELL2000"
+     ],
+     "sourceUrls": [
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "id": "FW-CROSS",
+     "framework": "供需／风险溢价（跨资产）",
+     "concept": "同一冲击下不同资产的方向组合能区分「避险」与「通胀」。",
+     "applicability": "适用于解释油、金、汇、债与股的组合。",
+     "observed": "WTI 82.96（1.16%）、现货金 3765.14、BTC 47646.31、DXY 105.34（0.66%）、10Y 4.979%。",
+     "mechanism": "美元与美债收益率同升、油价上行、股指分化，指向政策收紧与能源供给溢价并存，而非单纯衰退。",
+     "conclusion": "跨资产组合支持「利率驱动轮动」，黄金与 BTC 因缺少本轮涨跌基准，不据其反推方向性结论。",
+     "assumptions": "金、BTC 为无基准快照；WTI/DXY 为延时或前值口径。",
+     "counterEvidence": "若美元与收益率同时回落而股指仍跌，需改判为信用或盈利事件。",
+     "horizon": "1–2 周",
+     "invalidation": "BRENT 口径补齐后若与 WTI 方向背离，需重估供给溢价。",
+     "confidence": "medium-low",
+     "missingData": "ENERGY:BRENT 本轮 HTTP 404；RATE:US2Y 无有效值；无 TIPS 实际利率。",
+     "evidenceFactIds": [
+      "ENERGY:WTI",
+      "METAL:XAUUSD",
+      "CRYPTO:BTC:USD",
+      "FX:DXY",
+      "RATE:US10Y"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "id": "FW-EVIDENCE",
+     "framework": "证据更新／情景分析",
+     "concept": "只做定性证据更新，不用未经校准的概率冒充胜率。",
+     "applicability": "适用于合并官方 CPI 原文、媒体政策转述、延时行情与沿用模块。",
+     "observed": "本轮 3 份成功取得并已读的原文、71 行报价；缺口 ENERGY:BRENT、FED-FOMC-1209、NBD-OPEN-1210、NBD-PREMKT-1210、STCN-CPI-1210。",
+     "mechanism": "把 BLS 原文、证券时报政策转述、本轮行情分层；失败文档不引用，媒体收益率不与 packet 报价拼曲线。",
+     "conclusion": "证据更支持政策路径重估下的定向轮动；缺少量能与广度数据，不升级为系统性风险。",
+     "assumptions": "上一版基线来自已发布报告 2026-12-10-2214，其美股为 12-09 previous 收盘。",
+     "counterEvidence": "若后续取得成交量/广度并显示全市场放量抛售，需升级情景。",
+     "horizon": "本轮至下一次区域节点",
+     "invalidation": "出现全市场放量下跌与信用利差走阔证据。",
+     "confidence": "medium",
+     "missingData": "无成交量、涨跌家数、资金流、信用利差；4 份文档采集失败。",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "VOL:VIX"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    }
+   ],
+   "frameworkSynthesis": {
+    "verdict": "五个框架合起来指向：CPI符合预期但核心粘、政策路径更高更久，盘中是贴现率驱动的定向轮动而非恐慌性避险。",
+    "agreement": "利率传导、预期差与跨资产三项都指向利率与美元上行压制高久期/高杠杆；微观结构以 VIX 回落否定了全面避险。",
+    "disagreement": "AVGO 与 MU 的强势与整体指数回落不一致，属于公司层面独立信息；证据更新框架因缺少量能与广度拒绝升级为系统性风险。",
+    "weighting": "更看重本轮 BLS 两份官方原文与 packet 报价；证券时报仅用于政策转述与利率定价，失败文档不参与判断，媒体收益率不替换 packet 数值。",
+    "invalidation": "VIX 上破 25 且标普跌破 7194.35，或 10Y 明显回落且纳指站稳 23967.27 上方，都要重新加权。"
+   },
+   "watch": [
+    {
+     "point": "10年期美债收益率 4.979% 的方向",
+     "detail": "本轮时点 2026-12-10T14:50:15.000Z，上一版 4.943%；继续上行且股指下跌则改判为无风险利率主导。"
+    },
+    {
+     "point": "VIX 能否守住 20.63 并不上破 25",
+     "detail": "本轮 20.63（-0.48%，时点 2026-12-10T14:50:16.000Z），上一版 21.91；上破 25 意味对冲需求回归。"
+    },
+    {
+     "point": "纳指能否站稳 23967.27 上方",
+     "detail": "本轮 23967.27（-0.40%）；站稳且半导体样本跌幅收窄，才支持一次性重定价。"
+    },
+    {
+     "point": "核心 CPI 分项与 1 月加息定价",
+     "detail": "BLS 原文显示核心环比 0.2%、住房 0.4%、车险 0.8%；证券时报原文称互换定价约 80%，需后续官方数据验证。"
+    },
+    {
+     "point": "2年期美债与官方收益率曲线补齐",
+     "detail": "本轮 RATE:US2Y 无有效值；补齐后才能拆分短端政策预期与期限溢价。"
+    },
+    {
+     "point": "成交量、涨跌家数与官方板块指数",
+     "detail": "本轮 packet 均缺，个股样本只代表 quote 名单，不代表全市场排名。"
+    }
+   ],
+   "dataDefinitions": [
+    {
+     "term": "常规盘中早段",
+     "definition": "纽约 09:30–11:00 ET 的常规交易时段；本轮闸门 2026-12-10 10:01:13 EST，快照 2026-12-10 10:05:22 EST，不是盘前或盘后。"
+    },
+    {
+     "term": "延时报价",
+     "definition": "供应商给出的带 asOf 时点的价格，本轮标普时点 2026-12-10T15:05:22.000Z；不是交易所正式收盘价，也不与 previous 状态混用。"
+    },
+    {
+     "term": "previous 状态",
+     "definition": "上一版美股为 12-09 收盘 previous 口径，本轮实时快照与之比较时已显式标注基线时点。"
+    },
+    {
+     "term": "核心CPI",
+     "definition": "剔除食品与能源的消费者价格指数；本轮同比 2.9%、环比 0.2%（BLS 原文）。"
+    },
+    {
+     "term": "VIX",
+     "definition": "标普500隐含波动率指数；本轮 20.63（-0.48%，时点 2026-12-10T14:50:16.000Z），下行代表对冲需求未明显升温。"
+    },
+    {
+     "term": "partial",
+     "definition": "本轮采集或数据不完整的状态；缺口 ENERGY:BRENT、FED-FOMC-1209、NBD-OPEN-1210、NBD-PREMKT-1210、STCN-CPI-1210 与 ENERGY:BRENT/RATE:US2Y 如实标注，不补 0。"
+    },
+    {
+     "term": "沿用（retention）",
+     "definition": "五个非美股模块保留已发布报告 2026-12-10-2214 的原 asOf 与 analyzedAt 2026-12-10T14:13:38Z，本轮未重新核验。"
+    }
+   ],
+   "analysisTheses": [
+    {
+     "title": "政策反应函数主导",
+     "detail": "CPI 符合预期但核心同比 2.9%，叠加点阵图至少两次加息，整体通缩被读作政策不会更快转向。",
+     "evidenceFactIds": [
+      "MACRO:US:CORE-CPI-YOY-2026-11",
+      "MACRO:US:FED-2027-HIKES-MIN"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "title": "定向轮动而非全面避险",
+     "detail": "VIX 20.63 低于上一版 21.91，而道指 -1.67%、高杠杆样本 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05% 下跌。",
+     "evidenceFactIds": [
+      "VOL:VIX",
+      "INDEX:US:DOW",
+      "INDEX:US:NASDAQ"
+     ]
+    }
+   ],
+   "judgmentRevisions": [
+    {
+     "title": "相比上一版：从 12-09 收盘基线切换到 12-10 盘中早段",
+     "detail": "上一版 2026-12-10-2214 的美股为 previous 收盘；本轮 2026-12-10 15:08 UTC 用真实盘中快照核对变化，标普 -63.72 点、纳指 -96.11 点、道指 -849.56 点。",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:DOW"
+     ]
+    },
+    {
+     "title": "改判阈值",
+     "detail": "VIX 25、标普 7194.35、纳指 23967.27、10Y 4.979%；任一触发即重估。"
+    }
+   ],
+   "narrativeTriggers": [
+    {
+     "title": "VIX 上破 25",
+     "effect": "对冲需求回归，定向轮动升级为系统性折价，五个沿用模块都要重核。"
+    },
+    {
+     "title": "10Y 从 4.979% 明显回落且纳指站稳 23967.27 上方",
+     "effect": "改判为一次性估值重定价，成长链修复扩散。"
+    },
+    {
+     "title": "后续核心 CPI 分项继续降温",
+     "effect": "政策路径重估减弱，利率传导框架权重下调。"
+    },
+    {
+     "title": "官方 2Y 收益率补齐",
+     "effect": "可拆分短端政策预期与期限溢价，替换本轮缺口。"
+    }
+   ],
+   "changes": [
+    {
+     "title": "相比上一版 2026-12-10-2214 的指数真实变化",
+     "detail": "上一版美股为 12-09 previous 收盘：标普 7258.07、纳指 24063.38、道指 50735.17；本轮 2026-12-10 15:08 UTC 标普 7194.35（-0.88%）、纳指 23967.27（-0.40%）、道指 49885.61（-1.67%），分别变动 -63.72 / -96.11 / -849.56 点。",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:DOW"
+     ]
+    },
+    {
+     "title": "波动率、利率与美元的相对位置",
+     "detail": "VIX 由上一版 21.91 到本轮 20.63（回落），10Y 由 4.943% 到 4.979%，DXY 由 105.00 到 105.34；波动率未确认恐慌，但贴现率上行。",
+     "evidenceFactIds": [
+      "VOL:VIX",
+      "RATE:US10Y",
+      "FX:DXY"
+     ]
+    },
+    {
+     "title": "AI供应链样本分化",
+     "detail": "AVGO 6.61%、MU 2.90% 与 INTC -3.43%、NVDA -2.02%；样本领跌 MSTR -5.09%、BX -4.20%、OWL -3.90%、CG -3.75%、INTC -3.43%、ARES -3.05%，相对抗跌 AVGO 6.61%、SNOW 4.40%、MU 2.90%、TSLA 2.44%、ORCL 2.26%、META 2.02%。"
+    },
+    {
+     "title": "本轮新增官方与政策证据",
+     "detail": "BLS 两份 11 月 CPI 官方原文已逐篇阅读；证券时报原文记录加息决定、点阵图与利率互换定价；FOMC 官方页本轮采集超时，不作为引用。",
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm",
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    }
+   ],
+   "recentChanges": [
+    {
+     "title": "12-10 08:30 ET：BLS 发布 11 月 CPI",
+     "detail": "整体环比 -0.1%、同比 3.7%；核心环比 0.2%、同比 2.9%；能源 -4.6%、汽油 -8.6%、食品 +0.5%、住房 +0.4%、机动车保险 +0.8%。",
+     "evidenceFactIds": [
+      "MACRO:US:CPI-MOM-2026-11",
+      "MACRO:US:CPI-YOY-2026-11",
+      "MACRO:US:CORE-CPI-YOY-2026-11",
+      "MACRO:US:CORE-CPI-MOM-2026-11"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm"
+     ]
+    },
+    {
+     "title": "12-10 22:37（北京时间）：政策定价转鹰",
+     "detail": "证券时报原文：CPI 后期指回落、美元走高、10Y 一度 4.962%，互换定价 1 月加息概率约 80%，摩根士丹利预计 2027 年三次加息；媒体口径不与 packet 报价拼曲线。",
+     "evidenceFactIds": [
+      "FLOW:US:RATE-HIKE-ODDS-JAN-2027",
+      "MACRO:US:MS-2027-HIKES-FORECAST"
+     ],
+     "sourceUrls": [
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "title": "2026-12-10 15:08 UTC：本轮盘中早段快照",
+     "detail": "标普 7194.35（-0.88%）、纳指 23967.27（-0.40%）、道指 49885.61（-1.67%）、VIX 20.63、10Y 4.979%。",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:DOW",
+      "VOL:VIX",
+      "RATE:US10Y"
+     ]
+    }
+   ],
+   "evolution24h": [
+    {
+     "at": "2026-12-09T19:00:00Z",
+     "title": "FOMC 加息 25bp（媒体转述）",
+     "detail": "证券时报原文：12-09 全票通过加息至 4.00%—4.25%，点阵图至少两次、8 名官员预计三次。",
+     "evidenceFactIds": [
+      "MACRO:US:FOMC-TARGET-UPPER-2026-12-09",
+      "MACRO:US:FED-2027-HIKES-MIN"
+     ],
+     "sourceUrls": [
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "at": "2026-12-10T13:30:00Z",
+     "title": "BLS 11 月 CPI 发布",
+     "detail": "整体环比 -0.1%、同比 3.7%；核心环比 0.2%、同比 2.9%。",
+     "evidenceFactIds": [
+      "MACRO:US:CPI-MOM-2026-11",
+      "MACRO:US:CORE-CPI-YOY-2026-11"
+     ],
+     "sourceUrls": [
+      "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "https://www.bls.gov/news.release/cpi.t01.htm"
+     ]
+    },
+    {
+     "at": "2026-12-10T14:37:00Z",
+     "title": "利率互换定价约 80%（媒体原文）",
+     "detail": "证券时报：1 月加息 25bp 概率约 80%，摩根士丹利预计 1/3/4 月三次加息。",
+     "evidenceFactIds": [
+      "FLOW:US:RATE-HIKE-ODDS-JAN-2027"
+     ],
+     "sourceUrls": [
+      "https://www.stcn.com/article/detail/4376135.html"
+     ]
+    },
+    {
+     "at": "2026-12-10T15:05:22.000Z",
+     "title": "本轮盘中早段延时快照",
+     "detail": "标普 7194.35（-0.88%）、纳指 23967.27（-0.40%）、道指 49885.61（-1.67%）、VIX 20.63。",
+     "evidenceFactIds": [
+      "INDEX:US:SP500",
+      "INDEX:US:NASDAQ",
+      "INDEX:US:DOW",
+      "VOL:VIX"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "name": "标普500",
+     "value": 7194.35,
+     "unit": "点",
+     "asOf": "2026-12-10T15:05:22.000Z",
+     "changePct": -0.8779193366831639,
+     "instrumentId": "INDEX:US:SP500"
+    },
+    {
+     "name": "纳斯达克综合",
+     "value": 23967.27,
+     "unit": "点",
+     "asOf": "2026-12-10T15:05:19.000Z",
+     "changePct": -0.3994159923399021,
+     "instrumentId": "INDEX:US:NASDAQ"
+    },
+    {
+     "name": "道琼斯",
+     "value": 49885.61,
+     "unit": "点",
+     "asOf": "2026-12-10T15:05:22.000Z",
+     "changePct": -1.6744991689196964,
+     "instrumentId": "INDEX:US:DOW"
+    },
+    {
+     "name": "VIX",
+     "value": 20.63,
+     "unit": "点",
+     "asOf": "2026-12-10T14:50:16.000Z",
+     "changePct": -0.4823926676314594,
+     "instrumentId": "VOL:VIX"
+    },
+    {
+     "name": "10年期美债收益率",
+     "value": 4.979,
+     "unit": "%",
+     "asOf": "2026-12-10T14:50:15.000Z",
+     "changePct": 0.8507190601579895,
+     "instrumentId": "RATE:US10Y"
+    }
+   ],
+   "sectionGaps": {
+    "events": {
+     "reason": "本轮成功取得的 BLS 原文写明下次 CPI 为 2027-01-13 08:30 ET，已在 12–24 小时窗口之外；未取得新的官方未来事件日历原文，events 为空、不编造整点。"
+    },
+    "researchRecords": {
+     "reason": "本轮成功取得的文档只有 BLS 两份官方 CPI 原文与证券时报市场报道，没有 SEC/交易所/IR 的公司事件原文；不为过门禁补造公司研究，researchRecords 为空。"
+    },
+    "research": {
+     "reason": "同上：无本轮新增可核验公司披露原文，研究Checks 亦为空；不把宏观或市场报道冒充公司研究。"
+    },
+    "worldNews": {
+     "reason": "本轮为 us-session 增量节点，未取得 WORLD 地区新的可引用原文，不编造全球综合时事。"
+    },
+    "volume": {
+     "reason": "本轮 packet 不含成交量、涨跌家数、资金流、期权链与官方板块指数；成交与波动含义只用 VIX、10Y、DXY 与个股样本定性说明，标 partial。"
+    },
+    "brent": {
+     "reason": "ENERGY:BRENT 本轮 HTTP 404，油价结论只用 WTI 与本轮 packet 报价，不补 0。"
+    },
+    "us2y": {
+     "reason": "RATE:US2Y 本轮无有效值，不伪造盘中时刻或用媒体收益率替换。"
+    },
+    "failedDocuments": {
+     "reason": "FOMC 官方页、每经盘前与开盘、证券时报 CPI 稿 4 份文档因采集时限未完成（Request deadline reached），未引用其内容；BLS 两份与证券时报市场稿已逐篇阅读。"
+    },
+    "mediaQuoteConflict": {
+     "reason": "证券时报记录的 10Y 4.962% 与 packet 的 10Y 延时/前值报价时点口径不同，未拼成同一条曲线，也未替换 packet 数值。"
+    },
+    "weather": {
+     "reason": "按 editorial-scope-v1，普通天气信息不进入新闻、市场摘要、变化列表或事件雷达。"
+    },
+    "newsroom": {
+     "reason": "本轮新增可核验事件为 11 月 CPI 官方发布、FOMC 加息政策转述与利率定价反应；失败文档不引用，未用旧闻凑数。"
+    },
+    "watch": {
+     "reason": "观察条件均基于本轮实际取得的报价与已读原文；2Y 与布油缺口单列，不编造数值。"
+    },
+    "dataDefinitions": {
+     "reason": "已提供本轮实际使用的术语定义；缺失口径在 partial 与 watch 中说明。"
+    }
+   },
+   "worldEvents": []
+  },
+  "newsItems": [
+   {
+    "eventId": "NEWS-US-CPI-NOV-2026-1210",
+    "title": "美国11月CPI环比-0.1%、同比3.7%，核心同比2.9%仍高于目标",
+    "regions": [
+     "US"
+    ],
+    "kind": "market",
+    "summary": "BLS 12-10 08:30 ET 发布：CPI 季调环比 -0.1%（前值 +0.4%）、未季调同比 +3.7%；核心环比 +0.2%（前值 +0.3%）、同比 +2.9%。能源环比 -4.6%、汽油 -8.6%、食品 +0.5%、住房 +0.4%、机动车保险 +0.8%；下次 CPI 定于 2027-01-13 08:30 ET。",
+    "plainImpact": "加油便宜了，但食品、住房与车险还在涨；对普通家庭，整体通胀回落不等于生活成本下降，对市场则意味着政策宽松不会很快到来。",
+    "assessment": "我的判断：这是「整体降温、核心仍粘」的组合，符合预期本身不是利好，关键在于是否改变政策路径；本轮利率与美元同升说明市场选择后者。",
+    "publishedAt": "2026-12-10T13:30:00Z",
+    "eventAt": "2026-12-10T13:30:00Z",
+    "sourceDateText": "BLS USDL-26-1764, embargoed until 8:30 a.m. ET Thursday, December 10, 2026",
+    "updateType": "new",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ],
+    "evidenceFactIds": [
+     "MACRO:US:CPI-YOY-2026-11",
+     "MACRO:US:CPI-MOM-2026-11",
+     "MACRO:US:CORE-CPI-YOY-2026-11",
+     "MACRO:US:CORE-CPI-MOM-2026-11"
+    ]
+   },
+   {
+    "eventId": "NEWS-US-FOMC-HIKE-20261209",
+    "title": "美联储12月9日加息25个基点至4.00%—4.25%，点阵图指向2027年至少再加两次",
+    "regions": [
+     "US"
+    ],
+    "kind": "general",
+    "summary": "证券时报 12-10 原文：美联储 12-09 以 12 票赞成 0 票反对加息 25bp 至 4.00%—4.25%；点阵图显示 2027 年至少再加息 50bp，18 名官员中 8 人预计累计加息 75bp。本轮 FOMC 官方页因采集时限未取得，此处为媒体转述。",
+    "plainImpact": "贷款与信用卡利率的下行时点继续后移，企业和家庭面对的融资成本更高；这不是已经发生的下一次加息，而是政策倾向的证据。",
+    "assessment": "我的判断：这一官方决定的媒体转述是本轮解释「CPI符合预期却卖股」的关键背景；Fed 官方原文缺失已单列缺口，不冒充已读官方页。",
+    "publishedAt": "2026-12-09T19:00:00Z",
+    "eventAt": "2026-12-09T19:00:00Z",
+    "sourceDateText": "证券时报网 2026-12-10 22:37 报道 12-09 FOMC 决定",
+    "updateType": "background",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ],
+    "evidenceFactIds": [
+     "MACRO:US:FOMC-TARGET-UPPER-2026-12-09",
+     "MACRO:US:FOMC-VOTE-2026-12-09",
+     "MACRO:US:FED-2027-HIKES-MIN"
+    ]
+   },
+   {
+    "eventId": "NEWS-US-RATES-REPRICE-20261210",
+    "title": "CPI后美股期指回落、美元与美债收益率走高，1月加息概率升至约80%",
+    "regions": [
+     "US"
+    ],
+    "kind": "market",
+    "summary": "证券时报 12-10 22:37（北京时间）原文：核心 CPI 符合预期后纳指期货跌 1.38%、道指期货跌 1.28%、标普500 期货跌 1.01%；美元指数走高、现货黄金短线走低约 30 美元、10 年期美债收益率一度报 4.962%；利率互换显示 1 月加息 25bp 概率约 80%，摩根士丹利预计 2027 年 1/3/4 月各加息一次。",
+    "plainImpact": "持有成长股或黄金的人会先感到压力，因为利率和美元同时上行；但这些是期货与媒体时点数据，不等同于本轮现货指数报价。",
+    "assessment": "我的判断：利率定价上行与 VIX 回落并存，说明是定向折价而非恐慌；媒体收益率不替换 packet 报价，二者各自标注时点。",
+    "publishedAt": "2026-12-10T14:37:00Z",
+    "eventAt": "2026-12-10T14:37:00Z",
+    "sourceDateText": "证券时报网 2026-12-10 22:37（北京时间）",
+    "updateType": "developing",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ],
+    "evidenceFactIds": [
+     "FLOW:US:RATE-HIKE-ODDS-JAN-2027",
+     "MACRO:US:MS-2027-HIKES-FORECAST"
+    ]
+   }
+  ],
+  "newsCoverage": {
+   "status": "partial",
+   "note": "us-session 增量轮次：3 条本轮可核验事件，全部绑定本轮成功取得并已逐篇阅读的原文；4 份文档采集失败，不引用其内容。",
+   "regions": {
+    "CN": "本轮未新增中国内地非市场类综合时事原文",
+    "US": "BLS 两份 11 月 CPI 官方原文与证券时报政策/市场原文",
+    "WORLD": "本轮未取得可核验的新增全球其他地区原文"
+   },
+   "gaps": [
+    "无官方板块指数、成交量、涨跌家数、资金流与期权链",
+    "本轮文档缺口：ENERGY:BRENT、FED-FOMC-1209、NBD-OPEN-1210、NBD-PREMKT-1210、STCN-CPI-1210",
+    "ENERGY:BRENT 与 RATE:US2Y 本轮无有效值",
+    "证券时报媒体收益率与 packet 报价口径不同，未拼成同一价格曲线"
+   ]
+  },
+  "macroFacts": [
+   {
+    "id": "FLOW:CN:CLOSE-TURNOVER-2026-11-25",
+    "label": "A股11月25日全天成交额与下跌家数",
+    "value": 13800,
+    "unit": "亿元",
+    "asOf": "2026-11-25T07:07:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:SECTOR-CLOSE-2026-11-25",
+    "label": "A股11月25日板块结构：医药零售逆势、芯片链领跌",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T07:07:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:INDEX-CLOSE-2026-11-25",
+    "label": "A股11月25日收盘：沪指跌2.03%、创业板指跌4.19%",
+    "value": -2.03,
+    "unit": "%",
+    "asOf": "2026-11-25T07:07:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:KOSPI-CRASH-2026-11-25",
+    "label": "韩国KOSPI指数盘中跌幅",
+    "value": -6,
+    "unit": "%",
+    "asOf": "2026-11-25T03:00:59Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2S10S-2026-11-24",
+    "label": "美国2s10s期限利差（11/24 par）",
+    "value": 28,
+    "unit": "bp",
+    "asOf": "2026-11-24T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2Y-2026-11-24",
+    "label": "美国2年期国债par收益率（11/24）",
+    "value": 4.63,
+    "unit": "%",
+    "asOf": "2026-11-24T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:DELL-AI-BACKLOG-2026-11-24",
+    "label": "戴尔FY27Q3：AI服务器积压订单1323亿美元创纪录",
+    "value": 1323,
+    "unit": "亿美元",
+    "asOf": "2026-11-24T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:ANTHROPIC-INSIDER-2026-11-25",
+    "label": "Anthropic创始人兄妹IPO次日合计出售5.6亿美元股票",
+    "value": 5.6,
+    "unit": "亿美元",
+    "asOf": "2026-11-25T10:20:43Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-FILINGS-2026-11-25",
+    "label": "英伟达SEC申报目录：11-24至11-25无新申报",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T07:09:24Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-REINSTATE-2026-11-22",
+    "label": "英伟达董事会恢复黄仁勋总裁兼CEO职务",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-23T08:57:54Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PCE-CONSENSUS-2026-10",
+    "label": "市场对10月PCE的一致预期：整体3.8%、核心3.2%",
+    "value": 3.8,
+    "unit": "%",
+    "asOf": "2026-11-25T10:20:43Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:BEA-2026-11-25",
+    "label": "BEA 11月25日发布安排",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-25T05:26:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:BEA-PIO-2026-11-25",
+    "label": "BEA 11月25日同时发布GDP二次估算与10月个人收入支出",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T07:09:24Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:FOMC-2026-12-08",
+    "label": "FOMC下一次议息会议",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-25T05:26:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:EIA:WPSR-NEXT-2026-11-25",
+    "label": "EIA周度石油库存报告下一期日期未在页面给出",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T07:09:25Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:EIA:WPSR-2026-11-25",
+    "label": "EIA周度石油库存报告期次与节奏",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-25T05:26:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:GEOPOLITICS:HORMUZ-MINES-2026-11-11",
+    "label": "霍尔木兹海峡两艘油轮触雷爆炸",
+    "value": 2,
+    "unit": "艘",
+    "asOf": "2026-11-11T20:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:ETF-TAIL-2026-11-25",
+    "label": "宽基ETF尾盘放量：宽基ETF全天成交1245亿元",
+    "value": 1245,
+    "unit": "亿元",
+    "asOf": "2026-11-25T08:09:09Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:US-PREMARKET-QUOTES-2026-11-25",
+    "label": "11-25美股盘前期指与个股（每经19:25口径）",
+    "value": -2.42,
+    "unit": "%",
+    "asOf": "2026-11-25T11:25:18Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:LI-AUTO-2026Q3",
+    "label": "理想汽车Q3：营收288.3亿元同比增5.4%，净亏3.097亿元",
+    "value": 288.3,
+    "unit": "亿元",
+    "asOf": "2026-11-25T11:25:18Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:HP-FY26Q4",
+    "label": "惠普FY26Q4：营收160亿美元同比增9.3%，含关税退税一次性增益",
+    "value": 160,
+    "unit": "亿美元",
+    "asOf": "2026-11-25T11:25:18Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PCE-RELEASE-2026-10",
+    "label": "10月PCE数据于美东11-25 08:30（北京21:30）发布",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T11:25:18Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:CPI-2026-10-YOY",
+    "label": "中国10月CPI同比",
+    "value": 0.7,
+    "unit": "%",
+    "asOf": "2026-11-09T01:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:PPI-2026-10-YOY",
+    "label": "中国10月PPI同比",
+    "value": 5.7,
+    "unit": "%",
+    "asOf": "2026-11-09T01:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:CPI-ENERGY-2026-10-YOY",
+    "label": "中国10月能源价格同比",
+    "value": 9.9,
+    "unit": "%",
+    "asOf": "2026-11-09T01:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:CPI-GOLD-JEWELRY-2026-10-MOM",
+    "label": "中国10月黄金饰品价格环比",
+    "value": -5.9,
+    "unit": "%",
+    "asOf": "2026-11-09T01:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:TRADE-2026-10-EXPORT-YOY",
+    "label": "中国10月出口同比（人民币计）",
+    "value": 28.7,
+    "unit": "%",
+    "asOf": "2026-11-10T02:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:TRADE-2026-10-IMPORT-YOY",
+    "label": "中国10月进口同比（人民币计）",
+    "value": 34.7,
+    "unit": "%",
+    "asOf": "2026-11-10T02:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:BABA-THEAD-6K-2026-11-10",
+    "label": "阿里巴巴拟分拆平头哥于港交所主板独立上市",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-10T12:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:DATA-STANDARD-WEEK-2026-11-10",
+    "label": "全国数据标准化技术委员会标准周",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-10T02:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:FOUNDATION-REG-2026-11-10",
+    "label": "修订后《基金会管理条例》公布",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-10T09:02:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-WPSR-STATUS-2026-11-11",
+    "label": "EIA周度石油库存报告状态与水位",
+    "value": 410,
+    "unit": "百万桶",
+    "asOf": "2026-11-11T09:37:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:STEO-OIL-2026-11-10",
+    "label": "EIA STEO 油价与库存路径",
+    "value": 100,
+    "unit": "美元/桶",
+    "asOf": "2026-11-10T18:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SESSION-HOLIDAY-2026-11-11",
+    "label": "11-11美国现券债市休市、股市正常交易",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T10:55:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-CURVE-2026-11-11",
+    "label": "美债par曲线最新可得（11-10收盘，11-11休市无新行）",
+    "value": 4.98,
+    "unit": "%",
+    "asOf": "2026-11-10T20:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2026-11-10-2Y",
+    "label": "美国2年期par收益率（11/10）",
+    "value": 4.73,
+    "unit": "%",
+    "asOf": "2026-11-10T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2S10S-2026-11-10",
+    "label": "美国2s10s期限利差（11/10 par）",
+    "value": 25,
+    "unit": "bp",
+    "asOf": "2026-11-10T21:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:FED-HIKE-PRICING-2026-11-11",
+    "label": "市场对美联储后续加息路径的定价",
+    "value": 3,
+    "unit": "次",
+    "asOf": "2026-11-11T01:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2Y-2026-11-10",
+    "label": "美国2年期国债par收益率（11/10）",
+    "value": 4.73,
+    "unit": "pct",
+    "asOf": "2026-11-10T21:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-WPSR-2026-10-30-WEEK",
+    "label": "美国商业原油库存（截至2026-10-30当周）",
+    "value": 409760,
+    "unit": "千桶",
+    "asOf": "2026-11-04T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:US:API-CRUDE-2026-11-06-WEEK",
+    "label": "美国API原油库存周度变化",
+    "value": 896.8,
+    "unit": "万桶",
+    "asOf": "2026-11-11T00:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:STEO-BRENT-2026",
+    "label": "EIA STEO对2026年布伦特均价预测",
+    "value": 97,
+    "unit": "美元/桶",
+    "asOf": "2026-11-10T17:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:STEO-BRENT-2027",
+    "label": "EIA STEO对2027年布伦特均价预测",
+    "value": 86,
+    "unit": "美元/桶",
+    "asOf": "2026-11-10T17:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-CRUDE-STOCK-2026-10-30",
+    "label": "美国商业原油库存(截至10-30当周)",
+    "value": 409760,
+    "unit": "千桶",
+    "asOf": "2026-11-04T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:STEO-CRUDE-INV-OCT",
+    "label": "EIA口径10月底美国商业原油库存",
+    "value": 410,
+    "unit": "百万桶",
+    "asOf": "2026-11-10T17:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-WPSR-NEXT-2026-11-12",
+    "label": "EIA周度石油库存下一期发布日",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-10T13:08:35Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:CRWV-Q3-2026-11-10",
+    "label": "CoreWeave 2026Q3业绩与指引（Form 8-K 附件99.1原文）",
+    "value": 3661,
+    "unit": "百万美元",
+    "asOf": "2026-11-10T21:05:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-GOV-2026-11-11",
+    "label": "英伟达 11-11 盘后跌幅（%）",
+    "value": -9,
+    "unit": "%",
+    "asOf": "2026-11-11T22:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:HORMUZ-TANKER-2026-11-10",
+    "label": "霍尔木兹海峡第三艘油轮触雷",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-10T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:SAUDI-HOUTHI-2026-11-10",
+    "label": "胡塞武装对沙特四轮袭击",
+    "value": 4,
+    "unit": "轮",
+    "asOf": "2026-11-10T16:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:CPO-2026-11-11",
+    "label": "A股CPO概念11-11早盘表现",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T01:40:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:TRADE-2026-10-TOTAL-YOY",
+    "label": "中国10月货物贸易进出口同比",
+    "value": 31.2,
+    "unit": "%",
+    "asOf": "2026-11-10T02:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-10Y-2026-11-10",
+    "label": "美国10年期国债par收益率（11/10）",
+    "value": 4.98,
+    "unit": "pct",
+    "asOf": "2026-11-10T21:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:PBOC-REPO-2026-11-11",
+    "label": "央行11-11隔夜逆回购操作",
+    "value": 1870,
+    "unit": "亿元",
+    "asOf": "2026-11-11T01:10:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-2DAY-DRAWDOWN-2026-11-10",
+    "label": "英伟达两日累计跌幅与市值损失",
+    "value": -9,
+    "unit": "%",
+    "asOf": "2026-11-10T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:COMM-AI-2026-11-11",
+    "label": "A股通信与光模块链11-11早盘",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T02:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:CAPACITY-310-2026-11-11",
+    "label": "我国算力总规模",
+    "value": 310,
+    "unit": "万PFLOPS",
+    "asOf": "2026-11-11T02:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:CPO-2026-11-11-1338",
+    "label": "A股CPO与光模块链11-11表现",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T05:38:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:TURNOVER-HALF-2026-11-11-1338",
+    "label": "A股11-11半日成交额",
+    "value": 9283,
+    "unit": "亿元",
+    "asOf": "2026-11-11T03:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:OPTICAL-2027-DEMAND-2026-11-11",
+    "label": "2027年光模块需求结构判断",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T03:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:PBOC-OMO-2026-11-11",
+    "label": "央行11-11公开市场操作",
+    "value": 1870,
+    "unit": "亿元",
+    "asOf": "2026-11-11T01:20:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:NDRC-BRI-2026-11-11",
+    "label": "发改委共建\"一带一路\"发布会要点",
+    "value": 19,
+    "unit": "个自贸协定",
+    "asOf": "2026-11-11T02:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-1111-CLOSED-2026-11-11",
+    "label": "11-11美国现金债市休市未发布par曲线",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T05:40:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:CPO-CLOSE-2026-11-11",
+    "label": "A股CPO概念板块11-11涨幅",
+    "value": 4.7,
+    "unit": "%",
+    "asOf": "2026-11-11T07:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:ASHARE-CLOSE-2026-11-11",
+    "label": "A股11-11收盘与全市场量能",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T07:00:24Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:TURNOVER-2026-11-11",
+    "label": "A股11-11全天成交额",
+    "value": 16887,
+    "unit": "亿元",
+    "asOf": "2026-11-11T07:00:24Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:CPO-HARDWARE-2026-11-11",
+    "label": "A股算力硬件11-11爆发的结构与触发",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T07:03:44Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:BREADTH-2026-11-11",
+    "label": "A股11-11涨跌家数与涨停结构",
+    "value": 3381,
+    "unit": "家",
+    "asOf": "2026-11-11T07:59:56Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:CPO-SQUEEZE-2026-11-11",
+    "label": "A股光模块逼空的触发与次日风险统计",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T07:59:56Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:BREADTH-2026-11-11-PM",
+    "label": "A股11-11收盘广度与成交（每经/Wind口径）",
+    "value": 3500,
+    "unit": "家（上涨家数下限）",
+    "asOf": "2026-11-11T07:00:24Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:AI-OPTICAL-CATALYST-2026-11-11-PM",
+    "label": "11-11 AI硬件行情的三条外部催化与光学价值测算",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T11:05:14Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:RAIL-BRI-2026-11-11",
+    "label": "发改委一带一路发布会：中欧班列1—10月运行数据",
+    "value": 18661,
+    "unit": "列",
+    "asOf": "2026-11-11T05:03:02Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:PBOC-MPR-Q3-2026-11-11",
+    "label": "央行2026年三季度货币政策执行报告（11-11 18:00 发布）",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T10:00:16Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:600183-M9-RUMOR",
+    "label": "生益科技对上证e互动\"英伟达M9撤单\"传闻的回应",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-11T12:47:40Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:CN:600183-2026Q3-REV",
+    "label": "生益科技2026年前三季度营业收入（亿元）",
+    "value": 332.08,
+    "unit": "亿元",
+    "asOf": "2026-11-11T12:47:40Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:CSSC-VLCC-2026-11-11",
+    "label": "中国船舶20艘VLCC建造合同金额（亿元，含税与不含税混合口径）",
+    "value": 172.18,
+    "unit": "亿元",
+    "asOf": "2026-11-11T13:00:12Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-CURVE-2026-11-24",
+    "label": "美国10年期国债par收益率（11/24）",
+    "value": 4.91,
+    "unit": "%",
+    "asOf": "2026-11-24T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-30Y-2026-11-24",
+    "label": "美国30年期国债par收益率（11/24）",
+    "value": 5.3,
+    "unit": "%",
+    "asOf": "2026-11-24T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:MOFA-TARIFF-2026-11-25",
+    "label": "外交部就美计划加征关税表态：关税战不符合任何一方利益",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T08:01:52Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:EASYJET-FY26-FUEL",
+    "label": "易捷航空上一财年净利暴跌96%至2000万英镑，主因航油价格飙升",
+    "value": 2000,
+    "unit": "万英镑",
+    "asOf": "2026-11-25T13:06:47Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:BEA-DUAL-2026-11-25",
+    "label": "BEA于美东11-25 08:30（UTC13:30）双发GDP二次估算与10月个人收入支出",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T13:26:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:EIA-WPSR-2026-11-25",
+    "label": "EIA周度石油状况报告于美东11-25 10:30（UTC15:30）发布",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T13:26:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-NO-NEW-FILING-2026-11-25",
+    "label": "英伟达11-24至11-25无新增SEC申报，最新仍为11-23的8-K",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T13:25:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:GDP-Q3-2026-2ND",
+    "label": "美国2026年三季度实际GDP二次估算年化环比（初值3.4%，上修0.9个百分点；二季度2.2%）",
+    "value": 4.3,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:GDP-PRIVATE-DEMAND-Q3-2026",
+    "label": "美国三季度对私人国内购买者的最终销售年化环比（二次估算，上修0.9个百分点）",
+    "value": 5.8,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CORP-PROFITS-Q3-2026",
+    "label": "美国三季度企业利润（含存货估值与资本消耗调整）环比增加额（二季度为3840亿美元）",
+    "value": 206,
+    "unit": "十亿美元",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CORE-PCE-YOY-2026-10",
+    "label": "美国10月核心PCE物价指数同比（市场预期3.2%，为2023年11月以来最高）",
+    "value": 3.3,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PCE-YOY-2026-10",
+    "label": "美国10月PCE物价指数同比（9月为3.7%）",
+    "value": 3.8,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CORE-PCE-MOM-2026-10",
+    "label": "美国10月核心PCE物价指数环比",
+    "value": 0.3,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PI-MOM-2026-10",
+    "label": "美国10月个人收入环比（个人消费支出环比0.3%，实际PCE环比0.0%）",
+    "value": 0.7,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SAVING-RATE-2026-10",
+    "label": "美国10月个人储蓄率",
+    "value": 4.1,
+    "unit": "%",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CLAIMS-2026-11-22",
+    "label": "美国上周首次申领失业救济人数（媒体口径，预期20万）",
+    "value": 18.9,
+    "unit": "万人",
+    "asOf": "2026-11-25T13:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:GOLD:PEAK-DRAWDOWN-2026-11-25",
+    "label": "现货金较2026年1月历史高点5598.88美元/盎司的累计回撤（媒体口径，跌破3500整数关口时点）",
+    "value": -37.5,
+    "unit": "%",
+    "asOf": "2026-11-25T12:17:11Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:US:INDEX-DISPERSION-2026-11-25",
+    "label": "本轮美股盘中道指跌幅(-1.88%)与纳斯达克综合跌幅(-4.00%)之差，衡量下跌的板块集中度",
+    "value": 6.93,
+    "unit": "百分点",
+    "asOf": "2026-11-25T14:36:33Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:POLICY-REACTION-2026-11-25",
+    "label": "核心PCE超预期叠加GDP上修后，市场将强数据解读为加息理由而非盈利利好，形成负面政策反应函数",
+    "value": null,
+    "unit": "",
+    "asOf": "2026-11-25T14:36:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:AUTO-RETAIL-2026-11-1-22",
+    "label": "11月1—22日乘用车零售",
+    "value": 98.4,
+    "unit": "万辆",
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:AUTO-RETAIL-YOY-2026-11-1-22",
+    "label": "11月1—22日乘用车零售同比",
+    "value": -25,
+    "unit": "%",
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:POWER-CAPACITY-2026-10",
+    "label": "全国累计发电装机容量（10月底）",
+    "value": 41.6,
+    "unit": "亿千瓦",
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:POWER-SOLAR-2026-10",
+    "label": "太阳能发电装机（10月底）",
+    "value": 13.3,
+    "unit": "亿千瓦",
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:POWER-WIND-2026-10",
+    "label": "风电装机（10月底）",
+    "value": 7.1,
+    "unit": "亿千瓦",
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:SHENZHOU-24-2026-11-25",
+    "label": "神舟二十四号乘组进驻天宫",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T14:54:57Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:THANKSGIVING-2026-11-26",
+    "label": "美国感恩节联邦假日",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T17:04:30Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:BEA-UPCOMING-2026-12",
+    "label": "BEA 后续发布日程",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T17:04:29Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-FILINGS-2026-11-25-PM",
+    "label": "英伟达SEC申报核查",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T17:04:29Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:ADR-GOLDEN-DRAGON-2026-11-25",
+    "label": "中概金龙指数11-25盘中跌幅",
+    "value": -1.1,
+    "unit": "%",
+    "asOf": "2026-11-25T15:38:10Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:US-IRAN-TARGETING-2026-11-25",
+    "label": "美媒称美政府重新考虑打击伊朗高层（标题口径）",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T16:19:29Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-WPSR-ISSUE-2026-11-25",
+    "label": "EIA周报11-25期已发布、数字未取得",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T18:21:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "CALENDAR:US:BEA-NEXT-2026-12-02",
+    "label": "BEA下一批发布日程（12-02起）",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T18:21:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:INTRADAY-REBOUND-2026-11-25",
+    "label": "11-25盘中分化收敛（13:20 ET快照）",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T18:20:35Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:CAIBAI-GOLD-BAR-2026-11-24",
+    "label": "菜百投资金条价格与销售状态（11-24）",
+    "value": 781,
+    "unit": "元/克",
+    "asOf": "2026-11-25T15:26:45Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:CN:CAIBAI-MARGIN-2026-Q3",
+    "label": "菜百股份综合毛利率（前三季度）",
+    "value": 6.17,
+    "unit": "%",
+    "asOf": "2026-11-25T15:26:45Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:MARGIN-RATIO-2026-11-30",
+    "label": "融资买入最低保证金比例（11-30 起 80%）",
+    "value": 80,
+    "unit": "%",
+    "asOf": "2026-11-25T08:09:09Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:CN:BROAD-ETF-2026-11-25",
+    "label": "宽基 ETF 当日成交额（11-25）",
+    "value": 1245,
+    "unit": "亿元",
+    "asOf": "2026-11-25T08:09:09Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:AI-HW-REBOUND-2026-11-25",
+    "label": "AI 硬件板块分化修复（19:53Z）",
+    "value": null,
+    "unit": null,
+    "asOf": "2026-11-25T19:53:16Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-10Y-2026-11-25",
+    "label": "美国10年期国债par收益率（11/25）",
+    "value": 4.85,
+    "unit": "%",
+    "asOf": "2026-11-25T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-30Y-2026-11-25",
+    "label": "美国30年期国债par收益率（11/25）",
+    "value": 5.24,
+    "unit": "%",
+    "asOf": "2026-11-25T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2S10S-2026-11-25",
+    "label": "美国2s10s期限利差（11/25 par）",
+    "value": 24,
+    "unit": "bp",
+    "asOf": "2026-11-25T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2Y-2026-11-25",
+    "label": "美国2年期国债par收益率（11/25）",
+    "value": 4.61,
+    "unit": "%",
+    "asOf": "2026-11-25T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-CRUDE-STOCK-2026-11-20",
+    "label": "美国商业原油库存（截至2026-11-20当周）",
+    "value": 418906,
+    "unit": "千桶",
+    "asOf": "2026-11-25T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:US:CLOSE-DISPERSION-2026-11-25",
+    "label": "11-25 美股道指与纳指收盘分化度",
+    "value": 0.95,
+    "unit": "百分点",
+    "asOf": "2026-11-25T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-NO-NEW-FILING-2026-11-26",
+    "label": "英伟达SEC申报目录：11-24至11-25仍无新申报",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-25T21:20:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:RIYADH-BLAST-2026-11-25",
+    "label": "沙特首都利雅得深夜爆炸与防空警报（11-25）",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-25T21:11:20Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:BEIGEBOOK-2026-11",
+    "label": "美联储11月褐皮书：12个辖区中8个报告轻度至中度增长、4个无明显变化；物价温和上涨，投入成本涨幅快于售价",
+    "value": 8,
+    "unit": "个辖区",
+    "asOf": "2026-11-25T19:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:ENERGY:WTI-SETTLE-2026-11-25",
+    "label": "NYMEX 1月WTI期货结算价（当日涨1.99%）",
+    "value": 83.68,
+    "unit": "美元/桶",
+    "asOf": "2026-11-25T19:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:ENERGY:BRENT-SETTLE-2026-11-25",
+    "label": "ICE 1月布伦特期货结算价（当日涨3.51%）",
+    "value": 94.61,
+    "unit": "美元/桶",
+    "asOf": "2026-11-25T19:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:ENERGY:BRENT-WTI-SPREAD-2026-11-25",
+    "label": "11-25结算价口径的布伦特-WTI价差",
+    "value": 10.93,
+    "unit": "美元/桶",
+    "asOf": "2026-11-25T19:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-NEXT-RELEASE-2026-12-02",
+    "label": "EIA周度石油库存下一期发布日期：官方页面标注11-25发布、下一次12-02（感恩节顺延）",
+    "value": null,
+    "unit": "",
+    "asOf": "2026-11-25T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:HOLIDAY-THANKSGIVING-2026-11-26",
+    "label": "2026年感恩节为11月26日（白宫公告），美国联邦假日",
+    "value": null,
+    "unit": "",
+    "asOf": "2026-11-25T14:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-NO-NEW-FILING-2026-11-25-PM",
+    "label": "英伟达SEC申报目录：11-24至11-25收盘后仍无新增8-K，最新为11-23（事项5.02/9.01）",
+    "value": null,
+    "unit": "",
+    "asOf": "2026-11-25T21:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-CURVE-2026-11-25",
+    "label": "美国财政部11月25日par收益率曲线与2s10s",
+    "value": null,
+    "unit": "%/bp",
+    "asOf": "2026-11-25T20:00:00Z",
+    "note": "本轮直接读取财政部daily_treasury_yield_curve CSV的11/25行：2Y 4.61、3Y 4.64、5Y 4.65、7Y 4.74、10Y 4.85、20Y 5.28、30Y 5.24，2s10s 24bp｜沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:BEA-NOV26-RESCHEDULED-2026-11-26",
+    "label": "BEA日程将原定11月26日的发布标注为待重新排期",
+    "value": null,
+    "unit": "status",
+    "asOf": "2026-11-26T00:26:00Z",
+    "note": "本轮读取bea.gov/news/schedule：11-26条目标注\"To Be Rescheduled（Orig. Nov. 26）\"，可见排期表下一项为12-02；11-26至12-01无BEA发布｜沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:WORLD:GAZA-STRIKE-ABU-AWF-2026-11-25",
+    "label": "以军称在加沙北部空袭中打死哈马斯内部安全机构负责人阿布·奥夫",
+    "value": null,
+    "unit": "event",
+    "asOf": "2026-11-25T20:00:00Z",
+    "note": "新华社口径经每经早参转述；以方声明称其多次违反停火协议｜沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:WORLD:KYIV-MISSILE-STRIKE-2026-11-25",
+    "label": "基辅11月25日22时46分遭弹道导弹袭击",
+    "value": null,
+    "unit": "event",
+    "asOf": "2026-11-25T22:46:00Z",
+    "note": "基辅市长与乌空军社交媒体发布，新华社转述；无伤亡与设施损失官方统计｜沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:ASHARE-MORNING-2026-11-26",
+    "label": "A股11-26早盘（09:42北京，延时快照）：沪指3473.87（-0.07%）、深成10118.19（+0.32%）、创业板2191.54（+0.36%）、科创50 1166.57（-1.65%）、沪深300 3900.73（+0.06%）",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-26T01:42:40Z",
+    "note": "沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "FLOW:HK:MORNING-REBOUND-2026-11-26",
+    "label": "港股11-26早盘：恒指22271.37（+1.39%）、恒生科技3441.05（+1.86%）、国企指数7500.98（+1.57%）",
+    "value": 1.39,
+    "unit": "%",
+    "asOf": "2026-11-26T01:42:42Z",
+    "note": "沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:GOLD:REBOUND-2026-11-26",
+    "label": "现货金11-26亚洲时段3563.15美元/盎司，自隔夜低点3425美元回升逾130美元",
+    "value": 3563.15,
+    "unit": "美元/盎司",
+    "asOf": "2026-11-26T01:57:47Z",
+    "note": "沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:GOLD:SGE-MORNING-2026-11-26",
+    "label": "11-26 09:40 SGE黄金9999涨0.88%，中证沪深港黄金产业指数涨2.1%，紫金黄金国际涨5.99%",
+    "value": 0.88,
+    "unit": "%",
+    "asOf": "2026-11-26T01:40:00Z",
+    "note": "沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-FILINGS-CHECK-2026-11-26",
+    "label": "英伟达SEC申报目录：最新仍为11-23的Form 4与8-K，11-24至11-26无新申报",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-11-26T01:57:42Z",
+    "note": "沿用，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SEP-FF-2027-2026-12",
+    "label": "12月SEP 2027年末联邦基金利率预测中值（9月为4.1%，隐含再加息约50bp）",
+    "value": 4.6,
+    "unit": "%",
+    "asOf": "2026-12-09T19:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SEP-FF-LONGRUN-2026-12",
+    "label": "12月SEP 长期联邦基金利率中值（9月为3.2%）",
+    "value": 3.4,
+    "unit": "%",
+    "asOf": "2026-12-09T19:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SEP-GDP-2026-2026-12",
+    "label": "12月SEP 2026年实际GDP增速中值（9月为2.3%）",
+    "value": 2.9,
+    "unit": "%",
+    "asOf": "2026-12-09T19:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SEP-PCE-2027-2026-12",
+    "label": "12月SEP 2027年PCE通胀中值（9月为2.3%）",
+    "value": 2.4,
+    "unit": "%",
+    "asOf": "2026-12-09T19:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2Y-2026-12-09",
+    "label": "美国2年期国债par收益率（12/09）",
+    "value": 4.78,
+    "unit": "%",
+    "asOf": "2026-12-09T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-10Y-2026-12-09",
+    "label": "美国10年期国债par收益率（12/09）",
+    "value": 4.92,
+    "unit": "%",
+    "asOf": "2026-12-09T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-30Y-2026-12-09",
+    "label": "美国30年期国债par收益率（12/09）",
+    "value": 5.31,
+    "unit": "%",
+    "asOf": "2026-12-09T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:PAR-2S10S-2026-12-09",
+    "label": "美国2s10s期限利差（12/09 par，较12/08的18bp收窄）",
+    "value": 14,
+    "unit": "bp",
+    "asOf": "2026-12-09T21:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:ASHARE-CLOSE-2026-12-10",
+    "label": "A股12-10收盘：沪指3652.71、深成10795.10、创业板2339.31（+1.52%）、科创50 1387.14（+0.44%）、沪深300 4016.95（+0.53%）、中证500 6561.45（+1.04%）",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-12-10T07:00:39Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:HK:INDEX-CLOSE-2026-12-10",
+    "label": "港股12-10收盘：恒指22424.43（-0.57%）、恒生科技3549.10（+0.74%）、国企指数7541.41（-0.14%）",
+    "value": -0.57,
+    "unit": "%",
+    "asOf": "2026-12-10T08:08:58Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:GOLD:SPOT-2026-12-10",
+    "label": "现货黄金12-10亚洲时段3835.40美元/盎司，日内涨2.03%（报价供应商HTTP 404，取媒体口径）",
+    "value": 3835.4,
+    "unit": "美元/盎司",
+    "asOf": "2026-12-10T05:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:SILVER:SPOT-2026-12-10",
+    "label": "现货白银12-10亚洲时段47.063美元/盎司，日内涨4.43%（报价供应商HTTP 404，取媒体口径）",
+    "value": 47.063,
+    "unit": "美元/盎司",
+    "asOf": "2026-12-10T05:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:ENERGY:WTI-CLOSE-2026-12-09",
+    "label": "NYMEX 1月WTI期货12-09结算价82.01美元，跌0.34%",
+    "value": 82.01,
+    "unit": "美元/桶",
+    "asOf": "2026-12-09T19:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:ENERGY:BRENT-CLOSE-2026-12-09",
+    "label": "ICE 2月布伦特期货12-09结算价89.70美元，跌1.16%",
+    "value": 89.7,
+    "unit": "美元/桶",
+    "asOf": "2026-12-09T19:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-NEXT-RELEASE-2026-12-16",
+    "label": "EIA周度库存：12-09发布，下一期12-16（页面标注Release 12/9/2026、Next 12/16/2026）",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-12-09T15:30:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "RESEARCH:US:NVDA-FILINGS-2026-12-09",
+    "label": "英伟达12-09同时申报10-Q、8-K与Form 4（SEC索引），为此前NT 10-Q后的正式季报，本轮仅核对索引未读全文",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-12-09T20:00:00Z",
+    "note": "沿用上一版，原asOf与数值未变，本轮未重新核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CPI-SHELTER-YOY-2026-11",
+    "label": "美国11月住房CPI同比3.7%，较10月3.2%反弹",
+    "value": 3.7,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "note": "住房项是核心通胀最稳固支柱｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CPI-ENERGY-YOY-2026-11",
+    "label": "美国11月能源CPI同比13.9%，较10月20.4%明显回落",
+    "value": 13.9,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "note": "油价回落带来外部降温，但未能压低整体同比｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:JOBLESS-CLAIMS-2026-12-05",
+    "label": "美国上周首次申领失业救济19.3万，预期19.3万，前值18.1万",
+    "value": 19.3,
+    "unit": "万人",
+    "asOf": "2026-12-10T13:30:00Z",
+    "note": "劳动力市场未现恶化，支持继续收紧｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:EIA-CRUDE-STOCK-2026-12-04",
+    "label": "EIA：12月4日当周商业原油库存424,555千桶，较前周+2,361千桶",
+    "value": 424555,
+    "unit": "千桶",
+    "asOf": "2026-12-09T15:30:00Z",
+    "note": "EIA WCESTUS1 原始表：11/27为422,194，累库延续｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:GOLD-AFTER-CPI-2026-12-10",
+    "label": "CPI公布后现货黄金跳水至3770.8美元/盎司（21:50北京）",
+    "value": 3770.8,
+    "unit": "美元/盎司",
+    "asOf": "2026-12-10T13:50:00Z",
+    "note": "本轮贵金属报价供应商返回HTTP 404，仅能以媒体快讯点位记录，未见交易所级快照｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:SILVER-AFTER-CPI-2026-12-10",
+    "label": "CPI公布后现货白银跌至45.447美元/盎司（21:50北京）",
+    "value": 45.447,
+    "unit": "美元/盎司",
+    "asOf": "2026-12-10T13:50:00Z",
+    "note": "白银跌幅大于黄金，工业属性叠加实际利率上行｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:FUTURES-AFTER-CPI-2026-12-10",
+    "label": "CPI公布后道指期货跌1.09%，纳指100期货跌1.29%",
+    "value": -1.09,
+    "unit": "%",
+    "asOf": "2026-12-10T13:35:00Z",
+    "note": "媒体口径（21:35北京），本轮美股份额尚未开盘，期货非指数现货｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:WORLD:HORMUZ-TANKER-EXPLOSION-2026-12-09",
+    "label": "伊朗革命卫队称两艘“违规”油轮在霍尔木兹海峡东部船对船转运时爆炸起火",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-12-09T23:08:00Z",
+    "note": "新华社通稿经每经转述；伊方单方声明，无第三方海事核验｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "PROP:EU:MIL-SCHENGEN-2026-12-10",
+    "label": "欧盟理事会与欧洲议会就跨境军事调动统一规则达成临时协议",
+    "value": null,
+    "unit": "text",
+    "asOf": "2026-12-10T13:50:00Z",
+    "note": "央视新闻经每经转述；协议尚需成员国与议会正式批准｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:UA:BUDGET-2027-DEFENSE-GDP",
+    "label": "乌克兰议会二读通过2027年预算，安全与国防支出占GDP 43.5%",
+    "value": 43.5,
+    "unit": "% of GDP",
+    "asOf": "2026-12-10T13:45:00Z",
+    "note": "国防与安全支出超4.8万亿格里夫纳；赤字占GDP 14.9%｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:CN:MARGIN-BALANCE-2026-12-10",
+    "label": "每经热评：A股两融余额已从约3万亿元降至2.1万亿元",
+    "value": 2.1,
+    "unit": "万亿元",
+    "asOf": "2026-12-10T07:03:00Z",
+    "note": "评论稿件口径，非交易所原始统计；本轮未取得两融官方数据｜沿用上一版 2026-12-10-2214，未在本轮重新核验"
+   },
+   {
+    "id": "MACRO:US:CPI-YOY-2026-11",
+    "value": 3.7,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月CPI未季调同比+3.7%，符合预期",
+    "note": "BLS 11-10 08:30 ET 官方原文，整体通胀未较9月回落",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-MOM-2026-11",
+    "value": -0.1,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月CPI季调环比-0.1%，6月以来首次转负",
+    "note": "能源分项拖累，汽油价格下跌是主因",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CORE-CPI-YOY-2026-11",
+    "value": 2.9,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月核心CPI同比+2.9%，为今年5月以来高位",
+    "note": "核心同比仍高于2%目标，是鹰派解读的核心",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CORE-CPI-MOM-2026-11",
+    "value": 0.2,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月核心CPI环比+0.2%，低于此前连续三个月0.3%",
+    "note": "单月边际放缓，但不改变同比粘性",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-ENERGY-MOM-2026-11",
+    "value": -4.6,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月能源CPI环比-4.6%",
+    "note": "整体环比转负的主要贡献项",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-GASOLINE-MOM-2026-11",
+    "value": -8.6,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月汽油CPI环比-8.6%，未季调-11.3%",
+    "note": "汽油为当月最大下拉项",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-FOOD-MOM-2026-11",
+    "value": 0.5,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月食品CPI环比+0.5%，家庭食品+0.6%",
+    "note": "食品价格仍在上涨，抵消部分能源通缩",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-SHELTER-MOM-2026-11",
+    "value": 0.4,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月住房CPI环比+0.4%，同比+3.7%",
+    "note": "服务类住房通胀仍有粘性",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-MVINS-MOM-2026-11",
+    "value": 0.8,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月机动车保险CPI环比+0.8%",
+    "note": "重复性刚性支出价格继续上行",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:CPI-AIRFARE-YOY-2026-11",
+    "value": 29.7,
+    "unit": "%",
+    "asOf": "2026-12-10T13:30:00Z",
+    "label": "美国11月机票CPI同比+29.7%，当月环比持平",
+    "note": "同比高位但环比未继续上涨",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ]
+   },
+   {
+    "id": "MACRO:US:FOMC-TARGET-UPPER-2026-12-09",
+    "value": 4.25,
+    "unit": "%",
+    "asOf": "2026-12-09T19:00:00Z",
+    "label": "FOMC 12-09 加息25bp后联邦基金利率目标区间上限（4.00%—4.25%）",
+    "note": "证券时报原文转述加息决定，FOMC 官方页本轮采集超时未取得",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   },
+   {
+    "id": "MACRO:US:FOMC-VOTE-2026-12-09",
+    "value": 12,
+    "unit": "票",
+    "asOf": "2026-12-09T19:00:00Z",
+    "label": "FOMC 12-09 12票赞成0票反对通过加息25bp",
+    "note": "一致投票，来自本轮证券时报原文",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   },
+   {
+    "id": "MACRO:US:FED-2027-HIKES-MIN",
+    "value": 2,
+    "unit": "次",
+    "asOf": "2026-12-09T19:00:00Z",
+    "label": "点阵图显示2027年至少再加息两次（50bp）",
+    "note": "证券时报原文：18名官员中9人认为至少两次",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   },
+   {
+    "id": "MACRO:US:FED-2027-HIKES-8OFFICIALS",
+    "value": 3,
+    "unit": "次",
+    "asOf": "2026-12-09T19:00:00Z",
+    "label": "点阵图显示8名官员预计2027年加息三次（75bp）",
+    "note": "更鹰派尾部，不是基准情形",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   },
+   {
+    "id": "FLOW:US:RATE-HIKE-ODDS-JAN-2027",
+    "value": 80,
+    "unit": "%",
+    "asOf": "2026-12-10T14:37:00Z",
+    "label": "利率互换显示交易员预计美联储2027年1月加息25bp概率约80%",
+    "note": "证券时报 22:37 北京时间原文；非本轮交易所数据",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   },
+   {
+    "id": "MACRO:US:MS-2027-HIKES-FORECAST",
+    "value": 3,
+    "unit": "次",
+    "asOf": "2026-12-10T14:37:00Z",
+    "label": "摩根士丹利预计2027年1月、3月、4月各加息25bp",
+    "note": "机构预测，不是美联储承诺",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ]
+   }
+  ],
+  "macroEvents": [
+   {
+    "id": "MACRO-EVT-CPI-NOV-2026",
+    "title": "美国11月CPI发布",
+    "at": "2026-12-10T13:30:00Z",
+    "status": "published",
+    "region": "US",
+    "detail": "整体环比 -0.1%、同比 3.7%；核心环比 0.2%、同比 2.9%；2025 年政府停摆导致 10 月同比未发布。",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.bls.gov/news.release/cpi.t01.htm"
+    ],
+    "evidenceFactIds": [
+     "MACRO:US:CPI-YOY-2026-11",
+     "MACRO:US:CORE-CPI-YOY-2026-11"
+    ]
+   },
+   {
+    "id": "MACRO-EVT-FOMC-DEC-2026",
+    "title": "FOMC 12月9日加息25bp（媒体转述）",
+    "at": "2026-12-09T19:00:00Z",
+    "status": "published",
+    "region": "US",
+    "detail": "12-0 通过加息至 4.00%—4.25%；点阵图指向 2027 年至少两次加息。官方页本轮采集超时，不引用为已读原文。",
+    "sourceUrls": [
+     "https://www.stcn.com/article/detail/4376135.html"
+    ],
+    "evidenceFactIds": [
+     "MACRO:US:FOMC-TARGET-UPPER-2026-12-09",
+     "MACRO:US:FED-2027-HIKES-MIN"
+    ]
+   },
+   {
+    "id": "MACRO-EVT-CPI-DEC-2027",
+    "title": "下次CPI发布（2027-01-13 08:30 ET）",
+    "at": "2027-01-13T13:30:00Z",
+    "status": "scheduled",
+    "region": "US",
+    "detail": "BLS 原文明确下一次 CPI 发布时间为 2027-01-13 08:30 ET，超出未来 12–24 小时窗口，仅作日历说明。",
+    "sourceUrls": [
+     "https://www.bls.gov/news.release/cpi.nr0.htm"
+    ]
+   }
+  ],
+  "events": [],
+  "researchRecords": [],
+  "researchChecks": [],
+  "researchPendingQueue": []
+ }
+}
