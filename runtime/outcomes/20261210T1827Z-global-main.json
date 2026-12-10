@@ -1,14 +1,17 @@
 {
-  "status": "ready-for-analysis",
-  "error": null,
-  "issues": [],
+  "status": "needs-revision",
+  "error": "editorial.macroFacts[203].asOf: asOf不能在未来 [future-time]\neditorial.macroFacts[204].asOf: asOf不能在未来 [future-time]",
+  "issues": [
+    "editorial.macroFacts[203].asOf: asOf不能在未来 [future-time]",
+    "editorial.macroFacts[204].asOf: asOf不能在未来 [future-time]"
+  ],
   "execution": {
     "executionId": "20261210T1827Z-global-main",
     "generation": 545
   },
   "deadlineAt": "2026-12-10T18:47:50.542Z",
   "requestId": "20261210T1827Z-global-main",
-  "at": "2026-12-10T18:28:12.311Z",
+  "at": "2026-12-10T18:31:51.636Z",
   "history": [
     {
       "status": "collecting",
@@ -19,8 +22,34 @@
       "status": "ready-for-analysis",
       "at": "2026-12-10T18:28:12.311Z",
       "revision": null
+    },
+    {
+      "status": "needs-revision",
+      "at": "2026-12-10T18:31:51.636Z",
+      "revision": 0
     }
   ],
   "packetHash": "3c88d424f6677ba89385bd67861ddc33d7145df6fe31833ef5f50ac565a562c4",
-  "collectionDurationMs": 10257
+  "collectionDurationMs": 10257,
+  "reasonCode": "EDITORIAL_VALIDATION_FAILED",
+  "revision": 0,
+  "submissionHash": "5ea33553c4cbd79025b6c3c8a8e1220c644e0dd8f93d7d65af05ff97627ef6b0",
+  "validationIssues": [
+    {
+      "path": "editorial.macroFacts[203].asOf",
+      "code": "future-time",
+      "message": "asOf不能在未来"
+    },
+    {
+      "path": "editorial.macroFacts[204].asOf",
+      "code": "future-time",
+      "message": "asOf不能在未来"
+    }
+  ],
+  "validationStage": "editorial-input",
+  "terminal": false,
+  "revisionPath": "runtime/submissions/20261210T1827Z-global-main--r1.json",
+  "published": false,
+  "repositoryPublished": false,
+  "deployed": false
 }
