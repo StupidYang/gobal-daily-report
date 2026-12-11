@@ -1,6 +1,6 @@
 {
-  "status": "submitted-not-published",
-  "error": null,
+  "status": "deployment-failed",
+  "error": "仓库报告已提交，但本次公网部署或页面验收失败",
   "issues": [],
   "execution": {
     "executionId": "20261211T0005Z-global-main",
@@ -8,7 +8,7 @@
   },
   "deadlineAt": "2026-12-11T00:26:21.924Z",
   "requestId": "20261211T0005Z-global-main",
-  "at": "2026-12-11T00:11:06.363Z",
+  "at": "2026-12-11T00:31:26.600Z",
   "history": [
     {
       "status": "collecting",
@@ -29,6 +29,11 @@
       "status": "submitted-not-published",
       "at": "2026-12-11T00:11:06.363Z",
       "revision": 1
+    },
+    {
+      "status": "deployment-failed",
+      "at": "2026-12-11T00:31:26.600Z",
+      "workflowRunId": 48679279181
     }
   ],
   "packetHash": "91cadbd793d092a47c50efc225a1be04f5d43fe81d25a61e43c301d46f73e95e",
@@ -40,10 +45,21 @@
   "validationStage": null,
   "terminal": false,
   "revisionPath": "runtime/submissions/20261211T0005Z-global-main--r1.json",
-  "published": false,
-  "repositoryPublished": false,
+  "published": true,
+  "repositoryPublished": true,
   "deployed": false,
   "batchId": "20261211T0005Z-global-main",
   "reportId": "2026-12-11-0810",
-  "preparedModules": 7
+  "preparedModules": 7,
+  "workflowRunId": 48679279181,
+  "deploymentWorkflowRunId": 48679279181,
+  "deployment": {
+    "status": "failed",
+    "workflowRunId": 48679279181,
+    "buildId": null,
+    "checkedAt": null,
+    "jobStatus": "cancelled"
+  },
+  "executionStartedAt": "2026-12-11T00:06:21.924Z",
+  "executionFinishedAt": "2026-12-11T00:31:26.600Z"
 }
